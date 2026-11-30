@@ -1,7 +1,7 @@
 # AI Data Aggregator — Setor Público & Notícias Governamentais
 > Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.
 
-- **Última atualização (UTC):** `2026-11-29T00:34:08Z`
+- **Última atualização (UTC):** `2026-11-30T00:38:29Z`
 - **Total de fontes processadas:** `4`
 - **Total de registros extraídos:** `90`
 - **Endpoint JSON Estruturado:** `/public/data/data.json`
@@ -226,85 +226,85 @@
 - **Status:** `success` (20 itens)
 - **Nota:** Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)
 
-### 1. [Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site - CAIXA Notícias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeTJEallSSlFrc0hIWGp3TC03eDFnWmtvMzlLNGRidWdUVXhYWVpBd3piVlJlNWtCOGRpdExWdEdOU0VhT1Q0UW4wVmJkNElDRWpCLWFRRUZKSmJXSVRqQzlJTWJTbU9SNGQ1dVFxWWJzRFlQZG1oTXNScVJKYm5yN1dLcDNjQnlnVEhqTUQzazZOMVkybmZLSXg5T0hQeWliYlhNOEJyaHJEdloxQ0ZlUGl0c3VyVEtfd25vOTVWTk5wNHB2ZGhDbk82VGFlY19Hdlk5RDNha05HaXdtVlV5cW0yQklROG8?oc=5)
-- **published_at:** Tue, 11 Aug 2026 07:00:00 GMT
-- **summary:** Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site CAIXA Notícias
+### 1. [Mega da Virada 2026: conheça os maiores prêmios - CAIXA Notícias](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaTQ0TUNtWmZqSHVYaUVabC1OSVdFYTJVMUw2aldBYVNYODNWaGw5QjFNeFZGZ0JYbmVQWjVMTkFmWTU0ZzZKV3VlTnVUWFFXSnNEWERsZXhuLWJTOXI4dFVTWHFaQS12QnVKZXhTZ3ROUHQ2ME9IWTFMRmdSV3JndFowQWZsVmFydmU2X3g3bXBlSUxiNVgzZlNxWncyZXZTZ09EQ3R0ZnVEWldlaWhYa3BXalJTNmhQNTdfMzVYcHVzYm8?oc=5)
+- **published_at:** Mon, 23 Nov 2026 13:49:00 GMT
+- **summary:** Mega da Virada 2026: conheça os maiores prêmios CAIXA Notícias
 
-### 2. [Blue Friday Caixa traz condições promocionais para clientes do banco - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFJzNHdVVjQ3R0VTb3Y2QTVtMDVfeFgtV0x5cXk5a3hsXzhTQW9Hbk95NTFiNnhKT0YwOTFJZWo4MVppb0dYY09TZllkTzlYSHN4QlF4eTlzV1A2cjRXWFpXWFQ5TTFOWVhqWTd0UWI1QjFDUFdNYTkyYWpING9RLW5kZFowSnlPX01SWXhUSjVYWFdQN21Wa2MyMDlRR0w0SlFHSmV2ak5EX2d4THRYekFQcXhLTHVsY3YwS2QzbHZxUm1DRV85NmVtRjZwMUdBVEJQVE5Ya0p3THZ6YkMtMnZ0V2pDZlZyREpZVVN3?oc=5)
-- **published_at:** Mon, 23 Nov 2026 08:00:00 GMT
-- **summary:** Blue Friday Caixa traz condições promocionais para clientes do banco CAIXA Notícias
+### 2. [CAIXA Cultural Fortaleza recebe o espetáculo A Invenção do Nordeste - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQejh5SGVfbE5qY2MxbGUxcnJzd1dpelNlY3VpVXZtc3hVeDB0Q21XVmRPenRLMGpoMmxpYmdlRGphS1plaGhEWmtwM3FhR3pWYVBYaGRjUzViMUtpUDM0V3V3alRYXzZwbk1Fd1hZb19Ra2lySEotdkhzU3kwOGRpUExHcGpfNElFczdyT1ZXdXdUbW1zdWs2aWotRkJqT2h2bGxxZXNhRUstLUlrcTkzVThIUmZHQW5QcnVxSU1ibGItVjlta1k4N3VDd3N4SXhWeWcyTEl5cENlMjk3UGt1RnRmY3cxdGtOYmRuTWs1Z1NiQms?oc=5)
+- **published_at:** Wed, 09 Sep 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Fortaleza recebe o espetáculo A Invenção do Nordeste CAIXA Notícias
 
-### 3. [Caixa Loterias lança Quina Friday - CAIXA Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWlITEFNYnNaSmt3OU41LWNTLWVaNldEQ2NEM2hNaGVGZnVGRzZVbXJhQ1lUR2ZjZy0teVpoajZJckhoME5saG8yU1FtdWc5bVFqLTZLZy1MWTlqRVZWbmpDdVpITUVFZFdYZDhTQTNOOXF2M3oybHVibGhLR1Q0dDExTDFEMTVVTDdFQU9RbFllVUVhc1JQd1hOM0dsUjBla1FXNFBQU21ocnp5bTVjOWdURGdjU3VDbXc?oc=5)
-- **published_at:** Wed, 18 Nov 2026 08:00:00 GMT
-- **summary:** Caixa Loterias lança Quina Friday CAIXA Notícias
+### 3. [CAIXA Cultural Curitiba apresenta o grupo Barbatuques - CAIXA Notícias](https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2FJUC1CUkxmUVlYUlVpTWV6ZWpVTlFZcXl3MWJTWXhPM3F2RWE4bE5aODlTX1YzajI2Ti1mT1NXOGtBUjZzMGdoSkxaWEgzNzZiVms0WFVUXzZCcElxWjVmVFFDMzh2N1dSU2ctaVFnY1MxcnY3X0RDODRfYVYyTVZjYTBsalBrYU9nWmdFMWFZRFF1cDNWaVNlR0ZueS1FalJ1QmNKQVpTc0l6V3BnVklnajR4eVVyLWhldWNQb3NkbzYyU3VMaF9fNA?oc=5)
+- **published_at:** Thu, 01 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Curitiba apresenta o grupo Barbatuques CAIXA Notícias
 
-### 4. [CAIXA Notícias - CAIXA Notícias](https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSjR4SXJKRDdHZ2Q3RUk3ZnpmbFZfd0dLQmdHSTBKNW83VGRqbnh4dFZ2MVRzZy02WElTNlM3Ym93elZQS3JmQzR1RQ?oc=5)
-- **published_at:** Thu, 28 Feb 2019 21:37:15 GMT
-- **summary:** CAIXA Notícias CAIXA Notícias
+### 4. [Como se organizar para comprar um imóvel em 2026 - CAIXA Notícias](https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDZMTnRMYVVGUmt6aDZDRjhWMkJkZjRzaGJWUmFIVG1xdEFDb2pEVGdCUFBGQ3BaTUtSRlU3YnJLdFFpTTNhUWctcE5mdW44eWR2dmltTE85M2lac0RldnZlVlFjQWxXTFVkM3FRUjhhcy0xbndCTnNtWmdzRC1uNU5namNfM1c4YlFSZVluVDNlOWF0REtNX0FENHBscFlnVGhfeXdUQzBoSU5EWW43Q3pIUl9RWEpEaFNIeU9vcUJyRWNFeGxKTFVVTjdLUQ?oc=5)
+- **published_at:** Tue, 03 Feb 2026 08:00:00 GMT
+- **summary:** Como se organizar para comprar um imóvel em 2026 CAIXA Notícias
 
-### 5. [CAIXA amplia financiamento para imóveis acima de R$ 2,25 milhões - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6wFBVV95cUxPN0lJaWJsQ3hiMDk1dkltaW1BbGJqczJISjdlN3VqOHRxZnVqTUJhMDZ4Q00tMklJd0hfakQ4cWlfV2V4NG50SDJCVlJpMnZZVEVCTXhfcmhmZzNEajh3cXRwb3BRS0dmSVJMZFEwbXo3OUdwZjZhUE1aZzhLZ19pWUxzdHVKcThFcy1RQVlZZnZWMWozWmxubXZmdEdvbGI2TUh0S3ZDRHc2N1lmU0pXdVo5YW1OdlRzbEpZLXBVQVFfSFczem1jUFNyanRibTNCbHFmN21LU0UwY3lEdEs4aG5ZYU9MVDRDdVlZ?oc=5)
-- **published_at:** Tue, 03 Mar 2026 08:00:00 GMT
-- **summary:** CAIXA amplia financiamento para imóveis acima de R$ 2,25 milhões CAIXA Notícias
+### 5. [CAIXA Cultural São Paulo recebe o espetáculo “Egoísta” - CAIXA Notícias](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQk8wZkFLbHhiQWJ1NjFrV2s3UkVxTUhYRWlYNUVPb0kzc3BCR0VHTlA5bFZvcV80eG9ndm02V2V5SGRZREU0ZG5LYmxINEZXRmN1dTh4RkxIU1NITXdnSThMRVlKX0VNS25Ec3IxZGp5REJqYjMzSllrU1ZrYU93SWhGSkVtNy1FcGNaUTRjSmlDOXdTalNzaDZjNFhRYm9HTFVxMFZOUlFJZGFjVFJjR044ckxGSVQzLTYzMmYyTHhLWERJenQ3TUEzanM1QUk?oc=5)
+- **published_at:** Wed, 26 Aug 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural São Paulo recebe o espetáculo “Egoísta” CAIXA Notícias
 
-### 6. [Lotofácil da Independência 2026 inicia suas vendas - CAIXA Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkhPQ21jeFJPOHVrUDlpMC1ZejhJM3FKSGNTWGlJenFSeGNvSGtRcFB3WTJyR1Ztb2IxTjZBNlR5R285UFBISDUtZmJxbkRkV3pnTnUxcG1RY2kwNlZFUS1ieXhhUE52U1RpMHFjR3dEUkJTb2FYcTdSYVd0LWRnTGhCTld5UmNSeE40UlJ1LUZ2QnN3OVZvank0WGU0bXBnU3lsblVXWUk5N2Jtalh2Z0YyVDJBQWZyRHRRTEVkbWw0WHFS?oc=5)
-- **published_at:** Mon, 20 Jul 2026 07:00:00 GMT
-- **summary:** Lotofácil da Independência 2026 inicia suas vendas CAIXA Notícias
+### 6. [CAIXA Loterias estende horários das apostas - CAIXA Notícias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc1JVa3R0ZUR5SXpHYU5SdkVpcHc3V3R1N1lRSVZnYjNCbDFtd1d2NXQyUUFMQmR1Ti1HV1BRNVZYMDlXc2lYN0hwQnRhdFNiY2xka0U1T2hja080WnRxSjJuSlhhdEltWl9JMHU2YUtnVlFVN2dqMGlWeXJXZ0t6bzBHTEpkV2xXMjd6R1h1OHQwLVpseGZHREZ4Z2FPYklzd1NWa25vSjZUODZJOGR1M1ZUUjItR05BbGtv?oc=5)
+- **published_at:** Tue, 03 Nov 2026 14:07:27 GMT
+- **summary:** CAIXA Loterias estende horários das apostas CAIXA Notícias
 
-### 7. [Penhor CAIXA: conheça as vantagens de uma das linhas de crédito mais antigas e seguras do país - CAIXA Notícias](https://news.google.com/rss/articles/CBMi_gFBVV95cUxQcHJCSzRuN1hCbzhqamdfTHBRQ1B1Z0JvbUlXUVVmLXFZalJSdnM0TlpDU1BWaXBoVTRndnhnT0MyTmFBNnFjRXhnSlRObVJwYl9JYVpuRFVUSzA0YnNrNUxac3p4V2pqWDdzSDUzb2x6cGtJTjNCT0JzRUJtWjU3eHo3UjVrWl9QLV9pY3Q5SnlpR3ZZdTVidEV3aF9kME1ERXBob2RHaTNZSU1vZmRDSEkzVlhhVnI1WmU0NDUyZVE5UjFybXR6UlhieGRBX3RHT2pPUmQ5dGVkV25Xckc1RG00V1hvR1VJcUxxTGY2YnNZNEFGbWRTRE1HQUdrUQ?oc=5)
-- **published_at:** Thu, 13 Apr 2023 07:00:00 GMT
-- **summary:** Penhor CAIXA: conheça as vantagens de uma das linhas de crédito mais antigas e seguras do país CAIXA Notícias
-
-### 8. [ÚLTIMAS NOTÍCIAS - CAIXA Notícias](https://news.google.com/rss/articles/CBMickFVX3lxTFB0Slo1Ukl1VVU0LWk4SHZxREVuSlJzVXd6LS1BaS1hSzc3UlRtM283SERUMzRtZXlsNGFEaUR0YXFOY3dmc2xUR0p5THpITFRZQnNBOFA0MC1aT3gzZTdUbERfX01KdG92MXN0S0dfTVUwZw?oc=5)
-- **published_at:** Sat, 25 May 2024 04:23:41 GMT
-- **summary:** ÚLTIMAS NOTÍCIAS CAIXA Notícias
-
-### 9. [Caixa registra lucro líquido recorrente de R$ 3,5 bilhões no 3T26 e R$ 10,9 bilhões no 9M26 - CAIXA Notícias](https://news.google.com/rss/articles/CBMi_gFBVV95cUxOWkRHUjY2SlRaejVIaEVyTUM5UzdfZFBCM1NSWF9qQ3hrSldYbzAwclBQazA3Qkp3eWQ5ODdxU0JER1hmNWNGZHh1djQ1RE96MHkxTWdKYXE4OGFXcjF1eW53OGdIVHkwa1VManJrM3F5NElKd05VVXhVZVBXbUZOUHVOdy1rSnVPMUJXNEhwNWV5X2N1LXNFUG5yZmoxQmJOSE9hdGtHRng3NWoxT2lqUk92eDM1TmRPcXVTSlJwM2h6MWNsMlpDdjFiZWFMOFVjSnJDRml5WGpmN2ZPWFVxbmdSdVQ0dkdmNjg0MFVyTVlxemZYRWYyRmdXZFhRZw?oc=5)
-- **published_at:** Fri, 13 Nov 2026 08:00:00 GMT
-- **summary:** Caixa registra lucro líquido recorrente de R$ 3,5 bilhões no 3T26 e R$ 10,9 bilhões no 9M26 CAIXA Notícias
-
-### 10. [Reforma Casa Brasil: confira o passo a passo para a contratação digital - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeEtJTi1aTkRVQjJwR09mRExVUzF6Unk2bnc4WXdoU0RKNE1NaWRFSUl5b2tLdm43SVJ4cFMtLVdVcXljdXVZY3pYSmNfeVhycFpWUUYtc0JKWWdQdUZvTmdVaWZKdGxEdDlpRGJlNS1WcktpXzZ5SVlKR2w0aGYtSGF6WW1ZSFVweUdBaDhEM3Y4bVVLLS04eTFFQlRIWm5ONktYOWZ5Q0pNc0l4WFdpblQtdGJNdG05Y0R1aFIwak9VMTJsZno3b1JRQmNvRWU5VUNjRF9zWlNrMnMza1FRVlJXajZqN2hpUGNadk5wbm0zZw?oc=5)
-- **published_at:** Fri, 20 Feb 2026 08:00:00 GMT
-- **summary:** Reforma Casa Brasil: confira o passo a passo para a contratação digital CAIXA Notícias
-
-### 11. [Saque-Aniversário do FGTS: CAIXA inicia segunda etapa de liberação de valores - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSWFVTktCTUt3dEJrMmpGVnZRaGw3VmNyX1RyZEV0SGt6LWYzQXN5MkRLT1hGdFRhLUpONmMwWFF3S0phTWNUV2JRc2hwN2ZhLVR2QmtFT2VSVlZtU1Y3VGJCN2pTZk5XdGZ3VEx0ZkNaYW54bXJhUjJYdnR6eFlrYmpjMFhpemJwTDJGWVFLSnQ2VU1iZUc3Y29GZEdPRnN2VnM4ckE1NldUNGMxVjZiaVl6cEpQUmRHOFkzMTlkRDZKQkdUZFJwTkpFeUVrSks5cFVnN3hGelFGWDBvOFlaZkxZVlBqNDZWX3c?oc=5)
+### 7. [Saque-Aniversário do FGTS: CAIXA inicia segunda etapa de liberação de valores - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSWFVTktCTUt3dEJrMmpGVnZRaGw3VmNyX1RyZEV0SGt6LWYzQXN5MkRLT1hGdFRhLUpONmMwWFF3S0phTWNUV2JRc2hwN2ZhLVR2QmtFT2VSVlZtU1Y3VGJCN2pTZk5XdGZ3VEx0ZkNaYW54bXJhUjJYdnR6eFlrYmpjMFhpemJwTDJGWVFLSnQ2VU1iZUc3Y29GZEdPRnN2VnM4ckE1NldUNGMxVjZiaVl6cEpQUmRHOFkzMTlkRDZKQkdUZFJwTkpFeUVrSks5cFVnN3hGelFGWDBvOFlaZkxZVlBqNDZWX3c?oc=5)
 - **published_at:** Fri, 30 Jan 2026 08:00:00 GMT
 - **summary:** Saque-Aniversário do FGTS: CAIXA inicia segunda etapa de liberação de valores CAIXA Notícias
 
-### 12. [CAIXA volta a permitir mais de um financiamento imobiliário pelo SBPE - CAIXA Notícias](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPajNhbFNVUnFfNmR0OFY2bFo3YXRsc3RZWlY0VGZsdWdvNFhjRnZpNks3SXdCTmh3RjNwMExWLXZTRkhnR3VkaThXZDhQb25qV2NrZ2ZtSGJSakVqbllsR2NVZ3Vka0t2azNzQmZDeTBCYWY4N19QNTA1QkdOa09EUldiVXV6cmppUkZJd3JIenFUcWNwRERKUHZTSUoyYUFHZjVSU2tmM0VMSGlpWm5TQndVRHlOempPamwyVlNmQ0lWOFJ0NlpXdGYzWGhaMVR1ZHprWHNXVEhzaEh4Q2ppOC1Uaw?oc=5)
+### 8. [CAIXA volta a permitir mais de um financiamento imobiliário pelo SBPE - CAIXA Notícias](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPajNhbFNVUnFfNmR0OFY2bFo3YXRsc3RZWlY0VGZsdWdvNFhjRnZpNks3SXdCTmh3RjNwMExWLXZTRkhnR3VkaThXZDhQb25qV2NrZ2ZtSGJSakVqbllsR2NVZ3Vka0t2azNzQmZDeTBCYWY4N19QNTA1QkdOa09EUldiVXV6cmppUkZJd3JIenFUcWNwRERKUHZTSUoyYUFHZjVSU2tmM0VMSGlpWm5TQndVRHlOempPamwyVlNmQ0lWOFJ0NlpXdGYzWGhaMVR1ZHprWHNXVEhzaEh4Q2ppOC1Uaw?oc=5)
 - **published_at:** Tue, 09 Dec 2025 08:00:00 GMT
 - **summary:** CAIXA volta a permitir mais de um financiamento imobiliário pelo SBPE CAIXA Notícias
+
+### 9. [Mega-Sena terá cinco sorteios na última semana de outubro - CAIXA Notícias](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0hSS1d0cDRSSVFUV0tCd1FrMFFCa3duRzdhTUxhZnAtR1k1UE9MWnQ1NjRJSHRXaGJhcHpiV2JMdFdFTENUZHhJRWM2ckd6TVhlSDRRVW5wZC15cVpHeEUtdURteUtyQUFQS0lLVGcwYnhOY1NrTnRhQ0Q2ZS1JUGlENmtSZXBUeU5US3MzQWJ5UTdxcEFNQ0p0ZmttOHc3aEY4WTZueXlOeFpqaEZaRzc4dzNyejc2R0FHRG9INngyMlc4bmhzVlE4LVFYejZ5aFE?oc=5)
+- **published_at:** Tue, 29 Sep 2026 07:00:00 GMT
+- **summary:** Mega-Sena terá cinco sorteios na última semana de outubro CAIXA Notícias
+
+### 10. [CAIXA Cultural São Paulo recebe edição 2026 do Festival Palco Brasil - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOWtPZXBXbm5UcVN6WjJSV25ocVpralI1NDBFd0pqcjNmVVdkSHo5ZG1CRWtDeGp4Z1pHYWUyTEtzck81TWlXNTJmS00xX015Wk5GMUU1aVdTUU9Sb1dnM3pkamFNdjd1UU9Vbll1aWREZDEyV2lRa1pRTXB4cTdXUE0tUV9iTlFQWVFaVG1nR081NUoycHZabGd6TnVHbHk4cTlma2lkRDhlcG9TVTdKbmo0NXM5VEtXN3IwdlctRHNTUjFBcjJxd3kzOXg2dXhsVllTWHc4YnYydmRkNXc?oc=5)
+- **published_at:** Fri, 14 Aug 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural São Paulo recebe edição 2026 do Festival Palco Brasil CAIXA Notícias
+
+### 11. [Exposição “Rembrandt – O Mestre da Luz e da Sombra” chega à CAIXA Cultural São Paulo - CAIXA Notícias](https://news.google.com/rss/articles/CBMirAJBVV95cUxNVWxZQWlIUHowNWtqUzdCcWNxZUdaQ3dfUmlaZW96Zkx0QWZqUTd6ZDJQRm5PRWNDWkFmZ3Y0XzF3ckM5aGQ2RE1Ed095UEcxNWRoT25mT01HU3JNcnJjb3NBLU1URUh4Vl9JUHFRaGdTTmNpcUxtMFBLcVhpZzJrS0FGYlgtaElxRnRiVzZQc1FqbFlRVjNzWmxGYzlheTVraFR6aHdEdjRBN3N3M0QyQTViTXdzZlV3NVh6YnVIWS13UUFFWlJDaVJ5UW5oV3RmRnlJTWdoYTduc1FWZUpiQ1pjRU10dHlDcDFFQm1ZQ3hmZlFCR1VWZUNMRjNxeE8tWFd5SnB1TXAxU1lFeGdXSHpoS2JSTUt5dFc5QkZUWUxQX0FHallueVZKWjU?oc=5)
+- **published_at:** Tue, 21 Jul 2026 07:00:00 GMT
+- **summary:** Exposição “Rembrandt – O Mestre da Luz e da Sombra” chega à CAIXA Cultural São Paulo CAIXA Notícias
+
+### 12. [CAIXA Cultural Brasília recebe a peça “Elogio da Loucura”, de Erasmo de Rotterdam - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1hEN1hTbzBucVdod0J4a1lYdTVuZEhnMEkwVWQwY3dMRXBhM0tEU0M1MTBZd3VTWXNOQVZFekRCZG1fZjEyRUE5OGNTRnk0czVUYS1TUzR2d3lPUjF4ME83azY5aGZvZ29XcmsxWVpka3VwSDc1NHVQMUdOUGRvVzYxVldIVi03bWpfbUY4TlcybG5XaEdJb1U2clhUTHJoazlzNUFKbW9mTXJiSWUzXzJ2bmc0SmVQelJVUWdkd0ZGckp2X25uZUJobnNIMHpnNy1ZcllocVFTVTFrdWZJZlJrZnRkU3JsaDN3?oc=5)
+- **published_at:** Tue, 18 Aug 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Brasília recebe a peça “Elogio da Loucura”, de Erasmo de Rotterdam CAIXA Notícias
 
 ### 13. [CAIXA inicia pagamento do Abono Salarial 2026 na próxima segunda-feira (16) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd3NXblZpVmVzbnE1dFFhSHBDZ0JuVDhHcUFQREVRcmxla0NON0Q0UHRSZnR6U2xkeVdiT09Rclo1aHNsM0MxaFlUQlZHVVQ0UjJUQkJkOENvcm5PVjZWSDZ3MU5JSmRGaldIZi1Oa0JPNUxReVR6VnNtbFpYYWRyT3Q0dFZ4T0FObFlTWEZYU0EzN2NWUVZ2ZVRUM3JVWHlBNlo0WVhrV2J1eEJvQzhIR013MldOcjhUcE9EUUMxblBmbmlYWjJvMFlkeXloMFBKYjNOVjNXeUhhUzIzZmc2REVaTjhHczE5?oc=5)
 - **published_at:** Fri, 13 Feb 2026 08:00:00 GMT
 - **summary:** CAIXA inicia pagamento do Abono Salarial 2026 na próxima segunda-feira (16) CAIXA Notícias
 
-### 14. [CAIXA lança cartão alta renda em parceria com a Visa - CAIXA Notícias](https://news.google.com/rss/articles/CBMi1wFBVV95cUxQYndSUl9QYVB1alF5TUhHS1dPSkc3Um9pUnRKTG93cFdLU1NFcTVrUmpyNm93M1NleTZ0MTAta1dSX0hDMkJzdUJETVhySkNKRm5wYjkyenNab1FSbThpV0dkWGg0dFFBZzkyTTJfQTlyNnB1bnpYMm56ZFFZWURtTm81VUt5WWxHWGdpQ2tzSkRkVUVyeFdwdXViMG1KYkNXQzdUckRMUVo5SlROTDRRNFMxTWxOZ0hMSy1tRjIxdHpWRllaZ1F0XzFZM3NEOXpPNm9raXZwVQ?oc=5)
-- **published_at:** Fri, 10 Oct 2025 07:00:00 GMT
-- **summary:** CAIXA lança cartão alta renda em parceria com a Visa CAIXA Notícias
+### 14. [Lotofácil da Independência 2026 inicia suas vendas - CAIXA Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkhPQ21jeFJPOHVrUDlpMC1ZejhJM3FKSGNTWGlJenFSeGNvSGtRcFB3WTJyR1Ztb2IxTjZBNlR5R285UFBISDUtZmJxbkRkV3pnTnUxcG1RY2kwNlZFUS1ieXhhUE52U1RpMHFjR3dEUkJTb2FYcTdSYVd0LWRnTGhCTld5UmNSeE40UlJ1LUZ2QnN3OVZvank0WGU0bXBnU3lsblVXWUk5N2Jtalh2Z0YyVDJBQWZyRHRRTEVkbWw0WHFS?oc=5)
+- **published_at:** Mon, 20 Jul 2026 07:00:00 GMT
+- **summary:** Lotofácil da Independência 2026 inicia suas vendas CAIXA Notícias
 
-### 15. [CAIXA registra lucro líquido recorrente de R$ 14,0 bilhões em 2024 - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeGlSZU5DUXlKWGI0bHpoalNjaldwdUZZZzJ4NDFBRHNXNWl1bjdHZ0RlQ2NLT0llY0dfLWo1amxRQjc5d0w0ai1JNkZ2dW9GdllndE5raktFajhhelgyOU5fcUVucE11dUxQa01WOW53VFoxRFNCT0VYR1prWmlxaUNnNDJveTRYTFlGM2JTVFNmNmZtYnZNWi02LW9NNVFYWkp3WnpuMENlclVxWFB6dU1oQ05YeEJHVHpXSm5Rek9fZmpNN1JiR0lod2VZcGRjUlEza250X1o3bnZXVGc?oc=5)
-- **published_at:** Tue, 25 Feb 2025 08:00:00 GMT
-- **summary:** CAIXA registra lucro líquido recorrente de R$ 14,0 bilhões em 2024 CAIXA Notícias
+### 15. [CAIXA Cultural Brasília apresenta monólogo de Othon Bastos - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGpHdWtvaUVOM0Zmdmh4QzlJYWFEbDVuSGxiX0puanlBeEhvenlaYW1UdGMzUXNWaDVCZENYMVdfYW1NVm5QWDNtaDc0THlxaDNiTVE0Umo1M3IyVE5EdEk0UHhQWHBFVjd0ejl6RUtQblQyVzRpU3JDaGpOa3hwLTJrMkNJZFhhX1FUYTlwSHVGb2tpNVExbXc5SHFZUEMtNDNRd0ZaZXVWeEdKZTI1eE15NkRJTG9HMkpNTDVkdXA2MmQybTdGclVnLW1MaFVRaWJ0TjJEV0NtdDIwZnc?oc=5)
+- **published_at:** Wed, 29 Jul 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Brasília apresenta monólogo de Othon Bastos CAIXA Notícias
 
-### 16. [CAIXA e Governo Federal fortalecem política habitacional com novas medidas para o crédito imobiliário - CAIXA Notícias](https://news.google.com/rss/articles/CBMiiwJBVV95cUxQMGNlbDZRMVhSN3Z0aEZTazhEa0VzZGx6ejFfTDd0OGFvR2Vqc1RheTRfYlRSamY2dDVxVjZRbXBFYWJOb2VlVWk2WE1zaGJkRFRPSV94SnA0RXI1cGVRc0hhRVFZRDg5bThpUjZKSnEybjllbFhnWld6Z2p0TV9rNzF2Q3dXdFAtbGFZVHk4bDZ2czVtY1hUUGRiNGd0STNVUk1GRFJsMEdNdDBCdzh4U2ktSFlpOE9vdUJpU2RJdU5NTjQwU3ZMUjNnNW1Hc0x6LVlpS2UzaHZMY0VGaTZNNDBiZ3hvTGRlaHluU1d2a1NYUkpWZENjUndYZjUwOThIZl9KX0R1MW9CVUk?oc=5)
-- **published_at:** Fri, 10 Oct 2025 07:00:00 GMT
-- **summary:** CAIXA e Governo Federal fortalecem política habitacional com novas medidas para o crédito imobiliário CAIXA Notícias
+### 16. [CAIXA Cultural Salvador recebe “Grandes Pequeninos” para celebrar mês das crianças com “Cantabrincando” - CAIXA Notícias](https://news.google.com/rss/articles/CBMiigJBVV95cUxOclNVRHJpOUVMNXE3R1VpRUxMdlhhT1E3OHZZSGdOd09kaERzb2sxbEdkdzhkTm9XTmx1R0NhUU9URHhwNmt2ZHFNVkN5SDhQQXRwS1VQRnoyanRFbTZXVGRISmFOc1pBdk03Uy1lQ2Fhcmp3NXVsNEkzMGNlMXpMazdhb0N2MWRJZXpwdFM2X21nZ04wZkJlUjFBeEw1LUNVcUhLZlhNX0dmV2IzQVNWNFZEa1pXSTdqRFpQMmNXTFhNWC1Id3pOTm1WODg0d3pHMlUzZW16bnhPMnF3czZ3RGZEZzZZVVpBZUhMWG4tcHdVTlpJQmR1SXZoZWVMQzRXMHhGaDFUajI4dw?oc=5)
+- **published_at:** Tue, 29 Sep 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Salvador recebe “Grandes Pequeninos” para celebrar mês das crianças com “Cantabrincando” CAIXA Notícias
 
-### 17. [CAIXA fecha primeiro acordo do Novo Desenrola Brasil - CAIXA Notícias](https://news.google.com/rss/articles/CBMixgFBVV95cUxQajJrbk9uOHNJdnhqQTc5NVFBU05oSHdBLU9KUGNSNTRuYWpvQkNPSFpuVXJLb3VOendkR0liQXZjdlRUTE1mMXRzMGNxbzZiWjJwbG1lWGhweGNMZVlhVDhYRDl0bmpTQTR2ZnhuZE5rQ2JzZ3pmOU0zMloySlhZd05NMm10VmNQOEc4NUt6YXRGTEFaTklqQ25kQVZCUWhpTDR1VzYwMm9oSFc0Rm9OY0ZqOGhSMGZQTVFUcGRHeGE4d3hLSEE?oc=5)
-- **published_at:** Wed, 06 May 2026 07:00:00 GMT
-- **summary:** CAIXA fecha primeiro acordo do Novo Desenrola Brasil CAIXA Notícias
+### 17. [Exposição na CAIXA Cultural Brasília celebra centenário do artista Antônio Poteiro - CAIXA Notícias](https://news.google.com/rss/articles/CBMi9wFBVV95cUxNZEI5UzNsWmtZclgtZmJLSExZR2ZwMkFrM1duY24yb0xlNTA5UjczNENZVlZKUUdOcVF5SjRsdUdheFEzaHRWREwtQ0pVeE1DRXVvaDVPV092UW9rYWdpUFdObW1KVjM2U25qRi1XMk11M0N5WVhjRGlVc2ZJaDZIdWNKRGw1bWtDSTZ6RjVfb2ZVcUVaVHJ2YTBxVGp4T0pjSnZLVGVqTzdhbFRNcFUxYTlfdzFSYTBNOWFMdVFBMnRtMERRdHVrYy04UFVKdlV6eDA5YThjNlpTMEJkbC1kTFo0OXpmelVsSUN4SE91UXBoU2xINW5r?oc=5)
+- **published_at:** Mon, 16 Mar 2026 07:00:00 GMT
+- **summary:** Exposição na CAIXA Cultural Brasília celebra centenário do artista Antônio Poteiro CAIXA Notícias
 
-### 18. [CAIXA altera horários de sorteios das Loterias - CAIXA Notícias](https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTHhCVWpIbkw5b0haZkVRWW8zM2dSRHNPYUZZWFFjQUNoMmVfLXpZTkhHRVVvWC1MMEQ1RFJ3WENEaWIxMGRWQjNEMkQ3V2dyb25faXJCWTNyY1hlU1RENGtScVA1QzAtLVZlMDF2RXV5MW5HN2xJQmZUVDhKNWN6VUpwNEhMT3JJWll6OFhtckRxZklDVE92bVFiZko0VXhWTHJ3WXNCUEtSRHdJaHp6OVRfaXYybjdsUHlpZkR3WE9idw?oc=5)
-- **published_at:** Mon, 27 Oct 2025 07:00:00 GMT
-- **summary:** CAIXA altera horários de sorteios das Loterias CAIXA Notícias
+### 18. [CAIXA Cultural Brasília apresenta “Escola de Mulheres”, de Moliére - CAIXA Notícias](https://news.google.com/rss/articles/CBMi1gFBVV95cUxOUlNjU2tkY09obmtWQmFoajhjbWloUlVUTkw1RnpsdnlsR2NVUXhKTTlfQ1d2X1hlZW1KZFdGYWZ5Z29CYzkwR1FFWjBVbzhldFgwUjl5OE9yQkE0SjdZYXJSLWQyajVXUUMtQm92NUROYTJyT2EyMllLcGJLc1hpa3dSVVRUMGdnVzB1NGdHMjQyUDlYa1o3YlFmUDhPOUE2V0RhTWtGMXhGSzNTeGtYOEZPMTRZdTJMSGk1eUdRSDZocTREWHVRM2QzU0MtUjF1b1FxZ2V3?oc=5)
+- **published_at:** Tue, 14 Jul 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Brasília apresenta “Escola de Mulheres”, de Moliére CAIXA Notícias
 
-### 19. [CAIXA Cultural Rio de Janeiro apresenta mostra “Um Século de Metrópolis: Da invenção do Futuro às Ruinas do Sonho Moderno” - CAIXA Notícias](https://news.google.com/rss/articles/CBMiogJBVV95cUxNdGdhalhYaDdaR3lRVEpfN0VSd2hxclQyUEhHYlVLUzVWaE1NMm5TaERqM08tRXpDRG90MDhWUEFRVnNTV0JaRkp3MzdPX19EWTdyV2hGRW1xNWU1bW5IWkZMMVBUeU56bFVtTVlvLWpPUDNDd1FqVDgwOWp3NGVNZnJEY2prc2N1ZjRwYjZvU3VvcTVPSkU2SmVFWVpxUTY0cEx3SHh1V3lKdy1UNld6MW1TOWlzaWRTdE81NjYzQnE1MnZ2enFJeWhKS2ZGWFUwbi1POGRrMFVUSFdHdjZzLUtCdEs1d2xuc0ZVNjFwcHN0b0tGUldlX1lic2JLdnpDcENwSk1lMDFnN290TmxtQ2t3dzJKWDVlQ1JVWjVlamVGdw?oc=5)
-- **published_at:** Tue, 04 Aug 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Rio de Janeiro apresenta mostra “Um Século de Metrópolis: Da invenção do Futuro às Ruinas do Sonho Moderno” CAIXA Notícias
+### 19. [Desenrola FIES: CAIXA inicia renegociação com condições especiais - CAIXA Notícias](https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQlkwUmtGQmhVLTZCYkRDTjZnbEhYdWhDSmtYS1VvWDRZUkt1UXNYbFkzNTVoZFNaU0s1SlRhUllGSVNidDFmRjRjX2kyVDJROUtXd1JkR2dNQTIzOEZuWXkwX3ZkcnZfcVM4dV91YXZ4c1BJU1dHWjlEOVZTV0hQWTk5Q2RmOXpnUEVHVnN6dmNmeFlScmVkMUhNNkNQV2JsSm12S3E0dlN2Y3lwVUlaQzlMR2V5aVFKMVNPQnlYNlI4VWhBSWtwdUhxbDZ6X3lIcGlwdTN3?oc=5)
+- **published_at:** Wed, 13 May 2026 07:00:00 GMT
+- **summary:** Desenrola FIES: CAIXA inicia renegociação com condições especiais CAIXA Notícias
 
-### 20. [Mega da Virada 2025: saiba como funciona o bolão CAIXA - CAIXA Notícias](https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHJXWWphS3JqcWlzX1NMc1JyNWQ0dVZoeUFsY3g4eTNHbHRLYmJRZTRsaGlMS2haNHFlUE85OXU5Ym5aOWRyOU5LR2pyUkJ2OFdRcW9oSnlnSlQtSXJVWGxoLVBOX29nNHYtNE9ObDczTGVnZXRwSWQwVjB4cC01OHlxcmEyT1ZOTE1ab1pzNXpNc1htSFBpRlYzMFNKOEF2dEp2Tll0VmRXTWFvUGFBMzBjdnVZTkJyX2w1b244cGZXdmp6WHJkbUltLUI?oc=5)
-- **published_at:** Mon, 08 Dec 2025 08:00:00 GMT
-- **summary:** Mega da Virada 2025: saiba como funciona o bolão CAIXA CAIXA Notícias
+### 20. [Oficinas gratuitas marcam início da programação da Unidade Pelourinho da CAIXA Cultural Salvador - CAIXA Notícias](https://news.google.com/rss/articles/CBMiggJBVV95cUxNWVJpV250Y294YlppTmx5SWx3TXd6akc4OXRDRVRtUG4xaFJsQmUxWTd5bDRCak15VXpUTDhmNHpjZkFwVGpFX0tiNExxaGtyb3UydVVUWWZ1VlowTUJvaUtGU0RKQXVsZl9Qb3d5NVJpWWRDTHJWWVp1SlhYcTdUUmV3RUVfZElXVTl4ejJGMDhSOWxXSGxieVNMZzhMR05WbXYwN1kyZlROTVhfaTNVcTBPMnZUbjlSMDFfMzN0aFJXeXUteHRjMm1RY2JFWVpSaTlndFlBMzFmYllHa05mMEpzdGZ6anpNejVLTEpDY1BQOWQwckI2Q2ZVVjBBVk5sRVE?oc=5)
+- **published_at:** Thu, 16 Jul 2026 07:00:00 GMT
+- **summary:** Oficinas gratuitas marcam início da programação da Unidade Pelourinho da CAIXA Cultural Salvador CAIXA Notícias
 
 ---
 
