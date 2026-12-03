@@ -1,7 +1,7 @@
 # AI Data Aggregator — Setor Público & Notícias Governamentais
 > Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.
 
-- **Última atualização (UTC):** `2026-12-02T01:26:46Z`
+- **Última atualização (UTC):** `2026-12-03T01:47:46Z`
 - **Total de fontes processadas:** `4`
 - **Total de registros extraídos:** `90`
 - **Endpoint JSON Estruturado:** `/public/data/data.json`
@@ -137,85 +137,85 @@
 - **Origem:** https://www.camara.leg.br/noticias/rss/ultimas-noticias
 - **Status:** `success` (20 itens)
 
-### 1. [Lei prevê cursos e campanhas para incentivar parentalidade positiva](https://www.camara.leg.br/noticias/1324783-lei-preve-cursos-e-campanhas-para-incentivar-parentalidade-positiva)
-- **published_at:** Tue, 01 Dec 2026 22:20:00 GMT
-- **summary:** Depositphotos A parentalidade positiva tem como objetivo fortalecer os vínculos familiares com respeito aos direitos das crianças As ações de promoção da parentalidade positiva, forma de educar crianças baseada em respeito, acolhimento e não violência, serão apoiadas por cursos, campanhas e palestras baseados em evidências científicas, determina uma lei sancionada nesta terça-feira (1º) pelo presidente Luiz Inácio Lula da Silva. A Lei 15.559/26 altera a Lei 14.826/24 , que instituiu a parentalidade positiva e o direito ao brincar como estratégias de prevenção à violência contra crianças. A...
+### 1. [Câmara aprova possibilidade de extinção do vínculo de filiação em casos de abandono afetivo ou violência doméstica](https://www.camara.leg.br/noticias/1325410-camara-aprova-possibilidade-de-extincao-do-vinculo-de-filiacao-em-casos-de-abandono-afetivo-ou-violencia-domestica)
+- **published_at:** Thu, 03 Dec 2026 01:32:00 GMT
+- **summary:** Kayo Magalhães/Câmara dos Deputados Amanda Gentil, relatora do projeto de lei A Câmara dos Deputados aprovou projeto de lei para permitir aos descendentes (como filhos e netos) entrarem na Justiça pedindo a extinção do vínculo de filiação com o ascendente (pai, mãe, avós, por exemplo) se este tiver praticado contra eles abandono afetivo grave ou violência doméstica ou familiar. A proposta será enviada ao Senado. De autoria da deputada Soraya Santos (PL-RJ), o Projeto de Lei 4909/26 muda o Código Civil e foi aprovado com emenda de redação da relatora, deputada Amanda Gentil (PP-MA). A inicia...
 
-### 2. [Comissão aprova crédito e assistência para agricultura familiar na região do Marajó (PA)](https://www.camara.leg.br/noticias/1324718-comissao-aprova-credito-e-assistencia-para-agricultura-familiar-na-regiao-do-marajo-pa)
-- **published_at:** Tue, 01 Dec 2026 21:42:00 GMT
-- **summary:** Renato Araújo / Câmara dos Deputados Pedro Lupion, relator na CCJ A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou o Projeto de Lei 486/20 , que prevê tratamento especial para linhas de crédito e assistência técnica e extensão para agricultores e empreendimentos familiares rurais da região do Marajó, no Pará. A área reúne os municípios de Afuá, Anajás, Bagre, Breves, Cachoeira do Arari, Chaves, Curralinho, Gurupá, Melgaço, Muaná, Oeiras do Pará, Ponta de Pedras, Portel, Salvaterra, Santa Cruz do Arari, São Sebastião da Boa Vista e Soure. A proposta i...
+### 2. [Câmara aprova projeto que prevê medidas de estímulo à independência financeira de mulheres](https://www.camara.leg.br/noticias/1325401-camara-aprova-projeto-que-preve-medidas-de-estimulo-a-independencia-financeira-de-mulheres)
+- **published_at:** Thu, 03 Dec 2026 01:00:00 GMT
+- **summary:** Kayo Magalhães/Câmara dos Deputados Soraya Santos, autora do projeto de lei A Câmara dos Deputados aprovou projeto de lei que cria uma política de inserção econômica de mulheres denominada “Mulheres em Movimento”. O texto será enviado ao Senado. O texto determina a criação de medidas de estímulo para promover a independência financeira, a inserção produtiva, a qualificação e o acesso ao crédito para o público-alvo. De autoria da deputada Soraya Santos (PL-RJ), o Projeto de Lei 2632/26 foi aprovado na forma de um substitutivo da relatora, deputada Greyce Elias (PL-MG). "A proposta reúne medi...
 
-### 3. [Comissão aprova programa de apoio a trabalhadoras informais afetadas por desastres](https://www.camara.leg.br/noticias/1324722-comissao-aprova-programa-de-apoio-a-trabalhadoras-informais-afetadas-por-desastres)
-- **published_at:** Tue, 01 Dec 2026 21:37:00 GMT
-- **summary:** Renato Araújo / Câmara dos Deputados Erika Hilton: trabalhadoras informais sofrem efeitos desproporcionais nos desastres naturais A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados aprovou proposta que cria um programa de apoio a mulheres trabalhadoras informais em situação de vulnerabilidade econômica afetadas por desastres naturais. O texto aprovado é o substitutivo da Comissão de Previdência, Assistência Social, Infância, Adolescência e Família ao Projeto de Lei 4388/25, da deputada Célia Xakriabá (Psol-MG). Uma das medidas do programa é um auxílio de R$ 450 mensais, lim...
+### 3. [Câmara aprova política de convivência sociocultural, arte e economia solidária no SUS](https://www.camara.leg.br/noticias/1325372-camara-aprova-politica-de-convivencia-sociocultural-arte-e-economia-solidaria-no-sus)
+- **published_at:** Thu, 03 Dec 2026 00:38:00 GMT
+- **summary:** Thiago Cristino/Câmara dos Deputados Jandira Feghali, relatora do projeto A Câmara dos Deputados aprovou projeto de lei que cria a Política Nacional de Convivência Sociocultural, Arte e Econômica Solidária (PNCS), a ser desenvolvida no âmbito do Sistema Único de Saúde (SUS). A proposta será enviada ao Senado. De autoria da deputada Luiza Erundina (Psol-SP), o Projeto de Lei 2726/22 foi aprovado com substitutivo da relatora, deputada Jandira Feghali (PCdoB-RJ). Segundo o texto, o SUS aproveitará a Rede de Atenção Psicossocial (RAPS), em articulação com diferentes áreas governamentais de todo...
 
-### 4. [Lei homenageia legado dos poloneses no Brasil](https://www.camara.leg.br/noticias/1324437-lei-homenageia-legado-dos-poloneses-no-brasil)
-- **published_at:** Tue, 01 Dec 2026 21:27:00 GMT
-- **summary:** Daniel Castellano/SMCS Festa polonesa em Curitiba O Dia Nacional da Herança Cultural dos Poloneses no Brasil será celebrado anualmente em 11 de novembro. A data marca a independência da Polônia, em 1918, e homenageia a contribuição dos poloneses para a formação cultural brasileira. A comemoração foi oficializada por lei publicada no Diário Oficial da União (DOU) nesta terça-feira (1º). A Lei 15.560/26 determina que os poderes públicos promovam a divulgação da data e realizem solenidades e homenagens voltadas ao reconhecimento da contribuição da comunidade polonesa para a formação cultural b...
+### 4. [Comissão de Constituição e Justiça aprova proposta que obriga presença de farmacêuticos em unidades do SUS](https://www.camara.leg.br/noticias/1325177-comissao-de-constituicao-e-justica-aprova-proposta-que-obriga-presenca-de-farmaceuticos-em-unidades-do-sus)
+- **published_at:** Thu, 03 Dec 2026 00:32:00 GMT
+- **summary:** Thiago Cristino / Câmara dos Deputados Orlando Silva, relator na CCJ A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, nesta quarta-feira (2), o Projeto de Lei 4135/12 , que obriga as unidades do Sistema Único de Saúde (SUS) que dispõem de farmácias a contratar farmacêutico habilitado e inscrito no respectivo conselho profissional. A proposta inclui a medida na Lei Orgânica da Saúde . O relator na comissão, deputado Orlando Silva (PCdoB-SP), apresentou parecer pela constitucionalidade da proposta do Senado. Como não foi modificado na Câmara e tramito...
 
-### 5. [Comissão aprova delimitação de áreas de banho, pesca e esportes em praias](https://www.camara.leg.br/noticias/1324572-comissao-aprova-delimitacao-de-areas-de-banho-pesca-e-esportes-em-praias)
-- **published_at:** Tue, 01 Dec 2026 21:23:00 GMT
-- **summary:** Kayo Magalhães / Câmara dos Deputados Texto aprovado é o substitutivo do relator, Bebeto A Comissão de Viação e Transportes da Câmara dos Deputados aprovou proposta que cria regras para delimitar e sinalizar as áreas destinadas à navegação, à pesca, à prática de esportes aquáticos e ao lazer em praias e áreas próximas de mar, rios, lagos e represas. Entre as medidas, o texto proíbe o uso de redes de pesca em espaços reservados a esportes aquáticos ou lazer, sob pena de detenção de 1 a 3 anos ou multa, ou ambas cumulativamente. A única exceção é a pesca com tarrafa arremessada e recolhida ma...
+### 5. [Câmara aprova projeto que cria a Política Nacional de Bioeconomia](https://www.camara.leg.br/noticias/1325317-camara-aprova-projeto-que-cria-a-politica-nacional-de-bioeconomia)
+- **published_at:** Thu, 03 Dec 2026 00:01:00 GMT
+- **summary:** Thiago Cristino/Câmara dos Deputados Rodrigo Rollemberg, relator do projeto de lei A Câmara dos Deputados aprovou projeto que cria a Política Nacional de Bioeconomia. A proposta direciona percentuais de recursos de fundos constitucionais de financiamento para o setor. O texto será enviado ao Senado. De autoria do deputado Da Vitoria (PP-ES) e outros , o Projeto de Lei Complementar (PLP) 150/22 foi aprovado na forma do substitutivo do relator, deputado Rodrigo Rollemberg (PSB-DF). O texto define bioeconomia como um modelo de desenvolvimento produtivo e econômico com base no uso sustentável,...
 
-### 6. [Comissão aprova projeto de combate à discriminação contra pessoas idosas](https://www.camara.leg.br/noticias/1324656-comissao-aprova-projeto-de-combate-a-discriminacao-contra-pessoas-idosas)
-- **published_at:** Tue, 01 Dec 2026 21:12:00 GMT
-- **summary:** Thiago Cristino / Câmara dos Deputados Reimont: "O texto combate o preconceito em sua raiz cultural e assegura a autonomia e a valorização social dos mais velhos" A Comissão de Defesa dos Direitos da Pessoa Idosa da Câmara dos Deputados aprovou o Projeto de Lei 2617/24 , do deputado Pedro Aihara (PP-MG), que prevê medidas de combate à discriminação contra pessoas idosas. A proposta estabelece ações para combater o idadismo (discriminação por idade) e o etarismo (preconceito contra idosos). O texto foi aprovado com emendas da Comissão de Educação. As mudanças alteram o Estatuto da Pessoa Ido...
+### 6. [Impasse adia votação de medida provisória do Desenrola 3.0 em comissão mista](https://www.camara.leg.br/noticias/1325269-impasse-adia-votacao-de-medida-provisoria-do-desenrola-3-0-em-comissao-mista)
+- **published_at:** Wed, 02 Dec 2026 23:35:00 GMT
+- **summary:** Bruno Spada / Câmara dos Deputados Senador Cid Gomes, relator da MP que cria o Desenrola Brasil 3.0 O senador Cid Gomes (PSB-CE) apresentou nesta quarta-feira (2) parecer favorável à medida provisória que cria o Desenrola Brasil 3.0, programa de renegociação de dívidas de pessoas físicas, na reunião da comissão mista que trata da matéria ( MP 1393/26 ). O parecer, na forma de um projeto de lei de conversão (PLV), propõe alterações ao texto original, como ajustes no Minha Casa, Minha Vida, a prorrogação do Auxílio Gás do Povo e novas regras para o pagamento de benefícios do INSS. A votação n...
 
-### 7. [Comissão aprova bolsas para projetos de estudantes superdotados](https://www.camara.leg.br/noticias/1324624-comissao-aprova-bolsas-para-projetos-de-estudantes-superdotados)
-- **published_at:** Tue, 01 Dec 2026 20:41:00 GMT
-- **summary:** Bruno Spada/Câmara dos Deputados Franciane Bayer, relatora na comissão A Comissão de Educação da Câmara dos Deputados aprovou o Projeto de Lei 7164/25, do deputado Amom Mandel (Republicanos-AM), que cria bolsas para crianças e adolescentes da educação básica com altas habilidades ou superdotação desenvolverem projetos. A Lei de Diretrizes e Bases da Educação Nacional (LDB) já reconhece esses estudantes como público da educação especial. O projeto acrescenta apoio financeiro para que desenvolvam iniciativas e tenham acesso a recursos e experiências. Na prática, as bolsas poderão apoiar: proj...
+### 7. [Especialistas apontam irregularidades na veiculação de conteúdos nas redes sociais durante campanha eleitoral deste ano](https://www.camara.leg.br/noticias/1325185-especialistas-apontam-irregularidades-na-veiculacao-de-conteudos-nas-redes-sociais-durante-campanha-eleitoral-deste-ano)
+- **published_at:** Wed, 02 Dec 2026 23:13:00 GMT
+- **summary:** Bruno Spada / Câmara dos Deputados Marcelo Senise: "Milhões de contas são controladas por bots. Quem financia?" Em audiência pública da Comissão de Ciência e Tecnologia da Câmara dos Deputados, representantes da sociedade civil e do governo apontaram indícios de falhas ou atrasos na retirada de conteúdos irregulares do ar, publicações irregulares, derrubada de posts sem justificativas claras e falta de transparência em posts pagos feitos por criadores de conteúdo. Um levantamento do Laboratório de Estudos de Internet e Mídias Sociais da Universidade Federal do Rio de Janeiro (UFRJ) identifi...
 
-### 8. [PEC da Segurança Pública será promulgada nesta quinta-feira](https://www.camara.leg.br/noticias/1324739-pec-da-seguranca-publica-sera-promulgada-nesta-quinta-feira)
-- **published_at:** Tue, 01 Dec 2026 20:35:00 GMT
-- **summary:** Kayo Magalhães/Câmara dos Deputados Votação da PEC da Segurança Pública no Plenário da Câmara A Proposta de Emenda à Constituição (PEC) da Segurança Pública será promulgada nesta quinta-feira (3), às 10h, em sessão do Congresso Nacional, no plenário do Senado. A proposta (PEC 18/25) foi aprovada por unanimidade no Senado no começo de novembro, após passar pela Câmara dos Deputados, em março. O texto aprovado pela Câmara foi mantido pelo Senado , que aprovou apenas emendas de redação. Os principais pontos do texto são: inclusão do Sistema Único de Segurança Pública (Susp) na Constituição; am...
+### 8. [Congresso instala comissão para analisar regras do Imposto Seletivo para 2027](https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027)
+- **published_at:** Wed, 02 Dec 2026 23:07:00 GMT
+- **summary:** Carlos Moura/Agência Senado Reunião de instalação da Comissão Mista da Medida Provisória 1399/26 Foi instalada nesta quarta-feira (2) a comissão mista que vai analisar a Medida Provisória (MP) 1399/26, que define as regras do Imposto Seletivo (IS) para 2027. Criado pela reforma tributária, o novo tributo vai incidir sobre produtos considerados prejudiciais à saúde ou ao meio ambiente, como cigarros, bebidas alcoólicas e veículos. A senadora Eliziane Gama (PSD-MA) presidirá a comissão, e o deputado Reginaldo Lopes (PT-MG) será o relator. Eliziane Gama destacou a relevância da matéria para a...
 
-### 9. [Motta elogia escolha de Alckmin para o futuro Ministério da Segurança Pública](https://www.camara.leg.br/noticias/1324724-motta-elogia-escolha-de-alckmin-para-o-futuro-ministerio-da-seguranca-publica)
-- **published_at:** Tue, 01 Dec 2026 20:13:00 GMT
-- **summary:** Acervo Câmara dos Deputados Motta: "A prioridade é tirar das facções o controle de territórios" O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), elogiou a escolha do vice-presidente da República, Geraldo Alckmin, para o comando do futuro Ministério da Segurança Pública. Em mensagem, Motta destacou a experiência e a capacidade de diálogo de Alckmin e afirmou que o combate às facções criminosas deve ser prioridade, com atuação conjunta entre União e estados. “A prioridade é tirar das facções o controle de territórios e proteger quem vive sob ameaça. Para isso, União e estad...
+### 9. [Câmara aprova regime de urgência para 13 projetos](https://www.camara.leg.br/noticias/1325275-camara-aprova-regime-de-urgencia-para-13-projetos)
+- **published_at:** Wed, 02 Dec 2026 23:05:00 GMT
+- **summary:** Thiago Cristino / Câmara dos Deputados Deputados analisam propostas em Plenário A Câmara dos Deputados aprovou nesta quarta-feira (2) o regime de urgência para 13 propostas. Os projetos com urgência podem ser votados diretamente no Plenário, sem passar antes pelas comissões da Câmara. Confira as propostas que passam a tramitar com urgência: Projeto de Lei 6052/25, da deputada Renilce Nicodemos (MDB-PA), que endurece as penas e as regras de execução penal para o crime de feminicídio; PL 5875/13 , do Senado, que normatiza o compartilhamento de informações da Rede Nacional de Dados em Saúde (R...
 
-### 10. [Comissão mista do Desenrola Brasil 3.0 analisa relatório nesta quarta](https://www.camara.leg.br/noticias/1324552-comissao-mista-do-desenrola-brasil-3-0-analisa-relatorio-nesta-quarta)
-- **published_at:** Tue, 01 Dec 2026 20:07:00 GMT
-- **summary:** Bruno Spada / Câmara dos Deputados Senador Cid Gomes (E), relator, e deputado Jonas Donizette, presidente da comissão mista A comissão mista que analisa a Medida Provisória 1393/26 , que cria o Desenrola Brasil 3.0, reúne-se nesta quarta-feira (2), às 14h30, para apreciar o relatório do senador Cid Gomes (PSB-CE). A reunião será na ala Senador Nilo Coelho, plenário 2 do Senado Federal. Veja a pauta Instalada em 17 de novembro, a comissão é presidida pelo deputado Jonas Donizette (PSB-SP). A MP institui um programa emergencial de renegociação de dívidas de pessoas físicas inadimplentes. O ob...
+### 10. [Comissões debatem acesso de mulheres a cargos de liderança no sistema de Justiça](https://www.camara.leg.br/noticias/1324892-comissoes-debatem-acesso-de-mulheres-a-cargos-de-lideranca-no-sistema-de-justica)
+- **published_at:** Wed, 02 Dec 2026 22:26:00 GMT
+- **summary:** Depositphotos O Supremo Tribunal Federal é um dos alvos de campanhas para que mais mulheres ocupem cargos importantes na Justiça As comissões de Defesa dos Direitos da Mulher e de Legislação Participativa da Câmara dos Deputados realizam, nesta quinta-feira (3), reunião conjunta para debater o acesso de mulheres a cargos de liderança no sistema de Justiça. A audiência será realizada às 15 horas, no plenário 14. Veja a pauta do debate O debate atende a requerimento da deputada Erika Kokay (PT-DF). Segundo a parlamentar, embora as mulheres representem parte significativa das carreiras jurídic...
 
-### 11. [Comissão aprova regras para atendimento no SUS a pessoas com transtornos do neurodesenvolvimento](https://www.camara.leg.br/noticias/1324566-comissao-aprova-regras-para-atendimento-no-sus-a-pessoas-com-transtornos-do-neurodesenvolvimento)
-- **published_at:** Tue, 01 Dec 2026 19:07:00 GMT
-- **summary:** Vinicius Loures / Câmara dos Deputados Geraldo Resende, relator da proposta na comissão A Comissão de Saúde da Câmara dos Deputados aprovou proposta que prevê regras para o atendimento no Sistema Único de Saúde (SUS) a pessoas com transtornos do neurodesenvolvimento. O texto garante ações de habilitação e reabilitação, como terapias multiprofissionais e acompanhamento contínuo, na cidade onde o paciente mora, sob coordenação dos postos de saúde e com encaminhamento a centros especializados nos casos mais complexos. Por recomendação do relator, deputado Geraldo Resende (União-MS), o colegiad...
+### 11. [Câmara aprova transporte gratuito para estudantes de baixa renda nos dias de provas do Enem](https://www.camara.leg.br/noticias/1325234-camara-aprova-transporte-gratuito-para-estudantes-de-baixa-renda-nos-dias-de-provas-do-enem)
+- **published_at:** Wed, 02 Dec 2026 22:21:00 GMT
+- **summary:** Thiago Cristino/Câmara dos Deputados Sessão do Plenário desta quarta-feira A Câmara dos Deputados aprovou projeto de lei que cria o chamado Passe Enem para garantir, com recursos federais, o transporte público coletivo gratuito aos participantes do exame nos dias de aplicação de provas. A medida valerá para aqueles que tenham isenção de taxa por serem de baixa renda. O texto será enviado ao Senado. De autoria da deputada Jandira Feghali (PCdoB-RJ) e outros dez parlamentares , o Projeto de Lei 5072/26 foi aprovado na forma de um substitutivo da relatora, deputada Lídice da Mata (PSB-BA). Seg...
 
-### 12. [Comissão aprova correção de bolsas e auxílios de pesquisa pela inflação a cada dois anos](https://www.camara.leg.br/noticias/1324607-comissao-aprova-correcao-de-bolsas-e-auxilios-de-pesquisa-pela-inflacao-a-cada-dois-anos)
-- **published_at:** Tue, 01 Dec 2026 19:02:00 GMT
-- **summary:** Thiago Cristino / Câmara dos Deputados Sâmia Bomfim: recomposição evidencia a necessidade de institucionalizar mecanismos periódicos de atualização A Comissão de Educação da Câmara dos Deputados aprovou o Projeto de Lei 4144/21 , que determina a correção monetária dos valores das bolsas de estudo e dos auxílios destinados à pós-graduação e à pesquisa científica, no máximo a cada dois anos e de acordo com o índice oficial de inflação (IPCA). De autoria do deputado Paulo Teixeira (PT-SP), o texto insere o reajuste na Lei 4.533/64 e na Lei 8.405/92 , que criaram, respectivamente, o Conselho Na...
+### 12. [Relatório de Educação e Cultura do Orçamento 2027 mostra redução de despesas não obrigatórias](https://www.camara.leg.br/noticias/1325245-relatorio-de-educacao-e-cultura-do-orcamento-2027-mostra-reducao-de-despesas-nao-obrigatorias)
+- **published_at:** Wed, 02 Dec 2026 22:19:00 GMT
+- **summary:** Vinicius Loures / Câmara dos Deputados Deputado Gilmar Machado, relator setorial de educação e cultura O relatório setorial de Educação e Cultura do Orçamento de 2027 ( PLN 24/26 ) indica um aumento de recursos para as duas áreas no ano que vem. Mas o relator, deputado Gilmar Machado (PT-MG), disse que há redução nos valores das despesas não obrigatórias. Ele pediu ao relator-geral, senador Eduardo Braga (MDB-AM), que possa recompor recursos para essas áreas no relatório final. O orçamento da Educação que veio no projeto do Executivo era de R$ 246,3 bilhões, 5,6% maior que o proposto para 2...
 
-### 13. [Área de Assistência Social e Família do Orçamento de 2027 precisa de ajustes para o programa Bolsa Família](https://www.camara.leg.br/noticias/1324590-area-de-assistencia-social-e-familia-do-orcamento-de-2027-precisa-de-ajustes-para-o-programa-bolsa-familia)
-- **published_at:** Tue, 01 Dec 2026 18:57:00 GMT
-- **summary:** Pedro Revillion/Palácio Piratini Programas da área social devem contar com um orçamento superior a R$ 325 bilhões O relator setorial de Assistência Social e Família do Orçamento de 2027 ( PLN 24/26 ), senador Lucas Barreto (PSD-AP), acolheu quase R$ 1 bilhão em emendas apresentadas por deputados e senadores. Com as emendas, o Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome deve contar com um orçamento superior a R$ 325 bilhões para pagar principalmente o Bolsa Família e o BPC . Mas o senador lembra que ainda precisam ser alocados cerca de R$ 22,7 bilhões do cust...
+### 13. [Comissão aprova projeto que regulamenta coleta e análise de dados por polícias ostensivas](https://www.camara.leg.br/noticias/1325163-comissao-aprova-projeto-que-regulamenta-coleta-e-analise-de-dados-por-policias-ostensivas)
+- **published_at:** Wed, 02 Dec 2026 22:17:00 GMT
+- **summary:** Marina Ramos / Câmara dos Deputados Lafayette de Andrada: informações devem ser aproveitadas para subsidiar a prevenção e a apuração de infrações penais A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, nesta quarta-feira (2), proposta que regulamenta as atividades de coleta de dados e análise de informações realizadas pela Polícia Rodoviária Federal, pela Polícia Militar e pelas polícias penais. O texto prevê que o resultado dessas ações será elemento de prova e poderá subsidiar medidas judiciais. O texto aprovado foi o substitutivo do relator, depu...
 
-### 14. [Lei cria o Dia Nacional da Parentalidade, a ser celebrado em 1º de junho](https://www.camara.leg.br/noticias/1324622-lei-cria-o-dia-nacional-da-parentalidade-a-ser-celebrado-em-1o-de-junho)
-- **published_at:** Tue, 01 Dec 2026 18:54:00 GMT
-- **summary:** Thiago Cristino / Câmara dos Deputados Laura Carneiro: é urgente reconhecer e fortalecer políticas públicas que deem suporte às famílias O Brasil passa a ter o Dia Nacional da Parentalidade, a ser comemorado anualmente em 1º de junho. O objetivo é valorizar o papel de pais, mães e responsáveis no desenvolvimento integral de crianças e adolescentes. A Lei 15.561/26 , que cria a data, foi sancionada pelo presidente Luiz Inácio Lula da Silva e publicada no Diário Oficial da União desta terça-feira (1º). A norma já está em vigor. A lei teve origem no Projeto de Lei 3633/25, da deputada Laura Ca...
+### 14. [Comissão aprova projeto que criminaliza o disparo em massa de chamadas telefônicas](https://www.camara.leg.br/noticias/1325105-comissao-aprova-projeto-que-criminaliza-o-disparo-em-massa-de-chamadas-telefonicas)
+- **published_at:** Wed, 02 Dec 2026 22:12:00 GMT
+- **summary:** Vinicius Loures / Câmara dos Deputados Deputado General Pazuello, relator do projeto de lei A Comissão de Segurança Pública da Câmara dos Deputados aprovou projeto de lei que torna crimes o disparo em massa de chamadas telefônicas e o envio de mensagens eletrônicas para oferta de produtos e serviços sem autorização do destinatário. Empresas só poderão realizar contatos comerciais por telefone ou mensagens mediante consentimento prévio, livre, informado e inequívoco do consumidor. O cidadão terá o direito de revogar essa autorização a qualquer momento. O texto aprovado é a versão do relator,...
 
-### 15. [Medida provisória permite prorrogação de contratos temporários para emergências ambientais](https://www.camara.leg.br/noticias/1324466-medida-provisoria-permite-prorrogacao-de-contratos-temporarios-para-emergencias-ambientais)
-- **published_at:** Tue, 01 Dec 2026 18:48:00 GMT
-- **summary:** Cícero Pedrosa Neto/Amazônia Real Floresta Amazônica registrou recorde de incêndios em novembro A Medida Provisória 1401/26 permite ao poder público prorrogar por até dois anos os contratos temporários de brigadistas que atuam no combate a emergências ambientais. O objetivo é garantir a continuidade das ações de prevenção e enfrentamento a incêndios florestais, que nos últimos meses têm se acentuado em vários pontos do país, principalmente na região Norte. A Amazônia brasileira registrou em novembro o maior número de queimadas para esse período desde 2004, segundo o Instituto Nacional de Pe...
+### 15. [Orçamento de Defesa para 2027 é 3,2% maior que o do projeto de 2026](https://www.camara.leg.br/noticias/1325147-orcamento-de-defesa-para-2027-e-32-maior-que-o-do-projeto-de-2026)
+- **published_at:** Wed, 02 Dec 2026 22:01:00 GMT
+- **summary:** Força Aérea Brasileira Projeto FX-2, de aquisição dos caças Gripen, teve maior incremento no Orçamento 2027 O relatório setorial de Defesa do Orçamento de 2027 ( PLN 24/26 ) indica recursos de R$ 149,5 bilhões para o ano que vem, valor 3,2% maior que o proposto para 2026. O relator, deputado Marcelo Álvaro Antônio (PL-MG), disse que existe aumento dos investimentos do setor. “Vale destacar incremento nos investimentos do Projeto FX-2 – aquisição dos caças Gripen –, que teve um aumento de aporte da ordem de 113% no Orçamento de 2027 em relação ao projeto de 2026, ao passo que o programa das...
 
-### 16. [Comissão aprova programa de recuperação ambiental para pequenos produtores da Amazônia](https://www.camara.leg.br/noticias/1324563-comissao-aprova-programa-de-recuperacao-ambiental-para-pequenos-produtores-da-amazonia)
-- **published_at:** Tue, 01 Dec 2026 18:38:00 GMT
-- **summary:** Kayo Magalhães / Câmara dos Deputados Texto aprovado é o substitutivo do relator, Henderson Pinto A Comissão de Agricultura, Pecuária, Abastecimento e Desenvolvimento Rural da Câmara dos Deputados aprovou proposta que cria o Programa de Recuperação Ambiental Assistida (PRAA) para pequenos produtores rurais da Amazônia Legal , com prioridade para Roraima. O texto facilita a regularização ambiental de agricultores familiares e de donos ou posseiros de imóveis com até 4 módulos fiscais . Pela proposta, o produtor terá orientação técnica gratuita para recuperar áreas desmatadas e prazo de até 2...
+### 16. [Emendas parlamentares aumentam Orçamento 2027 para Justiça e Segurança Pública em mais de R$ 700 milhões](https://www.camara.leg.br/noticias/1325199-emendas-parlamentares-aumentam-orcamento-2027-para-justica-e-seguranca-publica-em-mais-de-r-700-milhoes)
+- **published_at:** Wed, 02 Dec 2026 22:00:00 GMT
+- **summary:** Vinicius Loures / Câmara dos Deputados Senadora Tereza Cristina, relatora setorial de Justiça e Segurança Pública Com o acolhimento de emendas parlamentares, o relatório setorial de Justiça e Segurança Pública do Orçamento de 2027 ( PLN 24/26 ) elevou os recursos para o setor de R$ 27,5 bilhões para R$ 28,2 bilhões. A relatora, senadora Tereza Cristina (PP-MS), lembrou no texto, porém, que a maior parte dos gastos é feita pelos estados e municípios e não entra nesta conta. Os recursos do orçamento federal são destinados principalmente para a Polícia Federal, Polícia Rodoviária Federal e Fun...
 
-### 17. [Comissão aprova incentivo a tecnologias de conforto no transporte público urbano](https://www.camara.leg.br/noticias/1324569-comissao-aprova-incentivo-a-tecnologias-de-conforto-no-transporte-publico-urbano)
-- **published_at:** Tue, 01 Dec 2026 18:31:00 GMT
-- **summary:** Thiago Cristino / Câmara dos Deputados Deputado Diego Andrade, relator do projeto de lei A Comissão de Viação e Transportes da Câmara dos Deputados aprovou proposta que inclui o incentivo a tecnologias que aumentem o conforto dos passageiros na Política Nacional de Mobilidade Urbana ( Lei 12.587/12 ). Por recomendação do relator, deputado Diego Andrade (PSD-MG), o colegiado acolheu o substitutivo aprovado pela Comissão de Desenvolvimento Urbano ao Projeto de Lei 1469/24, do deputado Fábio Teruel (MDB-SP). O projeto original tornava obrigatório o sistema de ar-condicionado nos ônibus do tran...
+### 17. [Relator propõe reduzir maioridade penal de 18 para 16 anos para todos os crimes; votação será no dia 8](https://www.camara.leg.br/noticias/1325227-relator-propoe-reduzir-maioridade-penal-de-18-para-16-anos-para-todos-os-crimes-votacao-sera-no-dia-8)
+- **published_at:** Wed, 02 Dec 2026 21:59:00 GMT
+- **summary:** Kayo Magalhães / Câmara dos Deputados Reunião da Comissão Especial sobre Maioridade Penal (PEC 32/15) O relator da Comissão Especial da Câmara dos Deputados sobre Maioridade Penal, deputado Mendonça Filho (PL-PE), apresentou nesta quarta-feira (2) parecer que propõe reduzir de 18 para 16 anos a maioridade penal no Brasil, para qualquer crime (não apenas os hediondos). Os integrantes da comissão pediram vista para aprofundar a análise do texto, o que levou o presidente do colegiado, deputado Aluisio Mendes (Republicanos-MA), a adiar a votação para a próxima terça-feira (8). Segundo Mendes, o...
 
-### 18. [Comissão aprova venda a policiais e bombeiros de armas excedentes das corporações](https://www.camara.leg.br/noticias/1324508-comissao-aprova-venda-a-policiais-e-bombeiros-de-armas-excedentes-das-corporacoes)
-- **published_at:** Tue, 01 Dec 2026 18:21:00 GMT
-- **summary:** Thiago Cristino / Câmara dos Deputados Alberto Fraga: proposta elimina desperdício de patrimônio útil e gera receita A Comissão de Segurança Pública da Câmara dos Deputados aprovou projeto de lei que autoriza estados e Distrito Federal a vender armas de fogo excedentes ou substituídas de seus arsenais a policiais civis, policiais militares e bombeiros militares da ativa e da reserva. O texto aprovado é a versão do relator , deputado Alberto Fraga (PL-DF), para o Projeto de Lei 1378/26 , do deputado Junio Amaral (PL-MG). O relator manteve a possibilidade de transferência das armas, mas estab...
+### 18. [Câmara fará esforço concentrado nas três semanas que antecedem o recesso](https://www.camara.leg.br/noticias/1325235-camara-fara-esforco-concentrado-nas-tres-semanas-que-antecedem-o-recesso)
+- **published_at:** Wed, 02 Dec 2026 21:49:00 GMT
+- **summary:** Marina Ramos / Câmara dos Deputados Motta preside a reunião do Colégio de Líderes O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), afirmou que a Casa fará um esforço concentrado nas três semanas que antecedem o recesso parlamentar. Segundo ele, os deputados devem votar matérias pendentes e temas considerados importantes para o país. “Na reunião de líderes de hoje, decidimos fazer um esforço concentrado nestas três últimas semanas antes do recesso. Vamos trabalhar para votar as matérias que ainda estão pendentes e os temas importantes para o país. O trabalho já começou, co...
 
-### 19. [Comissão aprova criação de sistema nacional para integrar dados das forças policiais](https://www.camara.leg.br/noticias/1324462-comissao-aprova-criacao-de-sistema-nacional-para-integrar-dados-das-forcas-policiais)
-- **published_at:** Tue, 01 Dec 2026 17:48:00 GMT
-- **summary:** Vinicius Loures / Câmara dos Deputados Aluisio Mendes: a segurança pública convive hoje com um déficit informacional que compromete todas as suas etapas A Comissão de Segurança Pública da Câmara dos Deputados aprovou projeto de lei que cria o Sistema Nacional Informatizado de Acompanhamento Operacional das Forças Policiais Brasileiras, por meio de uma plataforma na internet. O texto aprovado é a versão do relator, deputado Aluisio Mendes (Republicanos-MA), para o Projeto de Lei 6968/25, de autoria do deputado Duda Ramos (Pode-RR). O substitutivo mantém a criação do sistema, prevista na inic...
+### 19. [Câmara aprova prorrogação de regra que facilita financiamentos à inovação pelo BNDES](https://www.camara.leg.br/noticias/1325194-camara-aprova-prorrogacao-de-regra-que-facilita-financiamentos-a-inovacao-pelo-bndes)
+- **published_at:** Wed, 02 Dec 2026 21:46:00 GMT
+- **summary:** Thiago Cristino/Câmara dos Deputados André Figueiredo, relator do projeto de lei A Câmara dos Deputados aprovou projeto de lei que prorroga de 2026 para 2030 o prazo final de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) destinados a financiar projetos de inovação. A proposta passou pelo Plenário e será enviada ao Senado. De autoria do deputado Alencar Santana (PT-SP), o Projeto de Lei 3402/26 foi aprovado com um substitutivo do relator, deputado André Figueiredo (PDT-CE). O texto altera a Lei 13.483/17 para estender até 2030 a remuneração pela Taxa Referencial (TR)...
 
-### 20. [Relatório setorial de Poderes de Estado no Orçamento 2027 aponta divergências sobre limite de despesas com pessoal](https://www.camara.leg.br/noticias/1324530-relatorio-setorial-de-poderes-de-estado-no-orcamento-2027-aponta-divergencias-sobre-limite-de-despesas-com-pessoal)
-- **published_at:** Tue, 01 Dec 2026 17:23:00 GMT
-- **summary:** Depositphotos Relatório encontrou discrepância nas despesas com pessoal do Poder Judiciário O relatório setorial de Poderes de Estado e Representação do Orçamento de 2027 ( PLN 24/26 ) envolve recursos de R$ 130,8 bilhões, a maior parte para o Poder Judiciário. O total é 6,9% maior que o da proposta de 2026. O relator, senador Giordano (Podemos-SP), disse que foi identificada uma discrepância de R$ 2 bilhões nos limites para despesas com pessoal do Poder Judiciário, Ministério Público e Defensoria Pública em relação ao que prevê o projeto da Lei de Diretrizes Orçamentárias ( LDO ) de 2027 (...
+### 20. [Deputados aprovam urgência para projeto sobre compartilhamento de informações pelo SUS; acompanhe](https://www.camara.leg.br/noticias/1325137-deputados-aprovam-urgencia-para-projeto-sobre-compartilhamento-de-informacoes-pelo-sus-acompanhe)
+- **published_at:** Wed, 02 Dec 2026 21:15:00 GMT
+- **summary:** Thiago Cristino/Câmara dos Deputados Sessão do Plenário desta quarta-feira A Câmara dos Deputados iniciou a Ordem do Dia do Plenário e aprovou requerimento de urgência para o Projeto de Lei 5875/13 , que normatiza o compartilhamento de informações da Rede Nacional de Dados em Saúde (RNDS) e o uso da Plataforma SUS Digital. A proposta é de autoria do Senado. Os projetos com urgência podem ser votados diretamente no Plenário, sem passar antes pelas comissões da Câmara. Financiamentos para inovação Os deputados analisam agora o Projeto de Lei 3402/26, do deputado Alencar Santana (PT-SP), que p...
 
 ---
 
@@ -230,81 +230,81 @@
 - **published_at:** Wed, 25 Nov 2026 12:26:00 GMT
 - **summary:** Mega da Virada 2026: saiba quais estados mais venceram o concurso especial CAIXA Notícias
 
-### 2. [Mega da Virada 2026: conheça os maiores prêmios - CAIXA Notícias](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaTQ0TUNtWmZqSHVYaUVabC1OSVdFYTJVMUw2aldBYVNYODNWaGw5QjFNeFZGZ0JYbmVQWjVMTkFmWTU0ZzZKV3VlTnVUWFFXSnNEWERsZXhuLWJTOXI4dFVTWHFaQS12QnVKZXhTZ3ROUHQ2ME9IWTFMRmdSV3JndFowQWZsVmFydmU2X3g3bXBlSUxiNVgzZlNxWncyZXZTZ09EQ3R0ZnVEWldlaWhYa3BXalJTNmhQNTdfMzVYcHVzYm8?oc=5)
-- **published_at:** Mon, 23 Nov 2026 08:00:00 GMT
-- **summary:** Mega da Virada 2026: conheça os maiores prêmios CAIXA Notícias
+### 2. [Prêmio para a Mega da Virada está estimado em R$ 850 milhões - CAIXA Notícias](https://news.google.com/rss/articles/CBMi1AFBVV95cUxNaWZiaGpoNDZvekNwOUNvVDlnOWdzWVZlUUs4LUlVVDBwNmdTSlUzaklpSmR6VG1udHBtYkttbk1xNVBxYnB6eEhHNGk1STlTSndFbjRrU0tLNXpRcVdoSU1WWkE4UUVQeVpvRXFobDVyQm9QT3RTeVlTR1MtUy1Ock1SZGpwcDhSM2hwbTl5a0VLcmpvdUJtQ0hZT1NaeF95UGgxT2Q5b2Z3U251M09qb0pfMmkyS1FqX0ZlLWQwRm5tMWhJR0plYUZ6bXJlMmRUMDZidg?oc=5)
+- **published_at:** Fri, 31 Oct 2025 07:00:00 GMT
+- **summary:** Prêmio para a Mega da Virada está estimado em R$ 850 milhões CAIXA Notícias
 
-### 3. [Caixa Loterias lança Quina Friday - CAIXA Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWlITEFNYnNaSmt3OU41LWNTLWVaNldEQ2NEM2hNaGVGZnVGRzZVbXJhQ1lUR2ZjZy0teVpoajZJckhoME5saG8yU1FtdWc5bVFqLTZLZy1MWTlqRVZWbmpDdVpITUVFZFdYZDhTQTNOOXF2M3oybHVibGhLR1Q0dDExTDFEMTVVTDdFQU9RbFllVUVhc1JQd1hOM0dsUjBla1FXNFBQU21ocnp5bTVjOWdURGdjU3VDbXc?oc=5)
-- **published_at:** Wed, 18 Nov 2026 08:00:00 GMT
-- **summary:** Caixa Loterias lança Quina Friday CAIXA Notícias
-
-### 4. [Loterias Caixa sorteiam R$ 162 milhões neste domingo - CAIXA Notícias](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTW9zVk1POG9GMkszdmlzV1NBSkRuVzljQ1NnT1hrVGtSeVFSaXNxaDFVV3VDdFZvd25RN1NPM18tdjZRSjhCNHFXSUhEeGRGZVVraUNpWjVtS0s3dmlyV3JJbGV6cmR4OTNqWTZUclRxTnA1bVdER0ZTMXQ0ZVQ0NlY2eXlBVGVzSy0yTHhEVlNMb2FTQjdDRWtObjE1YXA1ekhqcUlldzMxWlhoaFFPTWl3VS1nZm16Q3p5UmhaZHBzcmZhNDBEY0pfSQ?oc=5)
-- **published_at:** Fri, 27 Nov 2026 17:52:00 GMT
-- **summary:** Loterias Caixa sorteiam R$ 162 milhões neste domingo CAIXA Notícias
-
-### 5. [CAIXA Cultural Fortaleza recebe o espetáculo A Invenção do Nordeste - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8wFBVV95cUxQejh5SGVfbE5qY2MxbGUxcnJzd1dpelNlY3VpVXZtc3hVeDB0Q21XVmRPenRLMGpoMmxpYmdlRGphS1plaGhEWmtwM3FhR3pWYVBYaGRjUzViMUtpUDM0V3V3alRYXzZwbk1Fd1hZb19Ra2lySEotdkhzU3kwOGRpUExHcGpfNElFczdyT1ZXdXdUbW1zdWs2aWotRkJqT2h2bGxxZXNhRUstLUlrcTkzVThIUmZHQW5QcnVxSU1ibGItVjlta1k4N3VDd3N4SXhWeWcyTEl5cENlMjk3UGt1RnRmY3cxdGtOYmRuTWs1Z1NiQms?oc=5)
-- **published_at:** Wed, 09 Sep 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Fortaleza recebe o espetáculo A Invenção do Nordeste CAIXA Notícias
-
-### 6. [CAIXA Cultural Curitiba apresenta o grupo Barbatuques - CAIXA Notícias](https://news.google.com/rss/articles/CBMiywFBVV95cUxOd2FJUC1CUkxmUVlYUlVpTWV6ZWpVTlFZcXl3MWJTWXhPM3F2RWE4bE5aODlTX1YzajI2Ti1mT1NXOGtBUjZzMGdoSkxaWEgzNzZiVms0WFVUXzZCcElxWjVmVFFDMzh2N1dSU2ctaVFnY1MxcnY3X0RDODRfYVYyTVZjYTBsalBrYU9nWmdFMWFZRFF1cDNWaVNlR0ZueS1FalJ1QmNKQVpTc0l6V3BnVklnajR4eVVyLWhldWNQb3NkbzYyU3VMaF9fNA?oc=5)
-- **published_at:** Thu, 01 Oct 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Curitiba apresenta o grupo Barbatuques CAIXA Notícias
-
-### 7. [Como se organizar para comprar um imóvel em 2026 - CAIXA Notícias](https://news.google.com/rss/articles/CBMizgFBVV95cUxNUDZMTnRMYVVGUmt6aDZDRjhWMkJkZjRzaGJWUmFIVG1xdEFDb2pEVGdCUFBGQ3BaTUtSRlU3YnJLdFFpTTNhUWctcE5mdW44eWR2dmltTE85M2lac0RldnZlVlFjQWxXTFVkM3FRUjhhcy0xbndCTnNtWmdzRC1uNU5namNfM1c4YlFSZVluVDNlOWF0REtNX0FENHBscFlnVGhfeXdUQzBoSU5EWW43Q3pIUl9RWEpEaFNIeU9vcUJyRWNFeGxKTFVVTjdLUQ?oc=5)
-- **published_at:** Tue, 03 Feb 2026 08:00:00 GMT
-- **summary:** Como se organizar para comprar um imóvel em 2026 CAIXA Notícias
-
-### 8. [Começam apostas para Dupla de Páscoa 2026 - CAIXA Notícias](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1laNE54emE4a01CNW9lS2drWjVUR3ZUM2N2VWZ1V3FENmJWcEN5UVYtVXJJdFd3RUp2YVFPdnBWM3M0RDl2eHIyaGl1S2pQNU9UVm5SOVpPRGM3dUthbkRRdGhHLUtvQS1KOEwxRFMzREU4RUFVbXJGQnpLODVYYmhyMzhDTmNKVkR1ZVVnRm5mcEhfdDg2STAzNVBzbkxzM3FOYmVWWHVtaXh1NUxVQTE3WlZSbGtXU2R6ZC1Fdw?oc=5)
-- **published_at:** Wed, 04 Mar 2026 08:00:00 GMT
-- **summary:** Começam apostas para Dupla de Páscoa 2026 CAIXA Notícias
-
-### 9. [CAIXA Cultural São Paulo recebe o espetáculo “Egoísta” - CAIXA Notícias](https://news.google.com/rss/articles/CBMizwFBVV95cUxPQk8wZkFLbHhiQWJ1NjFrV2s3UkVxTUhYRWlYNUVPb0kzc3BCR0VHTlA5bFZvcV80eG9ndm02V2V5SGRZREU0ZG5LYmxINEZXRmN1dTh4RkxIU1NITXdnSThMRVlKX0VNS25Ec3IxZGp5REJqYjMzSllrU1ZrYU93SWhGSkVtNy1FcGNaUTRjSmlDOXdTalNzaDZjNFhRYm9HTFVxMFZOUlFJZGFjVFJjR044ckxGSVQzLTYzMmYyTHhLWERJenQ3TUEzanM1QUk?oc=5)
-- **published_at:** Wed, 26 Aug 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural São Paulo recebe o espetáculo “Egoísta” CAIXA Notícias
-
-### 10. [CAIXA Loterias estende horários das apostas - CAIXA Notícias](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc1JVa3R0ZUR5SXpHYU5SdkVpcHc3V3R1N1lRSVZnYjNCbDFtd1d2NXQyUUFMQmR1Ti1HV1BRNVZYMDlXc2lYN0hwQnRhdFNiY2xka0U1T2hja080WnRxSjJuSlhhdEltWl9JMHU2YUtnVlFVN2dqMGlWeXJXZ0t6bzBHTEpkV2xXMjd6R1h1OHQwLVpseGZHREZ4Z2FPYklzd1NWa25vSjZUODZJOGR1M1ZUUjItR05BbGtv?oc=5)
-- **published_at:** Tue, 03 Nov 2026 14:07:27 GMT
-- **summary:** CAIXA Loterias estende horários das apostas CAIXA Notícias
-
-### 11. [Saque-Aniversário do FGTS: CAIXA inicia segunda etapa de liberação de valores - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSWFVTktCTUt3dEJrMmpGVnZRaGw3VmNyX1RyZEV0SGt6LWYzQXN5MkRLT1hGdFRhLUpONmMwWFF3S0phTWNUV2JRc2hwN2ZhLVR2QmtFT2VSVlZtU1Y3VGJCN2pTZk5XdGZ3VEx0ZkNaYW54bXJhUjJYdnR6eFlrYmpjMFhpemJwTDJGWVFLSnQ2VU1iZUc3Y29GZEdPRnN2VnM4ckE1NldUNGMxVjZiaVl6cEpQUmRHOFkzMTlkRDZKQkdUZFJwTkpFeUVrSks5cFVnN3hGelFGWDBvOFlaZkxZVlBqNDZWX3c?oc=5)
-- **published_at:** Fri, 30 Jan 2026 08:00:00 GMT
-- **summary:** Saque-Aniversário do FGTS: CAIXA inicia segunda etapa de liberação de valores CAIXA Notícias
-
-### 12. [CAIXA volta a permitir mais de um financiamento imobiliário pelo SBPE - CAIXA Notícias](https://news.google.com/rss/articles/CBMi4wFBVV95cUxPajNhbFNVUnFfNmR0OFY2bFo3YXRsc3RZWlY0VGZsdWdvNFhjRnZpNks3SXdCTmh3RjNwMExWLXZTRkhnR3VkaThXZDhQb25qV2NrZ2ZtSGJSakVqbllsR2NVZ3Vka0t2azNzQmZDeTBCYWY4N19QNTA1QkdOa09EUldiVXV6cmppUkZJd3JIenFUcWNwRERKUHZTSUoyYUFHZjVSU2tmM0VMSGlpWm5TQndVRHlOempPamwyVlNmQ0lWOFJ0NlpXdGYzWGhaMVR1ZHprWHNXVEhzaEh4Q2ppOC1Uaw?oc=5)
-- **published_at:** Tue, 09 Dec 2025 08:00:00 GMT
-- **summary:** CAIXA volta a permitir mais de um financiamento imobiliário pelo SBPE CAIXA Notícias
-
-### 13. [Mega-Sena terá cinco sorteios na última semana de outubro - CAIXA Notícias](https://news.google.com/rss/articles/CBMi0gFBVV95cUxPd0hSS1d0cDRSSVFUV0tCd1FrMFFCa3duRzdhTUxhZnAtR1k1UE9MWnQ1NjRJSHRXaGJhcHpiV2JMdFdFTENUZHhJRWM2ckd6TVhlSDRRVW5wZC15cVpHeEUtdURteUtyQUFQS0lLVGcwYnhOY1NrTnRhQ0Q2ZS1JUGlENmtSZXBUeU5US3MzQWJ5UTdxcEFNQ0p0ZmttOHc3aEY4WTZueXlOeFpqaEZaRzc4dzNyejc2R0FHRG9INngyMlc4bmhzVlE4LVFYejZ5aFE?oc=5)
-- **published_at:** Tue, 29 Sep 2026 07:00:00 GMT
-- **summary:** Mega-Sena terá cinco sorteios na última semana de outubro CAIXA Notícias
-
-### 14. [CAIXA Cultural São Paulo recebe edição 2026 do Festival Palco Brasil - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOWtPZXBXbm5UcVN6WjJSV25ocVpralI1NDBFd0pqcjNmVVdkSHo5ZG1CRWtDeGp4Z1pHYWUyTEtzck81TWlXNTJmS00xX015Wk5GMUU1aVdTUU9Sb1dnM3pkamFNdjd1UU9Vbll1aWREZDEyV2lRa1pRTXB4cTdXUE0tUV9iTlFQWVFaVG1nR081NUoycHZabGd6TnVHbHk4cTlma2lkRDhlcG9TVTdKbmo0NXM5VEtXN3IwdlctRHNTUjFBcjJxd3kzOXg2dXhsVllTWHc4YnYydmRkNXc?oc=5)
-- **published_at:** Fri, 14 Aug 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural São Paulo recebe edição 2026 do Festival Palco Brasil CAIXA Notícias
-
-### 15. [Exposição “Rembrandt – O Mestre da Luz e da Sombra” chega à CAIXA Cultural São Paulo - CAIXA Notícias](https://news.google.com/rss/articles/CBMirAJBVV95cUxNVWxZQWlIUHowNWtqUzdCcWNxZUdaQ3dfUmlaZW96Zkx0QWZqUTd6ZDJQRm5PRWNDWkFmZ3Y0XzF3ckM5aGQ2RE1Ed095UEcxNWRoT25mT01HU3JNcnJjb3NBLU1URUh4Vl9JUHFRaGdTTmNpcUxtMFBLcVhpZzJrS0FGYlgtaElxRnRiVzZQc1FqbFlRVjNzWmxGYzlheTVraFR6aHdEdjRBN3N3M0QyQTViTXdzZlV3NVh6YnVIWS13UUFFWlJDaVJ5UW5oV3RmRnlJTWdoYTduc1FWZUpiQ1pjRU10dHlDcDFFQm1ZQ3hmZlFCR1VWZUNMRjNxeE8tWFd5SnB1TXAxU1lFeGdXSHpoS2JSTUt5dFc5QkZUWUxQX0FHallueVZKWjU?oc=5)
-- **published_at:** Tue, 21 Jul 2026 07:00:00 GMT
-- **summary:** Exposição “Rembrandt – O Mestre da Luz e da Sombra” chega à CAIXA Cultural São Paulo CAIXA Notícias
-
-### 16. [CAIXA Cultural Brasília recebe a peça “Elogio da Loucura”, de Erasmo de Rotterdam - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6wFBVV95cUxQS1hEN1hTbzBucVdod0J4a1lYdTVuZEhnMEkwVWQwY3dMRXBhM0tEU0M1MTBZd3VTWXNOQVZFekRCZG1fZjEyRUE5OGNTRnk0czVUYS1TUzR2d3lPUjF4ME83azY5aGZvZ29XcmsxWVpka3VwSDc1NHVQMUdOUGRvVzYxVldIVi03bWpfbUY4TlcybG5XaEdJb1U2clhUTHJoazlzNUFKbW9mTXJiSWUzXzJ2bmc0SmVQelJVUWdkd0ZGckp2X25uZUJobnNIMHpnNy1ZcllocVFTVTFrdWZJZlJrZnRkU3JsaDN3?oc=5)
-- **published_at:** Tue, 18 Aug 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Brasília recebe a peça “Elogio da Loucura”, de Erasmo de Rotterdam CAIXA Notícias
-
-### 17. [CAIXA inicia pagamento do Abono Salarial 2026 na próxima segunda-feira (16) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd3NXblZpVmVzbnE1dFFhSHBDZ0JuVDhHcUFQREVRcmxla0NON0Q0UHRSZnR6U2xkeVdiT09Rclo1aHNsM0MxaFlUQlZHVVQ0UjJUQkJkOENvcm5PVjZWSDZ3MU5JSmRGaldIZi1Oa0JPNUxReVR6VnNtbFpYYWRyT3Q0dFZ4T0FObFlTWEZYU0EzN2NWUVZ2ZVRUM3JVWHlBNlo0WVhrV2J1eEJvQzhIR013MldOcjhUcE9EUUMxblBmbmlYWjJvMFlkeXloMFBKYjNOVjNXeUhhUzIzZmc2REVaTjhHczE5?oc=5)
-- **published_at:** Fri, 13 Feb 2026 08:00:00 GMT
-- **summary:** CAIXA inicia pagamento do Abono Salarial 2026 na próxima segunda-feira (16) CAIXA Notícias
-
-### 18. [Mega-Sena pode pagar R$ 3 milhões nesta terça-feira (22) - CAIXA Notícias](https://news.google.com/rss/articles/CBMiygFBVV95cUxNb0U5WHlRQ2RXcGQzZmJTd2ZRRElSNG13ODR0QmNQVC03bXVkWGZkVll1QWk2ZHdjcFVlc1NtYlpGYm1ITkd6dkFjSDRlRFNiT2k2RzVVdjh2ZXhzZWd3MjJIZUJsVFlYd01yR3RBQTZweFZKTjJlYUNpTXVsMnJBM0k0TERMb0xDUnF5VlFwc3BSMFUwR3ZuN1JsRWVRcUt0TDByQ1pMSWp4Y2ZPYTJ0QThFS3BPUWF3dE9DQl9neEpLc040SU5hRVRR?oc=5)
-- **published_at:** Tue, 22 Aug 2023 07:00:00 GMT
-- **summary:** Mega-Sena pode pagar R$ 3 milhões nesta terça-feira (22) CAIXA Notícias
-
-### 19. [Lotofácil da Independência 2026 inicia suas vendas - CAIXA Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkhPQ21jeFJPOHVrUDlpMC1ZejhJM3FKSGNTWGlJenFSeGNvSGtRcFB3WTJyR1Ztb2IxTjZBNlR5R285UFBISDUtZmJxbkRkV3pnTnUxcG1RY2kwNlZFUS1ieXhhUE52U1RpMHFjR3dEUkJTb2FYcTdSYVd0LWRnTGhCTld5UmNSeE40UlJ1LUZ2QnN3OVZvank0WGU0bXBnU3lsblVXWUk5N2Jtalh2Z0YyVDJBQWZyRHRRTEVkbWw0WHFS?oc=5)
+### 3. [Lotofácil da Independência 2026 inicia suas vendas - CAIXA Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkhPQ21jeFJPOHVrUDlpMC1ZejhJM3FKSGNTWGlJenFSeGNvSGtRcFB3WTJyR1Ztb2IxTjZBNlR5R285UFBISDUtZmJxbkRkV3pnTnUxcG1RY2kwNlZFUS1ieXhhUE52U1RpMHFjR3dEUkJTb2FYcTdSYVd0LWRnTGhCTld5UmNSeE40UlJ1LUZ2QnN3OVZvank0WGU0bXBnU3lsblVXWUk5N2Jtalh2Z0YyVDJBQWZyRHRRTEVkbWw0WHFS?oc=5)
 - **published_at:** Mon, 20 Jul 2026 07:00:00 GMT
 - **summary:** Lotofácil da Independência 2026 inicia suas vendas CAIXA Notícias
 
-### 20. [CAIXA Cultural Brasília apresenta monólogo de Othon Bastos - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNOGpHdWtvaUVOM0Zmdmh4QzlJYWFEbDVuSGxiX0puanlBeEhvenlaYW1UdGMzUXNWaDVCZENYMVdfYW1NVm5QWDNtaDc0THlxaDNiTVE0Umo1M3IyVE5EdEk0UHhQWHBFVjd0ejl6RUtQblQyVzRpU3JDaGpOa3hwLTJrMkNJZFhhX1FUYTlwSHVGb2tpNVExbXc5SHFZUEMtNDNRd0ZaZXVWeEdKZTI1eE15NkRJTG9HMkpNTDVkdXA2MmQybTdGclVnLW1MaFVRaWJ0TjJEV0NtdDIwZnc?oc=5)
-- **published_at:** Wed, 29 Jul 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Brasília apresenta monólogo de Othon Bastos CAIXA Notícias
+### 4. [Mega da Virada 2026: conheça os maiores prêmios - CAIXA Notícias](https://news.google.com/rss/articles/CBMiwwFBVV95cUxNaTQ0TUNtWmZqSHVYaUVabC1OSVdFYTJVMUw2aldBYVNYODNWaGw5QjFNeFZGZ0JYbmVQWjVMTkFmWTU0ZzZKV3VlTnVUWFFXSnNEWERsZXhuLWJTOXI4dFVTWHFaQS12QnVKZXhTZ3ROUHQ2ME9IWTFMRmdSV3JndFowQWZsVmFydmU2X3g3bXBlSUxiNVgzZlNxWncyZXZTZ09EQ3R0ZnVEWldlaWhYa3BXalJTNmhQNTdfMzVYcHVzYm8?oc=5)
+- **published_at:** Mon, 23 Nov 2026 08:00:00 GMT
+- **summary:** Mega da Virada 2026: conheça os maiores prêmios CAIXA Notícias
+
+### 5. [Caixa Loterias lança Quina Friday - CAIXA Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWlITEFNYnNaSmt3OU41LWNTLWVaNldEQ2NEM2hNaGVGZnVGRzZVbXJhQ1lUR2ZjZy0teVpoajZJckhoME5saG8yU1FtdWc5bVFqLTZLZy1MWTlqRVZWbmpDdVpITUVFZFdYZDhTQTNOOXF2M3oybHVibGhLR1Q0dDExTDFEMTVVTDdFQU9RbFllVUVhc1JQd1hOM0dsUjBla1FXNFBQU21ocnp5bTVjOWdURGdjU3VDbXc?oc=5)
+- **published_at:** Wed, 18 Nov 2026 08:00:00 GMT
+- **summary:** Caixa Loterias lança Quina Friday CAIXA Notícias
+
+### 6. [Blue Friday Caixa traz condições promocionais para clientes do banco - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxPZFJzNHdVVjQ3R0VTb3Y2QTVtMDVfeFgtV0x5cXk5a3hsXzhTQW9Hbk95NTFiNnhKT0YwOTFJZWo4MVppb0dYY09TZllkTzlYSHN4QlF4eTlzV1A2cjRXWFpXWFQ5TTFOWVhqWTd0UWI1QjFDUFdNYTkyYWpING9RLW5kZFowSnlPX01SWXhUSjVYWFdQN21Wa2MyMDlRR0w0SlFHSmV2ak5EX2d4THRYekFQcXhLTHVsY3YwS2QzbHZxUm1DRV85NmVtRjZwMUdBVEJQVE5Ya0p3THZ6YkMtMnZ0V2pDZlZyREpZVVN3?oc=5)
+- **published_at:** Thu, 19 Nov 2026 08:00:00 GMT
+- **summary:** Blue Friday Caixa traz condições promocionais para clientes do banco CAIXA Notícias
+
+### 7. [Caixa disponibiliza Saque Calamidade para quatro municípios baianos - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMnBXc1hJeE1xOGdwanFMMWlOVG53d0ZpY3NpaFNMbU1Pb3hVVUQ2bGpicTVKUGJ2TmhfSXdXZU1zLWQtR3Y4VU5IYVY5TFlha1pOZzlVNkQzMEY2SmtTaDJJSVlwbTYyd3BvekdsbXZFdUNpamMwd0oxdWh0bHpjZndrcS1lT3hQQ19BeEZEb0RFRFJDeDZhZ1Z0V1VWTDhPbUZacjdHOXJRWGsycncwejV4YnJ0Y0dQWUtYSHFOa0dza1hVYkJiZmF3LVljbWFSeDlmOHU4SFg0RWtzcEVN?oc=5)
+- **published_at:** Fri, 27 Nov 2026 20:04:00 GMT
+- **summary:** Caixa disponibiliza Saque Calamidade para quatro municípios baianos CAIXA Notícias
+
+### 8. [CAIXA inaugura primeira Agência Singular em Santos (SP) - CAIXA Notícias](https://news.google.com/rss/articles/CBMiywFBVV95cUxPalZuQzFGdFB4OXJVdmF4S1FzX0swYzBYMThnOGtkclhEaXNzWGI1MThsMGdScWpxSThuZGpadnlKbjY0dE5rRzQyblJQWWF5WnBDWWl5U0t2b2hwY0N5TklyX2FhWUEwNjJuMWhxRHpObGhlVTNocGhqeHByYjVnUFh1RGdHYlpzM1M0cmthaHFtMGlQbjUxYmNwRUFCanJRcGFvcXRteEUwbVpnaWxtRHhsYVVzbEJwQ3FqRGVQM1NjT242cTEwd1hKUQ?oc=5)
+- **published_at:** Wed, 28 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA inaugura primeira Agência Singular em Santos (SP) CAIXA Notícias
+
+### 9. [Caixa Cultural Belém recebe peça com reflexões sobre afeto, desejo e sexualidade em corpos PCD - CAIXA Notícias](https://news.google.com/rss/articles/CBMiggJBVV95cUxPeFJWdUZ1UnFwQlRWUGk3dGFDaEtLWWVfbDVjb0QwZ3ppbXBsTlcyMGNqT0c5bkZwMnJwNUhtQmthM3ZfNW5PTmVYb1I4QTlmNDF5ejdrdFFVN1ZRZFJLUTZnV2JfWllJaDd3bWVKc0tOY3FjUnh2czE4SDBiZ1JIaUlyaVhFZi04akZNX2RjS2xrVGt1dlNab3NOMXUzNlJsUTN0dzZJOUNleHF3VW53cnRONGlRdERIYWxNbTFaUWZPQW1WRGpuaHFackM3Y21NYlFjMkc5WkNOVGZqM0t0ZUpabjgzUzZjQlJ4b1BxWGxQY2s5ZDZ2N2o0dF9wT2llR3c?oc=5)
+- **published_at:** Tue, 10 Nov 2026 08:00:00 GMT
+- **summary:** Caixa Cultural Belém recebe peça com reflexões sobre afeto, desejo e sexualidade em corpos PCD CAIXA Notícias
+
+### 10. [CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental - CAIXA Notícias](https://news.google.com/rss/articles/CBMigwJBVV95cUxPd3V6ME9WNXpYUmlnd2RLRFJSU0g5ZkNlSk9VblNwSDZoR3g1ZnhQVVRqcHJSX1NyQWFhQ2pMbC03X0hZUWxocVpwZGlqNU1PZVlUcEd2WkN2UWZvQVkwWFdCVnVfQkwwWVZ2SkRSejJnd1ROM3dVOERpcGNBaXd0YzV1enpFUTE0ZDVhOGdrYzN5QUphMjI3SF9vYUppNGRFczRrTHRIcW44dVphdWpIcmR1cjNsSHJNaVFjX3RWaF9wN0F4OGRUTVlaMFNXZEJBSjhkT04zam1hMWE1V09rMmc2MTVwa3hIN3V2RWczanNkY0hJMEFKWnh2bktXTmJxYUNJ?oc=5)
+- **published_at:** Wed, 01 Jul 2026 07:00:00 GMT
+- **summary:** CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental CAIXA Notícias
+
+### 11. [CAIXA Cultural Brasília recebe César Camargo Mariano, Sandra de Sá e Metá Metá no Cerrado Jazz - CAIXA Notícias](https://news.google.com/rss/articles/CBMiowJBVV95cUxNb1B0OGlNSl9ETUtzVWF0WnBuZ2lxWEFLMzJEc2MtRUZxdVlaTGNaTFEwSV9KZ2lidTI1ei1qY3NEMGoxMzBTQjdKM1RIYUQ1SHZyZWVjakNyOWo1RmtzcDA3ZkZicVhMZGtuNXZYMjZObG9KVUQwZXZnbjVSMjNwWjFNTmlzM3lSZXp3eHlzZWhHNXRGenVCMjlpY3JHZFJwZF9XQXlyUDdsWVMzbjBhTnRlTHdKZUI3SFk4eWRWb3oxQ3JRRmFvejhrdThyVm9KcjFLNGNvMHZtaFVRQl9HUlBwbGtoTmg5U216ajN6eGtzb2kzWUIzcG01ZklOYmZ2b2dDOTNYVGt1c01kWXNyRHRPYlZwa2E5aXA2VkJiOFF1U2M?oc=5)
+- **published_at:** Wed, 07 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Brasília recebe César Camargo Mariano, Sandra de Sá e Metá Metá no Cerrado Jazz CAIXA Notícias
+
+### 12. [CAIXA Cultural Salvador apresenta a exposição “O Reinado do Riso” - CAIXA Notícias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTGgzSGxwUk5fMGp3Ykl6MjJaNGp6djN4aXR6VXc1UW5Obm5BbGNGVDRXUmh4aXhvOE1kRXlaeDVSQTdBS3d2eUZyM24xQVd2NWx4OXczSTllVGFnSlR2dms4T0Z5bFF6WFkwWTktTFZqcDdHNUtLWndjWmphMEk3T3dCN1ZObVJsXzNSTEtQa0NSb0I4OXl4eFBpQkljWkVhbVhHVFRQbEpha0k4QlNfWUloYjVLR2NKdnJRQURpLWxKT0pKNDFvT3RPUGN0VXpYbUVQczU3RlhGWVJ0bmt3OUN2R3RRUFk?oc=5)
+- **published_at:** Thu, 29 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Salvador apresenta a exposição “O Reinado do Riso” CAIXA Notícias
+
+### 13. [CAIXA Cultural Belém recebe “Bertoldo”, fábula musical inspirada em Bertolt Brecht - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcXM4ci1nNk5aRU5yaGh1ZTQycFQ0WjU3WHJwdzZ5UmpjOE1JdWQyY1d2QVhWMTZFRzlWUXY2TzBCYUhCRS1uOE43azR4QVlDM2U3dkVidS0ycW8teTBFay1ab3lVSVJndnJqV3NRcElNMHo3MldYcXpucFQ3U1Q1ZVIzeU5PaGYwWUpmUm9MTzBtWXpGTmpDSzhpM2VqUGNERUEwSmk5MVpmUHUzRmNxWFRJZmhheWpIb0VtV1FFbmVFekdOcFM3RHk3MjZSYWg1NHluaU1yZFpUR1owcFI5OHdIOTRyMDRTallGU1F3?oc=5)
+- **published_at:** Mon, 05 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Belém recebe “Bertoldo”, fábula musical inspirada em Bertolt Brecht CAIXA Notícias
+
+### 14. [CAIXA presta atendimento na 23ª Feira Casa Pronta, em Criciúma (SC) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNTVVYZ3NFSUhjTmdUYzFtV25PYTV2Y29aNWRuR0I5MFpqZFJuTm1EcjZVNk5tOTR3N2VqYlU4bUdPbmpvQmJVcFJyZlJwWktRaXBhX042X0p4NWdmTDN0SWFjMEduMTVkOFJxeG44ODE0MkpfZm1GQkNPbUgxV2drZ3BiV1loYXk4LTRDc3hfZ1dqd2hUbF9hamN0WTkxbFRyWUpxb0IyVDZSQ0J6dTVFbmkwRFYxZzVtaktDUkVyMzRaUWdxRk1QWlY0TXBHVHpucVlhNzU3Zk0?oc=5)
+- **published_at:** Wed, 14 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA presta atendimento na 23ª Feira Casa Pronta, em Criciúma (SC) CAIXA Notícias
+
+### 15. [CAIXA Cultural Belém apresenta Marco Nanini no espetáculo Fim de Partida - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcTh0ejdOTkRNSjNHOUVGWjdwekZOODJ0XzNhQ0tzRGpZa2paR1owaFhDakQzVFFFM196SHlmTG83aGQwOTVuSWE1c3pLUlhHMHp2YWVIMVhUSnMxQlFuWGM4N3lmb0lMYW5GTGotS25NMGU4N09CSjRmQlBrQnBobk0yYy1MY3pOWGtaVnVleVhOdVVOVlJrT0R0dmVnUmZQU05rUUR2Z2N4eFFZU1h1MjVzS09HeGtzdklJOVA0UnZCNnQ1VFduNzZNSXVqdVZBbnY1bGFoREZHSktpVEh0SjM4S0tIOFNJZkZNNEhudVc4dw?oc=5)
+- **published_at:** Fri, 30 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA Cultural Belém apresenta Marco Nanini no espetáculo Fim de Partida CAIXA Notícias
+
+### 16. [CAIXA inaugura agência exclusiva para atendimento empresarial na Paraíba - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQXgtdmlFLWl6cnVRa3JYYkswS0hOc0NwLThJblg5eVV6OExqNXpjb0dqeDFBbTJtN2dQVENnX3NlT21STTFzNWtGSFVndWhGUm5kT183a3BvNEFhMDRyTVN2ejNJdndFb0h4RFpIRDZrOVJhOVpPWGEyemRGOG13cWdJUmVDRDBFdXNKR2xuYUFJSkljbERZX1p5WXR4dmotWHNmS3JvZ2owMTFKbEhYN1JaY25YTEtkZV9HMHpGdzYwLXhMb01tY1ktNGJwdXJwMzFnZFBudjJuU1V6NHJOM0pxZzY0MUdXNHAxT2RTcENrQQ?oc=5)
+- **published_at:** Mon, 05 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA inaugura agência exclusiva para atendimento empresarial na Paraíba CAIXA Notícias
+
+### 17. [Caminhão CAIXA chega a Santo Antônio de Jesus (BA) para regularização de dívidas - CAIXA Notícias](https://news.google.com/rss/articles/CBMikAJBVV95cUxNRjNYMFg4Z3NCRHZiMHZDazQ3V2c1Y1Zpak1FYVpTdlhzd3FwdDZ4SFdsZnA2UWlQR3Z4ZEVLVldjeVB4ZjBTV1gwU2ctZUJvYU5wS1gta0pSd05TdTNrUXhUN1hUTWw4TjBHczFNUVFIVzBUdXpEMDhxSzZ1UXllUzAzR2ZvYVRzS1JPS1BZNzhlVmY1Rk1iUkNMUFpWN0NiUDk4RVZ3UWo4LWxWdlJBZ2doMl9vR3NkRzRHSTFsRFdMZEFScmkxdXg5ZjZfaFVlV0FKbV8zY19RRXhkSHFXUUprbTdjSjd2elhKOE5BYjlVb1NOQjNmS2ZmM2tjRVZUZS03eHR4bHpTcnJpRVQ4cw?oc=5)
+- **published_at:** Wed, 07 Oct 2026 07:00:00 GMT
+- **summary:** Caminhão CAIXA chega a Santo Antônio de Jesus (BA) para regularização de dívidas CAIXA Notícias
+
+### 18. [Programa de vantagens Uau CAIXA completa um ano com bônus de até 100% para companhias aéreas e desconto em pacotes de viagem - CAIXA Notícias](https://news.google.com/rss/articles/CBMiqAJBVV95cUxOTlN5MjZMMFV3U0xVNENkRzJ3Z0g1UElKWXQ2SDBRT3ZMdFN2ZjJYSjJTOXhaYkpJckZVQkZuWlJlRFVLX1FZVlBZOGIxUEszZHhCQXNFaGNiSGNpUnlJMW1tbmxCeHNHdTZpd0d3TWVPdEhxcnNZZnhkaTYxY3hHM2VnQi1xendxeklkX0tSMDEyZmxjSFJTRjRHbm5pQkl0ZjUwcFdSWUR6YW1FaDVZOGV4d0lkMHZTRlZqOG1ZYTU2ZThxMHNpZUZyc0pCWUhyZ2dINzJHMTJoMk1aekRvZ2Z1UXRSMXMwNFhyNUtiaTFkYTU4OFdKZG15YXVKWWd3UXI2TU5XS3lEREtSeXp5RmdTUXctTHpSNHBja1JOZ1Q4NEg5T0RXZQ?oc=5)
+- **published_at:** Fri, 09 Oct 2026 07:00:00 GMT
+- **summary:** Programa de vantagens Uau CAIXA completa um ano com bônus de até 100% para companhias aéreas e desconto em pacotes de viagem CAIXA Notícias
+
+### 19. [CAIXA inaugura novas instalações da Agência Guaxupé (MG) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMnJnVkowM1NNX1J3VjNHN3BGQUdXTG9JR3AxN3NEbDNGSXNfVmx0OXpuMmJjaldka2RIQm0zRTNZWnM0LUZxU0pOQ01YWjNqbURnZTdlVFJDR0M0bkE2NHBfNzRvdDJOMUxMc2t6U0NlNjgzU2FMYmF3MmxRZkVmWW5pT1ZBSVhBUWZ6eXE4T3VJejVtajMxOWI3eTM0NE15Q0JhZWlGMXR4MEl4eFNGTkVjVlRjQTM4VkZXcXdRX1lQeTFYbENuR3hSa3BhT0thSGk0?oc=5)
+- **published_at:** Wed, 28 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA inaugura novas instalações da Agência Guaxupé (MG) CAIXA Notícias
+
+### 20. [Quina Friday premia duas apostas na Bahia com R$ 79,3 milhões - CAIXA Notícias](https://news.google.com/rss/articles/CBMivgFBVV95cUxQb2NQZHZ2V2hMdGNjZkVwOUZBaldMUS1mLU1KemdGU1JGbDVXRUVSREd6ZjJUT0xzSlkydUhsaUFOSjFvOWo3bDdhUHdXeUVzc0ZtUFZzd3kwX2YyMVdod2xoalZjVllSMFhISTE3N09sUmJ5aHpOQ1lEVnpnQlAwQ3ExNmtzMDlMMG5IWjlPZkcyaWYtNE1kbjc2blFBc2NjenhhRTI5a2xhcFl4V1dFSzcyaUo0S0VDcE9HaWVR?oc=5)
+- **published_at:** Sun, 29 Nov 2026 19:38:00 GMT
+- **summary:** Quina Friday premia duas apostas na Bahia com R$ 79,3 milhões CAIXA Notícias
 
 ---
 
