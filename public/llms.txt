@@ -1,7 +1,7 @@
 # AI Data Aggregator — Setor Público & Notícias Governamentais
 > Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.
 
-- **Última atualização (UTC):** `2026-12-05T00:52:27Z`
+- **Última atualização (UTC):** `2026-12-06T04:43:44Z`
 - **Total de fontes processadas:** `4`
 - **Total de registros extraídos:** `90`
 - **Endpoint JSON Estruturado:** `/public/data/data.json`
@@ -226,33 +226,33 @@
 - **Status:** `success` (20 itens)
 - **Nota:** Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)
 
-### 1. [Lotofácil da Independência sorteia R$ 323 milhões e premia 72 apostas na faixa principal - CAIXA Notícias](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGU2aklBYTg0MDgzaGhCdXU1VFlmWlVnVElrV0t2ODlibW15QTFfcERUZUFmcmFEOHVTY2FDNExHUDRwc1djcjRSOEplcVY3UkpaUFZrdTBLOW5rNGdwLWEtSXRPdEdqTEh6cVhTaUVtbUtwNmNhVkJyUk9KR1BHeV9fYWw0VWZPQnUxRXAxS2hrbkdvZU41YU9wbW9ETVBUdjBDZ3UwTTlXcjJSWEhFbWtUNU4xOEpEQmxlYUxfMW4yQ1ZrSlFzcnZMb2loWC13UWhSRW44NFU0Z04wZFhDelRhN1FTME9CV2d0RVdMT3NleGw0Y01aZmJDRjNublRZTVU5RnlWTzBIcDJrcjlvNQ?oc=5)
-- **published_at:** Wed, 16 Sep 2026 07:00:00 GMT
+### 1. [Mega da Virada 2026: confira os números mais sorteados e os que seguem inéditos - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc0xKSjJQTzNQWFhkZ0tKQlM3MkI1NldQMXp3cTVqcUlCbGNuYW5qQjJuWGY2SWt4TGxvdkM4TTNuQlV3Z2tZeDUzN2dXSk4wUU1ZbEdOak9lc28zNkU0Q1RKdG5fS05SMlV1ek9DTXBOaC0ySnV0NlRZWXhOUUhxQ2RtWFNQY3hLc1ZsS0ZSV2RnVUtCWkYxOFZDMXpSdWltdm96ZWxUanJ3dkFSN3pjbWpmMjA2ZjdZV1UwcjhKb1JZM1pwRTBURm1kc01zU1F4Y00weGliS2ZoaTNBcUdhZHVoWkZGMjk5QWt0aW9BRQ?oc=5)
+- **published_at:** Tue, 01 Dec 2026 11:33:00 GMT
+- **summary:** Mega da Virada 2026: confira os números mais sorteados e os que seguem inéditos CAIXA Notícias
+
+### 2. [Lotofácil da Independência sorteia R$ 323 milhões e premia 72 apostas na faixa principal - CAIXA Notícias](https://news.google.com/rss/articles/CBMikAJBVV95cUxOMGU2aklBYTg0MDgzaGhCdXU1VFlmWlVnVElrV0t2ODlibW15QTFfcERUZUFmcmFEOHVTY2FDNExHUDRwc1djcjRSOEplcVY3UkpaUFZrdTBLOW5rNGdwLWEtSXRPdEdqTEh6cVhTaUVtbUtwNmNhVkJyUk9KR1BHeV9fYWw0VWZPQnUxRXAxS2hrbkdvZU41YU9wbW9ETVBUdjBDZ3UwTTlXcjJSWEhFbWtUNU4xOEpEQmxlYUxfMW4yQ1ZrSlFzcnZMb2loWC13UWhSRW44NFU0Z04wZFhDelRhN1FTME9CV2d0RVdMT3NleGw0Y01aZmJDRjNublRZTVU5RnlWTzBIcDJrcjlvNQ?oc=5)
+- **published_at:** Tue, 15 Sep 2026 07:00:00 GMT
 - **summary:** Lotofácil da Independência sorteia R$ 323 milhões e premia 72 apostas na faixa principal CAIXA Notícias
 
-### 2. [Começam apostas para Dupla de Páscoa 2026 - CAIXA Notícias](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1laNE54emE4a01CNW9lS2drWjVUR3ZUM2N2VWZ1V3FENmJWcEN5UVYtVXJJdFd3RUp2YVFPdnBWM3M0RDl2eHIyaGl1S2pQNU9UVm5SOVpPRGM3dUthbkRRdGhHLUtvQS1KOEwxRFMzREU4RUFVbXJGQnpLODVYYmhyMzhDTmNKVkR1ZVVnRm5mcEhfdDg2STAzNVBzbkxzM3FOYmVWWHVtaXh1NUxVQTE3WlZSbGtXU2R6ZC1Fdw?oc=5)
+### 3. [Começam apostas para Dupla de Páscoa 2026 - CAIXA Notícias](https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1laNE54emE4a01CNW9lS2drWjVUR3ZUM2N2VWZ1V3FENmJWcEN5UVYtVXJJdFd3RUp2YVFPdnBWM3M0RDl2eHIyaGl1S2pQNU9UVm5SOVpPRGM3dUthbkRRdGhHLUtvQS1KOEwxRFMzREU4RUFVbXJGQnpLODVYYmhyMzhDTmNKVkR1ZVVnRm5mcEhfdDg2STAzNVBzbkxzM3FOYmVWWHVtaXh1NUxVQTE3WlZSbGtXU2R6ZC1Fdw?oc=5)
 - **published_at:** Wed, 04 Mar 2026 08:00:00 GMT
 - **summary:** Começam apostas para Dupla de Páscoa 2026 CAIXA Notícias
 
-### 3. [Quina de São João vai sortear prêmio estimado de R$ 250 milhões no dia 28 de junho - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWS1hcU9PSkdiUXRtOFh6RTgxZFh0VEFKOTd5MUZNMFpEc0RiWXhLZTFKWE5ERy16XzVneVRKc2F1MHF4dWh1Q2RCb2VKZTVGc29Fb3lNVnVTT3hjaks2dkR1Y1kwMV9jTGpSYzBYb0lxUDFWNGNyazNLTG1vdzYxSUs5TzBGZ2Z4QTVZQUNBYXk2RUU4My1Kdm0wSkZtdzNqOThGV25uOEhOYzJGc0VVcGo5TnVpUWlKNmNtMHZVNWJVaWhhREo4bmhBd1o4cGVCd3VENGozcUF5UTFqdXpUQ1ROZFpXN1hGRm9BMw?oc=5)
+### 4. [Quina de São João vai sortear prêmio estimado de R$ 250 milhões no dia 28 de junho - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQWS1hcU9PSkdiUXRtOFh6RTgxZFh0VEFKOTd5MUZNMFpEc0RiWXhLZTFKWE5ERy16XzVneVRKc2F1MHF4dWh1Q2RCb2VKZTVGc29Fb3lNVnVTT3hjaks2dkR1Y1kwMV9jTGpSYzBYb0lxUDFWNGNyazNLTG1vdzYxSUs5TzBGZ2Z4QTVZQUNBYXk2RUU4My1Kdm0wSkZtdzNqOThGV25uOEhOYzJGc0VVcGo5TnVpUWlKNmNtMHZVNWJVaWhhREo4bmhBd1o4cGVCd3VENGozcUF5UTFqdXpUQ1ROZFpXN1hGRm9BMw?oc=5)
 - **published_at:** Tue, 26 May 2026 07:00:00 GMT
 - **summary:** Quina de São João vai sortear prêmio estimado de R$ 250 milhões no dia 28 de junho CAIXA Notícias
 
-### 4. [Apostas exclusivas para a Lotofácil da Independência começam nesta quinta-feira (03) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaVEyNG1lMWNKYjVPR1pIQnZobS1LN0JxRzRyUHlyZXp3cnRBN0xLcGIteHlZVkpTQy1iSDlMUFAycTU3MkxKaURiMUZ3aVU4NWc1bEhINUpSMFpvbzZhQWVwWmxSdkxwUXdSeXVFU0Rwb1l0WWI2Zk9YbUd0NlhmMzI2ci1oNjhfRlFBTXI0Mk5qZldsWjI1R1RzN0xCdkFlUFVVam9ZV1R0UTBtNVRESS1TSkFNM0lKdE1heUZ1Szd6Q2E5WmdNcWxMdDJfVTc5V0tiQXBWdGwwb0hFWGl2aGlPRWRZSldxZElBcUs0SDl4ZUgw?oc=5)
+### 5. [CAIXA loterias antecipa sorteios no segundo turno das eleições 2026 - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmdfMU1aTkNyV20yWUh4Z1V2QUVsNGw2aF9yOHFLV2lzbGVKdVkzY0R4YnI2MkdqRXAxR0VnZWpLNUZMbVN5YnJ1UmtSclNNajZZOE8yaFhNenBDeGRrdldzYy1TdzZOaEZUU294Y3V1RlhNXy1nRHc5bmNkM3h0Z3Z6Q2xQMGpMRnE4cTg3dnlwN2liMW1kaEJtTkotZWVfQWtZV21IR3hWT2JFTDlKWkVBaGpnWUVGV3VzdF94TXlWWFJZRGxiY3JPNGJRdTYyd2JCTVVOV0xseTVCQWc?oc=5)
+- **published_at:** Mon, 26 Oct 2026 07:00:00 GMT
+- **summary:** CAIXA loterias antecipa sorteios no segundo turno das eleições 2026 CAIXA Notícias
+
+### 6. [Apostas exclusivas para a Lotofácil da Independência começam nesta quinta-feira (03) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaVEyNG1lMWNKYjVPR1pIQnZobS1LN0JxRzRyUHlyZXp3cnRBN0xLcGIteHlZVkpTQy1iSDlMUFAycTU3MkxKaURiMUZ3aVU4NWc1bEhINUpSMFpvbzZhQWVwWmxSdkxwUXdSeXVFU0Rwb1l0WWI2Zk9YbUd0NlhmMzI2ci1oNjhfRlFBTXI0Mk5qZldsWjI1R1RzN0xCdkFlUFVVam9ZV1R0UTBtNVRESS1TSkFNM0lKdE1heUZ1Szd6Q2E5WmdNcWxMdDJfVTc5V0tiQXBWdGwwb0hFWGl2aGlPRWRZSldxZElBcUs0SDl4ZUgw?oc=5)
 - **published_at:** Thu, 03 Sep 2026 07:00:00 GMT
 - **summary:** Apostas exclusivas para a Lotofácil da Independência começam nesta quinta-feira (03) CAIXA Notícias
 
-### 5. [Lotofácil da Independência 2026 inicia suas vendas - CAIXA Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkhPQ21jeFJPOHVrUDlpMC1ZejhJM3FKSGNTWGlJenFSeGNvSGtRcFB3WTJyR1Ztb2IxTjZBNlR5R285UFBISDUtZmJxbkRkV3pnTnUxcG1RY2kwNlZFUS1ieXhhUE52U1RpMHFjR3dEUkJTb2FYcTdSYVd0LWRnTGhCTld5UmNSeE40UlJ1LUZ2QnN3OVZvank0WGU0bXBnU3lsblVXWUk5N2Jtalh2Z0YyVDJBQWZyRHRRTEVkbWw0WHFS?oc=5)
+### 7. [Lotofácil da Independência 2026 inicia suas vendas - CAIXA Notícias](https://news.google.com/rss/articles/CBMixAFBVV95cUxOdkhPQ21jeFJPOHVrUDlpMC1ZejhJM3FKSGNTWGlJenFSeGNvSGtRcFB3WTJyR1Ztb2IxTjZBNlR5R285UFBISDUtZmJxbkRkV3pnTnUxcG1RY2kwNlZFUS1ieXhhUE52U1RpMHFjR3dEUkJTb2FYcTdSYVd0LWRnTGhCTld5UmNSeE40UlJ1LUZ2QnN3OVZvank0WGU0bXBnU3lsblVXWUk5N2Jtalh2Z0YyVDJBQWZyRHRRTEVkbWw0WHFS?oc=5)
 - **published_at:** Mon, 20 Jul 2026 07:00:00 GMT
 - **summary:** Lotofácil da Independência 2026 inicia suas vendas CAIXA Notícias
-
-### 6. [Caixa disponibiliza Saque Calamidade para quatro municípios baianos - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMnBXc1hJeE1xOGdwanFMMWlOVG53d0ZpY3NpaFNMbU1Pb3hVVUQ2bGpicTVKUGJ2TmhfSXdXZU1zLWQtR3Y4VU5IYVY5TFlha1pOZzlVNkQzMEY2SmtTaDJJSVlwbTYyd3BvekdsbXZFdUNpamMwd0oxdWh0bHpjZndrcS1lT3hQQ19BeEZEb0RFRFJDeDZhZ1Z0V1VWTDhPbUZacjdHOXJRWGsycncwejV4YnJ0Y0dQWUtYSHFOa0dza1hVYkJiZmF3LVljbWFSeDlmOHU4SFg0RWtzcEVN?oc=5)
-- **published_at:** Fri, 27 Nov 2026 20:04:00 GMT
-- **summary:** Caixa disponibiliza Saque Calamidade para quatro municípios baianos CAIXA Notícias
-
-### 7. [CAIXA inaugura primeira Agência Singular em Santos (SP) - CAIXA Notícias](https://news.google.com/rss/articles/CBMiywFBVV95cUxPalZuQzFGdFB4OXJVdmF4S1FzX0swYzBYMThnOGtkclhEaXNzWGI1MThsMGdScWpxSThuZGpadnlKbjY0dE5rRzQyblJQWWF5WnBDWWl5U0t2b2hwY0N5TklyX2FhWUEwNjJuMWhxRHpObGhlVTNocGhqeHByYjVnUFh1RGdHYlpzM1M0cmthaHFtMGlQbjUxYmNwRUFCanJRcGFvcXRteEUwbVpnaWxtRHhsYVVzbEJwQ3FqRGVQM1NjT242cTEwd1hKUQ?oc=5)
-- **published_at:** Tue, 27 Oct 2026 07:00:00 GMT
-- **summary:** CAIXA inaugura primeira Agência Singular em Santos (SP) CAIXA Notícias
 
 ### 8. [Aberto cadastro para empreendedores individuais prestarem serviços às agências da Caixa em Mato Grosso do Sul - CAIXA Notícias](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNX01wQTFwTkJMOUs0eDJyaXFFcHI5SFJzWU1nc2pHVFJXT1pnekQwMlllRDI0RDhuMG5sZGpwMzZJbVNtc0ZXek43LWlaXzJTblprZkxCckNUUnRRVm9OVE91WGM3RG9QUElLV3ZFaE5haFFua3l0b1c3eGVxd3NPb2FkWXp5RFprYVlEcFZtX2t4S2dBRFMxVzRJTldGRjFlYzJBYjNibDNIY29QWkNUQ05DUVJ5RnI3NXVJNl9JbVRXaHJlQ0tyOEJTa0MxdkpEZV9vd2IzdndHMWhSU21iVGIzRlBPMDJIbWFWdERVQkhrbDYyLXJmaGNMRDAyX19MTUVTdkFCWF9TRHNhbWFpbDFkQWFEd2wtVHhvYUlPOC1qN192azdfYk51cw?oc=5)
 - **published_at:** Tue, 17 Nov 2026 08:00:00 GMT
@@ -270,41 +270,41 @@
 - **published_at:** Thu, 26 Nov 2026 15:34:00 GMT
 - **summary:** Caixa Cultural Rio de Janeiro celebra 50 anos do Teatro Nelson Rodrigues com programação especial CAIXA Notícias
 
-### 12. [CAIXA Cultural Brasília recebe César Camargo Mariano, Sandra de Sá e Metá Metá no Cerrado Jazz - CAIXA Notícias](https://news.google.com/rss/articles/CBMiowJBVV95cUxNb1B0OGlNSl9ETUtzVWF0WnBuZ2lxWEFLMzJEc2MtRUZxdVlaTGNaTFEwSV9KZ2lidTI1ei1qY3NEMGoxMzBTQjdKM1RIYUQ1SHZyZWVjakNyOWo1RmtzcDA3ZkZicVhMZGtuNXZYMjZObG9KVUQwZXZnbjVSMjNwWjFNTmlzM3lSZXp3eHlzZWhHNXRGenVCMjlpY3JHZFJwZF9XQXlyUDdsWVMzbjBhTnRlTHdKZUI3SFk4eWRWb3oxQ3JRRmFvejhrdThyVm9KcjFLNGNvMHZtaFVRQl9HUlBwbGtoTmg5U216ajN6eGtzb2kzWUIzcG01ZklOYmZ2b2dDOTNYVGt1c01kWXNyRHRPYlZwa2E5aXA2VkJiOFF1U2M?oc=5)
-- **published_at:** Wed, 07 Oct 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Brasília recebe César Camargo Mariano, Sandra de Sá e Metá Metá no Cerrado Jazz CAIXA Notícias
-
-### 13. [CAIXA Cultural Salvador apresenta a exposição “O Reinado do Riso” - CAIXA Notícias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxOTGgzSGxwUk5fMGp3Ykl6MjJaNGp6djN4aXR6VXc1UW5Obm5BbGNGVDRXUmh4aXhvOE1kRXlaeDVSQTdBS3d2eUZyM24xQVd2NWx4OXczSTllVGFnSlR2dms4T0Z5bFF6WFkwWTktTFZqcDdHNUtLWndjWmphMEk3T3dCN1ZObVJsXzNSTEtQa0NSb0I4OXl4eFBpQkljWkVhbVhHVFRQbEpha0k4QlNfWUloYjVLR2NKdnJRQURpLWxKT0pKNDFvT3RPUGN0VXpYbUVQczU3RlhGWVJ0bmt3OUN2R3RRUFk?oc=5)
-- **published_at:** Thu, 29 Oct 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Salvador apresenta a exposição “O Reinado do Riso” CAIXA Notícias
-
-### 14. [CAIXA Cultural Belém recebe “Bertoldo”, fábula musical inspirada em Bertolt Brecht - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcXM4ci1nNk5aRU5yaGh1ZTQycFQ0WjU3WHJwdzZ5UmpjOE1JdWQyY1d2QVhWMTZFRzlWUXY2TzBCYUhCRS1uOE43azR4QVlDM2U3dkVidS0ycW8teTBFay1ab3lVSVJndnJqV3NRcElNMHo3MldYcXpucFQ3U1Q1ZVIzeU5PaGYwWUpmUm9MTzBtWXpGTmpDSzhpM2VqUGNERUEwSmk5MVpmUHUzRmNxWFRJZmhheWpIb0VtV1FFbmVFekdOcFM3RHk3MjZSYWg1NHluaU1yZFpUR1owcFI5OHdIOTRyMDRTallGU1F3?oc=5)
-- **published_at:** Mon, 05 Oct 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Belém recebe “Bertoldo”, fábula musical inspirada em Bertolt Brecht CAIXA Notícias
-
-### 15. [CAIXA Cultural Belém apresenta Marco Nanini no espetáculo Fim de Partida - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcTh0ejdOTkRNSjNHOUVGWjdwekZOODJ0XzNhQ0tzRGpZa2paR1owaFhDakQzVFFFM196SHlmTG83aGQwOTVuSWE1c3pLUlhHMHp2YWVIMVhUSnMxQlFuWGM4N3lmb0lMYW5GTGotS25NMGU4N09CSjRmQlBrQnBobk0yYy1MY3pOWGtaVnVleVhOdVVOVlJrT0R0dmVnUmZQU05rUUR2Z2N4eFFZU1h1MjVzS09HeGtzdklJOVA0UnZCNnQ1VFduNzZNSXVqdVZBbnY1bGFoREZHSktpVEh0SjM4S0tIOFNJZkZNNEhudVc4dw?oc=5)
-- **published_at:** Fri, 30 Oct 2026 07:00:00 GMT
-- **summary:** CAIXA Cultural Belém apresenta Marco Nanini no espetáculo Fim de Partida CAIXA Notícias
-
-### 16. [CAIXA inaugura agência exclusiva para atendimento empresarial na Paraíba - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8gFBVV95cUxNQXgtdmlFLWl6cnVRa3JYYkswS0hOc0NwLThJblg5eVV6OExqNXpjb0dqeDFBbTJtN2dQVENnX3NlT21STTFzNWtGSFVndWhGUm5kT183a3BvNEFhMDRyTVN2ejNJdndFb0h4RFpIRDZrOVJhOVpPWGEyemRGOG13cWdJUmVDRDBFdXNKR2xuYUFJSkljbERZX1p5WXR4dmotWHNmS3JvZ2owMTFKbEhYN1JaY25YTEtkZV9HMHpGdzYwLXhMb01tY1ktNGJwdXJwMzFnZFBudjJuU1V6NHJOM0pxZzY0MUdXNHAxT2RTcENrQQ?oc=5)
-- **published_at:** Mon, 05 Oct 2026 07:00:00 GMT
-- **summary:** CAIXA inaugura agência exclusiva para atendimento empresarial na Paraíba CAIXA Notícias
-
-### 17. [Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro - CAIXA Notícias](https://news.google.com/rss/articles/CBMihAJBVV95cUxNVERiUkY2MHdmSl9LQ0hCZXlpRGVYdDNTNUhRWnVWZHRfZkFXMDhaTV9LcnBMdnZqYmF4VTlDemx0emxQcWxPUXVuR2ZmZEVycm4yWnJVcjR2NG9nNTBycGZ5c3d2R1ZWOVNISmtIQ3lTN2xJaHpLZllYRDRlZmxLMVk4bzFFcXdCX2x3bjJZMGJlVEowdElDa1AxOHVPRm5VS0RVaTJhekhhRDRHRHE1emUweFZVU2RubE5tTTRDWERodFZFOWRCdHZjUlBERlVuLUFmUFFXREhYVFdlSzBlZ0tTMWI5UmF1UER6b3BicF9kdkNuUkJEVHBUbHdsVVlHZ3dQUw?oc=5)
+### 12. [Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro - CAIXA Notícias](https://news.google.com/rss/articles/CBMihAJBVV95cUxNVERiUkY2MHdmSl9LQ0hCZXlpRGVYdDNTNUhRWnVWZHRfZkFXMDhaTV9LcnBMdnZqYmF4VTlDemx0emxQcWxPUXVuR2ZmZEVycm4yWnJVcjR2NG9nNTBycGZ5c3d2R1ZWOVNISmtIQ3lTN2xJaHpLZllYRDRlZmxLMVk4bzFFcXdCX2x3bjJZMGJlVEowdElDa1AxOHVPRm5VS0RVaTJhekhhRDRHRHE1emUweFZVU2RubE5tTTRDWERodFZFOWRCdHZjUlBERlVuLUFmUFFXREhYVFdlSzBlZ0tTMWI5UmF1UER6b3BicF9kdkNuUkJEVHBUbHdsVVlHZ3dQUw?oc=5)
 - **published_at:** Wed, 11 Nov 2026 08:00:00 GMT
 - **summary:** Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro CAIXA Notícias
 
-### 18. [Caminhão CAIXA chega a Santo Antônio de Jesus (BA) para regularização de dívidas - CAIXA Notícias](https://news.google.com/rss/articles/CBMikAJBVV95cUxNRjNYMFg4Z3NCRHZiMHZDazQ3V2c1Y1Zpak1FYVpTdlhzd3FwdDZ4SFdsZnA2UWlQR3Z4ZEVLVldjeVB4ZjBTV1gwU2ctZUJvYU5wS1gta0pSd05TdTNrUXhUN1hUTWw4TjBHczFNUVFIVzBUdXpEMDhxSzZ1UXllUzAzR2ZvYVRzS1JPS1BZNzhlVmY1Rk1iUkNMUFpWN0NiUDk4RVZ3UWo4LWxWdlJBZ2doMl9vR3NkRzRHSTFsRFdMZEFScmkxdXg5ZjZfaFVlV0FKbV8zY19RRXhkSHFXUUprbTdjSjd2elhKOE5BYjlVb1NOQjNmS2ZmM2tjRVZUZS03eHR4bHpTcnJpRVQ4cw?oc=5)
-- **published_at:** Wed, 07 Oct 2026 07:00:00 GMT
-- **summary:** Caminhão CAIXA chega a Santo Antônio de Jesus (BA) para regularização de dívidas CAIXA Notícias
+### 13. [Caixa disponibiliza Saque Calamidade para mais 21 municípios paranaenses - CAIXA Notícias](https://news.google.com/rss/articles/CBMi5gFBVV95cUxNZTFwV3VhMHVyc0NENmtjZ0tpM0dnaWxfOW1mNzd5TllMVUlzR3R0UzREb3VkbWVSVmlyNGVweEttaWtmajl1V0lIMVpsNndUX3FaaVJXNlZqQUNZLXk0VUdYS3BwZW9HdlFFV2VuRFhYVDBQSllSME50TjNhQV9aMG03UzdNNVdzazdTZXBnZXAzRjdQT0VLZXA3OGVfMWJUWTlGOEN3d2UyRFp0YmdYbEtoS0lGbzdzRTNjeEVZREZjSms1ZnpxTFRfbHlodkpTRUxFc0puRTZZOHBfNkZBcnBtbG5MZw?oc=5)
+- **published_at:** Fri, 27 Nov 2026 21:01:00 GMT
+- **summary:** Caixa disponibiliza Saque Calamidade para mais 21 municípios paranaenses CAIXA Notícias
 
-### 19. [Caixa Loterias lança Quina Friday - CAIXA Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWlITEFNYnNaSmt3OU41LWNTLWVaNldEQ2NEM2hNaGVGZnVGRzZVbXJhQ1lUR2ZjZy0teVpoajZJckhoME5saG8yU1FtdWc5bVFqLTZLZy1MWTlqRVZWbmpDdVpITUVFZFdYZDhTQTNOOXF2M3oybHVibGhLR1Q0dDExTDFEMTVVTDdFQU9RbFllVUVhc1JQd1hOM0dsUjBla1FXNFBQU21ocnp5bTVjOWdURGdjU3VDbXc?oc=5)
+### 14. [Caixa Loterias lança Quina Friday - CAIXA Notícias](https://news.google.com/rss/articles/CBMiugFBVV95cUxOeWlITEFNYnNaSmt3OU41LWNTLWVaNldEQ2NEM2hNaGVGZnVGRzZVbXJhQ1lUR2ZjZy0teVpoajZJckhoME5saG8yU1FtdWc5bVFqLTZLZy1MWTlqRVZWbmpDdVpITUVFZFdYZDhTQTNOOXF2M3oybHVibGhLR1Q0dDExTDFEMTVVTDdFQU9RbFllVUVhc1JQd1hOM0dsUjBla1FXNFBQU21ocnp5bTVjOWdURGdjU3VDbXc?oc=5)
 - **published_at:** Wed, 18 Nov 2026 08:00:00 GMT
 - **summary:** Caixa Loterias lança Quina Friday CAIXA Notícias
 
-### 20. [Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeTVGUWQ1ckVaVnpfZG5LMHZ3RUc4SElZdVM4c3hpOHdxSENoWWNuUTdMMHdLaFROWHFxWWVjUTNIYmQtMDlYWktFalY1a3hFYUhBN2lKYnJ0SkczYV9mSFZCUlRuZzl5THhaeE9QTDJyV2VMWjZBRlE1N3lad2tTRGFud0E0MjJSbmtnVWNVdXY4aXJZTTNwRjI4Q04ya1BCMURSR1JrNHNuVHUwU2ROUXlkeUNCS1NucTJ5dE9FSE83NUxWRGRVT3JUYU5xQjlKYjJZMmtzbk9RaS0zV01KaWpyUlVIaFh2NFJ4QTdwZ0kxZw?oc=5)
+### 15. [Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeTVGUWQ1ckVaVnpfZG5LMHZ3RUc4SElZdVM4c3hpOHdxSENoWWNuUTdMMHdLaFROWHFxWWVjUTNIYmQtMDlYWktFalY1a3hFYUhBN2lKYnJ0SkczYV9mSFZCUlRuZzl5THhaeE9QTDJyV2VMWjZBRlE1N3lad2tTRGFud0E0MjJSbmtnVWNVdXY4aXJZTTNwRjI4Q04ya1BCMURSR1JrNHNuVHUwU2ROUXlkeUNCS1NucTJ5dE9FSE83NUxWRGRVT3JUYU5xQjlKYjJZMmtzbk9RaS0zV01KaWpyUlVIaFh2NFJ4QTdwZ0kxZw?oc=5)
 - **published_at:** Thu, 19 Nov 2026 08:00:00 GMT
 - **summary:** Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia CAIXA Notícias
+
+### 16. [Caixa Cultural Fortaleza apresenta programação especial de fim de ano - CAIXA Notícias](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk9hZ3VWRUpUMFNfb3lkMDZld3hvOGY0cE5vbFk1eW05TjA0bnhaUG5wM2liS09RSW9WV1d5MVpjZGtURlRIVWVUVGxwazUxczg2ZXMxQmtXMzlYWXc3Y2gtNFpQcGJMZG00ak9IaGdYZWJTLVVEQmg1N0MzcGVic2l3RnE1U29FQkh5NXkyTnNYY1BqbG9GdzdieFE1VlNMOWkxVW9zT0dRR0l5TWlnbC13Q1ZzY0hfTmx0R281ZmpCVWd1WFNqeUVHWDRSaE5yQklMSjlpaUpfZkQyLXZZR0JB?oc=5)
+- **published_at:** Fri, 27 Nov 2026 20:27:00 GMT
+- **summary:** Caixa Cultural Fortaleza apresenta programação especial de fim de ano CAIXA Notícias
+
+### 17. [Caminhão Caixa reforça atendimento do programa Compra Assistida em Juiz de Fora (MG) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTGplMFlwNkgxeC1GU1Y2aFFRSFZfOFBlSzJOZ1E4XzROZm9XbnVhQUF5ZTRRM2VEOXVKcWUxVnRORGdxMXlIUmNKZ0ZEaEFTYVpUdndIZ0pJeklMUmM3enZDNnRlWFFfSjBLbjctSzJqelZzN1ctNmtwcmxNbDJkUmtBZHlCX3Y3bEFEbUs1QmFfNUVlNWZMeS0tdXJFb184MnBsTzhqbHpYNjQ4TVY3bE9PSUpzUUduRWdMbTZiWTRsR1ExY0l2bnF1M1duLWtBMUYzbGxDaWNhUGc2Mll6dy03RXE4ZFJZUm44WVc3dzNUSllP?oc=5)
+- **published_at:** Fri, 27 Nov 2026 08:00:00 GMT
+- **summary:** Caminhão Caixa reforça atendimento do programa Compra Assistida em Juiz de Fora (MG) CAIXA Notícias
+
+### 18. [Caixa Cultural Belém recebe mostra centenária do cinema brasileiro na perspectiva Queer - CAIXA Notícias](https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeUtRMkNiQ2t2MjJPRE1JLTBOOE03S0EzRUJ0MmFhRzdwLWwzWHI4U2U5c0NPd2pJRHpaR0NHNjNyOHhWT2NVQTJHbjhYVXd3c0JXRXQzZjlENTJfLWxUTjVMZWoxTUo2RkVvSGN6VXFYc3ZYZzhkUTdHdVVqd3ViQ1dTZU0wVEQ2V1R6a1UwVXpwUG90d1UyaGdZREF5RmpBQ0tkWWg0dTlMXzREUU10elh0NUkya2dZN1FEYlZ1YTFvVHI5Qi1XX1piZGFuN0tWZGJIa1RWZWdQRDZScVJtU3VLOEtRRzNodUx2WG1Ocy04alNVR1JjQ3Bn?oc=5)
+- **published_at:** Tue, 17 Nov 2026 08:00:00 GMT
+- **summary:** Caixa Cultural Belém recebe mostra centenária do cinema brasileiro na perspectiva Queer CAIXA Notícias
+
+### 19. [Dia da Favela: projetos apoiados pela CAIXA ampliam oportunidades nos territórios - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8AFBVV95cUxPay1haERoUFphNmRIV1h6Nm9GMEw3MjRTeGpmbGFmb1J3YTJqdXZoMm85WWJzSW84dUpISjdrd2k4dl93ckJ1bWVfNnpXZUR3N2Y0Y1l6Tk1KbG9UMENFQWdZYXU2RXB2VE1WVG9DaWh4V1hnUzRKbm9VanhjNURSVkE3WVc4RWNDVVJ6bWM5R2NldDl0UTBKb1R5cENRZmJrRnlpZ3hMemFGdTVyU25FVEJaMzBfS3lCMlEweTBQX3gxYUJOaEN5dG83SWFqTVJpa1ZOV2UtQ1lrLVc3TDBrX3ZvbHYzWWhnWmpVcHhDQ3U?oc=5)
+- **published_at:** Wed, 04 Nov 2026 08:00:00 GMT
+- **summary:** Dia da Favela: projetos apoiados pela CAIXA ampliam oportunidades nos territórios CAIXA Notícias
+
+### 20. [Caixa inaugura plataforma de atendimento exclusivo para empresas em Sorocaba (SP) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZmVwd01scnRmcUd3SWNid1BfVlpxeTMtQmMycFd0dUlkUFNpOXBhS1dYUXdvZ293eUZzZFgwSlRackdDalZfSEpONzdGUXhvS2NQaGFZQmd0TlI0c2ZzLXY1R0ZoQW1MMkpvOE1mYVhLSURYQmZMcVVjQ2sxclBZdTdtV2ZXcGdqVkJab1JuRUh6bGxlMjBWcW5tQXRZR3c5bTFFdkRacG1CcUhDVmsyTm5hM3FUZDVQVElja3hXUmk5WE1jM283T1hTZzNNV0xfUDNQbGJDb1ZBTVNtNXlkX01vZ1drc29uVURoN2ZMMA?oc=5)
+- **published_at:** Fri, 27 Nov 2026 20:11:00 GMT
+- **summary:** Caixa inaugura plataforma de atendimento exclusivo para empresas em Sorocaba (SP) CAIXA Notícias
 
 ---
 
