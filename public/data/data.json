@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-12T12:52:25Z",
+    "generated_at_utc": "2026-12-13T10:41:59Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -338,7 +338,7 @@
         {
           "title": "Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkZMME1ocHFzbWtwcXI0ZDNuQm02WlQxblpQVHZmNWxKanRXbGtLTk11TzJ0WEJKTEJlVGxINTMxTWNPQkpuYUNqd0dkd0JaRktEVVMxV1I1c0lraUhzcmNaTFpaemdNTnZocGpnNTJtajZLbTNRR3U5bUw2eUZnVDRUTTU2VEd5akV1ZU5GTk15T3FuMWJuQmdwcVpCZTFkQ1A0c1F6V01qQWxlaExPSkZSM1lqTTBDbmZpQ1lCRU9MeURPTUozcjdnZFU4S1VCeXFYUHVaTVhWd0F1QzhmWkxzeUZ2TGFBNE1EWG5n?oc=5",
-          "published_at": "Mon, 07 Dec 2026 12:04:00 GMT",
+          "published_at": "Mon, 07 Dec 2026 12:09:00 GMT",
           "summary": "Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 CAIXA Notícias"
         },
         {
@@ -346,18 +346,6 @@
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1V1alVNWTVfVWsyMG1qd0ZQWFFTRWVJdXBrN3Z6SDhlUFJFZzR5Mldsb05KZER6NUVXcGJzVE9XSWszaEpNSmx4b3VLVGhZZ01FemxRLXdsalpSVmlqQXl3Z20zd1BvSkx5dVVQUnNwTEdvVGgxQVhkZHpaQ1E4X0hOOVR2MU1KazMxWTM2ZXM4cUZsUVY2cUdUV0hpamg2WmYzWlJfcTVqczloMEtyNUxTU3N4ZTNEMGtwS0dsTWVhamZ2Q2V1US1lRlZiVUZWNE12VFgtUHJjWnlQN3JHU0MwOTNwR2pRM0I5c09wX250Y0U?oc=5",
           "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
           "summary": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete CAIXA Notícias"
-        },
-        {
-          "title": "Mega da Virada 2026: saiba como funciona o Bolão Caixa - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUk2Nk0xbDRWUE1nQ250WDZvU2RrSUdxb2p2Q1FCVVlTNGtENW9scldJejNzU0doUjUwVTNra0VXcDkwZnFieE9xa2ZybkpzMmNXT3h2aExPZkp5NHFnSjB0TXhmc3o0S2tDaThDb1ZFeVJQdER5cmNORjltRjU0cnFaRW1WNzF0UGN2TjJIQWwyRUpHSVNWVnMzeEFpbHd5V2xwQm5YeDE5bm1MVnZFbTY5N2ZuZnlncDM4NERfRjd5bTJnY1pyZ2tDTHJadw?oc=5",
-          "published_at": "Thu, 03 Dec 2026 12:29:00 GMT",
-          "summary": "Mega da Virada 2026: saiba como funciona o Bolão Caixa CAIXA Notícias"
-        },
-        {
-          "title": "Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeTJEallSSlFrc0hIWGp3TC03eDFnWmtvMzlLNGRidWdUVXhYWVpBd3piVlJlNWtCOGRpdExWdEdOU0VhT1Q0UW4wVmJkNElDRWpCLWFRRUZKSmJXSVRqQzlJTWJTbU9SNGQ1dVFxWWJzRFlQZG1oTXNScVJKYm5yN1dLcDNjQnlnVEhqTUQzazZOMVkybmZLSXg5T0hQeWliYlhNOEJyaHJEdloxQ0ZlUGl0c3VyVEtfd25vOTVWTk5wNHB2ZGhDbk82VGFlY19Hdlk5RDNha05HaXdtVlV5cW0yQklROG8?oc=5",
-          "published_at": "Tue, 11 Aug 2026 07:00:00 GMT",
-          "summary": "Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site CAIXA Notícias"
         },
         {
           "title": "CAIXA loterias antecipa sorteios no segundo turno das eleições 2026 - CAIXA Notícias",
@@ -372,6 +360,12 @@
           "summary": "CAIXA Loterias ajusta calendário de sorteios da Mega-Sena CAIXA Notícias"
         },
         {
+          "title": "CAIXA Notícias - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PVk02T0JlbnY3VGFpajZZT3lFY2o1Z19vYWliRWRzRGlUOC1oeDRzUHp3aVRxa2dBR1dDQVJUeWNjMnpaUEhkNkJLaENjdlpFcjJwbHYwUXpMczVYTzBiQ2V2WkNCamVoSEl1U2ExOXNaWWp5R3c?oc=5",
+          "published_at": "Sat, 25 May 2024 03:54:05 GMT",
+          "summary": "CAIXA Notícias CAIXA Notícias"
+        },
+        {
           "title": "Começam apostas para Dupla de Páscoa 2026 - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQ1laNE54emE4a01CNW9lS2drWjVUR3ZUM2N2VWZ1V3FENmJWcEN5UVYtVXJJdFd3RUp2YVFPdnBWM3M0RDl2eHIyaGl1S2pQNU9UVm5SOVpPRGM3dUthbkRRdGhHLUtvQS1KOEwxRFMzREU4RUFVbXJGQnpLODVYYmhyMzhDTmNKVkR1ZVVnRm5mcEhfdDg2STAzNVBzbkxzM3FOYmVWWHVtaXh1NUxVQTE3WlZSbGtXU2R6ZC1Fdw?oc=5",
           "published_at": "Wed, 04 Mar 2026 08:00:00 GMT",
@@ -384,10 +378,10 @@
           "summary": "Quina de São João vai sortear prêmio estimado de R$ 250 milhões no dia 28 de junho CAIXA Notícias"
         },
         {
-          "title": "CAIXA Notícias - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PVk02T0JlbnY3VGFpajZZT3lFY2o1Z19vYWliRWRzRGlUOC1oeDRzUHp3aVRxa2dBR1dDQVJUeWNjMnpaUEhkNkJLaENjdlpFcjJwbHYwUXpMczVYTzBiQ2V2WkNCamVoSEl1U2ExOXNaWWp5R3c?oc=5",
-          "published_at": "Sat, 25 May 2024 03:54:05 GMT",
-          "summary": "CAIXA Notícias CAIXA Notícias"
+          "title": "Mega da Virada 2026: confira os números mais sorteados e os que seguem inéditos - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc0xKSjJQTzNQWFhkZ0tKQlM3MkI1NldQMXp3cTVqcUlCbGNuYW5qQjJuWGY2SWt4TGxvdkM4TTNuQlV3Z2tZeDUzN2dXSk4wUU1ZbEdOak9lc28zNkU0Q1RKdG5fS05SMlV1ek9DTXBOaC0ySnV0NlRZWXhOUUhxQ2RtWFNQY3hLc1ZsS0ZSV2RnVUtCWkYxOFZDMXpSdWltdm96ZWxUanJ3dkFSN3pjbWpmMjA2ZjdZV1UwcjhKb1JZM1pwRTBURm1kc01zU1F4Y00weGliS2ZoaTNBcUdhZHVoWkZGMjk5QWt0aW9BRQ?oc=5",
+          "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
+          "summary": "Mega da Virada 2026: confira os números mais sorteados e os que seguem inéditos CAIXA Notícias"
         },
         {
           "title": "Caixa disponibiliza Saque Calamidade para quatro municípios baianos - CAIXA Notícias",
@@ -402,10 +396,34 @@
           "summary": "Caminhão Tudo em Dia Caixa chega a Florianópolis (SC) para negociação de dívidas CAIXA Notícias"
         },
         {
+          "title": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5",
+          "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões CAIXA Notícias"
+        },
+        {
           "title": "Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOGQ4U19vNUxOTzdlN3FZbmJMUWx4NXByTUlSbG53WnZ2Q28zV1E1ZnFRQjV6Qy1fNl9ndTNLM213TWlMWmxPcnJXWUxVVV9Ta04wLWpZQS0tb19GNDFubTBHc3JXYTJKRHVucWF5b2pZMXRFT2hWYVZCVV9ZQ3dDU0tDa09GOXZtZ0xUUnA1cGh2NkFuYklVZDhJSlN0QWgyd3ZHVWxEcEVTeWNjTkZPRnVZeHhFZDlIZE0xYlRKbVVwYTg0S0RncEhBNmZsNmJFVlVDNjNjQUIwa2JPTWREMkhmSUl1X2NR?oc=5",
           "published_at": "Mon, 05 Oct 2026 07:00:00 GMT",
           "summary": "Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo CAIXA Notícias"
+        },
+        {
+          "title": "Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeTVGUWQ1ckVaVnpfZG5LMHZ3RUc4SElZdVM4c3hpOHdxSENoWWNuUTdMMHdLaFROWHFxWWVjUTNIYmQtMDlYWktFalY1a3hFYUhBN2lKYnJ0SkczYV9mSFZCUlRuZzl5THhaeE9QTDJyV2VMWjZBRlE1N3lad2tTRGFud0E0MjJSbmtnVWNVdXY4aXJZTTNwRjI4Q04ya1BCMURSR1JrNHNuVHUwU2ROUXlkeUNCS1NucTJ5dE9FSE83NUxWRGRVT3JUYU5xQjlKYjJZMmtzbk9RaS0zV01KaWpyUlVIaFh2NFJ4QTdwZ0kxZw?oc=5",
+          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia CAIXA Notícias"
+        },
+        {
+          "title": "Caminhão Caixa reforça atendimento do programa Compra Assistida em Juiz de Fora (MG) - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTGplMFlwNkgxeC1GU1Y2aFFRSFZfOFBlSzJOZ1E4XzROZm9XbnVhQUF5ZTRRM2VEOXVKcWUxVnRORGdxMXlIUmNKZ0ZEaEFTYVpUdndIZ0pJeklMUmM3enZDNnRlWFFfSjBLbjctSzJqelZzN1ctNmtwcmxNbDJkUmtBZHlCX3Y3bEFEbUs1QmFfNUVlNWZMeS0tdXJFb184MnBsTzhqbHpYNjQ4TVY3bE9PSUpzUUduRWdMbTZiWTRsR1ExY0l2bnF1M1duLWtBMUYzbGxDaWNhUGc2Mll6dy03RXE4ZFJZUm44WVc3dzNUSllP?oc=5",
+          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "summary": "Caminhão Caixa reforça atendimento do programa Compra Assistida em Juiz de Fora (MG) CAIXA Notícias"
+        },
+        {
+          "title": "Caixa inaugura plataforma de atendimento exclusivo para empresas em Sorocaba (SP) - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZmVwd01scnRmcUd3SWNid1BfVlpxeTMtQmMycFd0dUlkUFNpOXBhS1dYUXdvZ293eUZzZFgwSlRackdDalZfSEpONzdGUXhvS2NQaGFZQmd0TlI0c2ZzLXY1R0ZoQW1MMkpvOE1mYVhLSURYQmZMcVVjQ2sxclBZdTdtV2ZXcGdqVkJab1JuRUh6bGxlMjBWcW5tQXRZR3c5bTFFdkRacG1CcUhDVmsyTm5hM3FUZDVQVElja3hXUmk5WE1jM283T1hTZzNNV0xfUDNQbGJDb1ZBTVNtNXlkX01vZ1drc29uVURoN2ZMMA?oc=5",
+          "published_at": "Fri, 27 Nov 2026 20:11:00 GMT",
+          "summary": "Caixa inaugura plataforma de atendimento exclusivo para empresas em Sorocaba (SP) CAIXA Notícias"
         },
         {
           "title": "Caixa Cultural Curitiba apresenta a exposição “Comigo Ninguém Pode”, do artista visual pernambucano Jeff Alan - CAIXA Notícias",
@@ -436,24 +454,6 @@
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUGhZbDUwd1pQU1NvWE5JS3FHM2V3TnptRmtwR240OU0wd2lQNWdJNWY5N2FPNE5vS3RpS3dta1Ywc2FiVkZwVldmRXVCM3JVY25WUW1HNFdVTlFocWhkOHZ5ZVZmOWlMMjdxZzlHYkZLejRwZTFMUXBDdjVNdERWd2llcjVFTXNLUmxtQ1oxSVhBZFZGcUlMT2loVVR0SzFSVm5LdHNrUUdTS0MxbkJyYl9nRWIyS3YyTW41TG9MeVN5bTZ0UGxRUkhCZnp2dmJUVEFpUjVSeEFfdEsxZW1tbHNBV3FkVXg4U0NVcFZXRTVpZkRxTUkycDlSVEs1dDhHUHJ4SUZ5cVRBbGpKNHc?oc=5",
           "published_at": "Thu, 05 Nov 2026 08:00:00 GMT",
           "summary": "CAIXA e Governo Federal assinam contrato para construção de novo empreendimento em Cachoeira do Sul (RS) CAIXA Notícias"
-        },
-        {
-          "title": "Caminhão Caixa leva atendimento à população de Patu (RN) - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPS3ItdTVGNU13VnJlUGVVanlLRGNaU2wzbmNuSlpjZUV3SnIzQXVxU3Zod0k3eGl2OWtjdFZjTFFZZFZnMWx5V1BZR3g5aFZ3V09abHdPZmMwTWVIV1lFNVNvRW1pbVpjamxtM2psbTJ3YTR0Zk45VnIyVC02ZTlLR3hyd3RGMERrMnJKYUdNQnBhWTZ6UmNtNHdLUV9FUEpqNVA5amZpWjF6MnpVSlpST0pYMklsSmlwMnlkaFB6dVZEczJBRDFiRlUyR3BJZw?oc=5",
-          "published_at": "Fri, 27 Nov 2026 18:42:00 GMT",
-          "summary": "Caminhão Caixa leva atendimento à população de Patu (RN) CAIXA Notícias"
-        },
-        {
-          "title": "CAIXA Cultural Salvador recebe Alice Caymmi em show “Para Minha Tia Nana” - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZVlMVXAxdkloNERKZnVrUU15b0g3c1V2WnhicTRYcFQ4QjNzVVFmc0piMkJSclZZVmI1QWpGdlEyVjB1N1VPei1zaWs3NjJHbFI5VnhrUjY3bXQ4ZTdFQUpkTVNqdlI5amlnN1FxNW1jVnJMYlpkUDZDbXBwSEtIbGNLVHUyLW0xV25EdGtEcmU5SXp4NlJmd2tUU1Z4LVp6WHktZ0tKdU1Wekw3SmhZZHpVSDRUamVOcW13a1paX084WkhJZFg4dmR3Z0dtckhhM3dnaWQwc2JXc2RYc25wQzFxbFU2X1VDdTY4cndXOHZqTG1xU1dBM0Ftb3k?oc=5",
-          "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
-          "summary": "CAIXA Cultural Salvador recebe Alice Caymmi em show “Para Minha Tia Nana” CAIXA Notícias"
-        },
-        {
-          "title": "Mega da Virada 2026: saiba quais estados mais venceram o concurso especial - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQVldtY1NjVVZsOVVYWF9idDdHZ2RUX0pZTmctZFhSV1hRcDZTU1dyYllDblRoZGRPZjMzMURXOW9rSzhkQ1R3T3RUTEs5bXE3RzBuMXU4RFRuamhwU01KLXQzdmJuTkM2RGY4cG40WlNNcm9qTmlud1l4eG5RMWdoeGNvLVM3UTRZaFR0MGd2ekJ1YmVNQktiZVNNR3dpRnU1TUo2bVNKQ2RtbDJxNU9Lalp6X2xOMnoxaDRZSjc2M1piMlkxYzZIVWprcnZacjJ4aVRRQkgwcUpDSGMtNWVSa1Jia3dRX0Za?oc=5",
-          "published_at": "Wed, 25 Nov 2026 08:00:00 GMT",
-          "summary": "Mega da Virada 2026: saiba quais estados mais venceram o concurso especial CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
