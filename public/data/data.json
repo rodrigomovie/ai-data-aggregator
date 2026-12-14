@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-13T10:41:59Z",
+    "generated_at_utc": "2026-12-14T11:26:09Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -205,6 +205,12 @@
       "items_count": 20,
       "items": [
         {
+          "title": "Comissão debate inclusão de doulas no Sistema Único de Saúde",
+          "url": "https://www.camara.leg.br/noticias/1328198-comissao-debate-inclusao-de-doulas-no-sistema-unico-de-saude",
+          "published_at": "Mon, 14 Dec 2026 11:11:00 GMT",
+          "summary": "Depositphotos A doula oferece suportes físico, informativo e emocional à gestante A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados realiza audiência pública nesta segunda-feira (14) para discutir a inclusão de doulas no Sistema Único de Saúde (SUS). A reunião será realizada no plenário 14, às 16 horas, e atende a pedido da deputada Erika Kokay (PT-DF). Veja os convidados O debate vai abordar formas de ampliar a presença das doulas na rede pública de saúde, incluindo modelos de contratação, remuneração, formação profissional e recursos orçamentários para garantir a continu..."
+        },
+        {
           "title": "Texto aprovado da PEC do ajuste fiscal permite doação de empresas a campanhas eleitorais",
           "url": "https://www.camara.leg.br/noticias/1328940-texto-aprovado-da-pec-do-ajuste-fiscal-permite-doacao-de-empresas-a-campanhas-eleitorais",
           "published_at": "Fri, 11 Dec 2026 22:02:00 GMT",
@@ -263,12 +269,6 @@
           "url": "https://www.camara.leg.br/noticias/1328814-camara-aprova-urgencia-para-proposta-de-politica-de-tecnologia-social-e-outros-projetos",
           "published_at": "Fri, 11 Dec 2026 16:40:00 GMT",
           "summary": "Bruno Spada / Câmara dos Deputados Sessão do Plenário da Câmara A Câmara dos Deputados aprovou nesta sexta-feira (11) a tramitação em regime de urgência para três projetos de lei: PL 5294/25, da deputada Jandira Feghali (PCdoB-RJ), que cria a Política Nacional de Tecnologia Social, com foco em desenvolver soluções técnicas e socioculturais para problemas em áreas como saúde, energia, educação e água; PL 6059/26, do deputado Átila Lira (PP-PI), que obriga academias de ginástica a exigir preenchimento de questionário de saúde antes da matrícula de novos alunos; PL 6147/26, do deputado Marcos..."
-        },
-        {
-          "title": "Comissão debate inclusão de doulas no Sistema Único de Saúde",
-          "url": "https://www.camara.leg.br/noticias/1328198-comissao-debate-inclusao-de-doulas-no-sistema-unico-de-saude",
-          "published_at": "Fri, 11 Dec 2026 16:14:00 GMT",
-          "summary": "Depositphotos A doula oferece suportes físico, informativo e emocional à gestante A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados realiza audiência pública na segunda-feira (14) para discutir a inclusão de doulas no Sistema Único de Saúde (SUS). A reunião será realizada no plenário 14, às 16 horas, e atende a pedido da deputada Erika Kokay (PT-DF). Veja os convidados O debate vai abordar formas de ampliar a presença das doulas na rede pública de saúde, incluindo modelos de contratação, remuneração, formação profissional e recursos orçamentários para garantir a continuida..."
         },
         {
           "title": "Deputados retiram da PEC do ajuste fiscal limite para repasses de fundos a estados e municípios; acompanhe",
@@ -342,28 +342,22 @@
           "summary": "Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 CAIXA Notícias"
         },
         {
-          "title": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1V1alVNWTVfVWsyMG1qd0ZQWFFTRWVJdXBrN3Z6SDhlUFJFZzR5Mldsb05KZER6NUVXcGJzVE9XSWszaEpNSmx4b3VLVGhZZ01FemxRLXdsalpSVmlqQXl3Z20zd1BvSkx5dVVQUnNwTEdvVGgxQVhkZHpaQ1E4X0hOOVR2MU1KazMxWTM2ZXM4cUZsUVY2cUdUV0hpamg2WmYzWlJfcTVqczloMEtyNUxTU3N4ZTNEMGtwS0dsTWVhamZ2Q2V1US1lRlZiVUZWNE12VFgtUHJjWnlQN3JHU0MwOTNwR2pRM0I5c09wX250Y0U?oc=5",
-          "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "summary": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete CAIXA Notícias"
-        },
-        {
           "title": "CAIXA loterias antecipa sorteios no segundo turno das eleições 2026 - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSmdfMU1aTkNyV20yWUh4Z1V2QUVsNGw2aF9yOHFLV2lzbGVKdVkzY0R4YnI2MkdqRXAxR0VnZWpLNUZMbVN5YnJ1UmtSclNNajZZOE8yaFhNenBDeGRrdldzYy1TdzZOaEZUU294Y3V1RlhNXy1nRHc5bmNkM3h0Z3Z6Q2xQMGpMRnE4cTg3dnlwN2liMW1kaEJtTkotZWVfQWtZV21IR3hWT2JFTDlKWkVBaGpnWUVGV3VzdF94TXlWWFJZRGxiY3JPNGJRdTYyd2JCTVVOV0xseTVCQWc?oc=5",
           "published_at": "Mon, 26 Oct 2026 07:00:00 GMT",
           "summary": "CAIXA loterias antecipa sorteios no segundo turno das eleições 2026 CAIXA Notícias"
         },
         {
+          "title": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1V1alVNWTVfVWsyMG1qd0ZQWFFTRWVJdXBrN3Z6SDhlUFJFZzR5Mldsb05KZER6NUVXcGJzVE9XSWszaEpNSmx4b3VLVGhZZ01FemxRLXdsalpSVmlqQXl3Z20zd1BvSkx5dVVQUnNwTEdvVGgxQVhkZHpaQ1E4X0hOOVR2MU1KazMxWTM2ZXM4cUZsUVY2cUdUV0hpamg2WmYzWlJfcTVqczloMEtyNUxTU3N4ZTNEMGtwS0dsTWVhamZ2Q2V1US1lRlZiVUZWNE12VFgtUHJjWnlQN3JHU0MwOTNwR2pRM0I5c09wX250Y0U?oc=5",
+          "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
+          "summary": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete CAIXA Notícias"
+        },
+        {
           "title": "CAIXA Loterias ajusta calendário de sorteios da Mega-Sena - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORXhXdzlfVzMwWk9HLVVvMEkyS0ZNaklUQ3NUbm9Ga0twMERMeUx3ZnFOQ2ZhTXlXeW5Oekh0dnppZk56MzVnYktGckdEWHFDamtfWTdXZ19qV3FXNkRHbjd2X1pYYUVsOUZac0NRT0hTdWI5UHo2cnRVRXBWTXR3REp2OGFRUHhwa0NxNlh3dTlTNmx2eXp5OV9FMHVraFp1SzF2TmtVay1JVDF2WVV0STZISG54X2xJLXNxSkZDeFJjVWxQR1k0MEtUX3pSamdzRVE4?oc=5",
           "published_at": "Fri, 14 Nov 2025 08:00:00 GMT",
           "summary": "CAIXA Loterias ajusta calendário de sorteios da Mega-Sena CAIXA Notícias"
-        },
-        {
-          "title": "CAIXA Notícias - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PVk02T0JlbnY3VGFpajZZT3lFY2o1Z19vYWliRWRzRGlUOC1oeDRzUHp3aVRxa2dBR1dDQVJUeWNjMnpaUEhkNkJLaENjdlpFcjJwbHYwUXpMczVYTzBiQ2V2WkNCamVoSEl1U2ExOXNaWWp5R3c?oc=5",
-          "published_at": "Sat, 25 May 2024 03:54:05 GMT",
-          "summary": "CAIXA Notícias CAIXA Notícias"
         },
         {
           "title": "Começam apostas para Dupla de Páscoa 2026 - CAIXA Notícias",
@@ -378,6 +372,18 @@
           "summary": "Quina de São João vai sortear prêmio estimado de R$ 250 milhões no dia 28 de junho CAIXA Notícias"
         },
         {
+          "title": "Mega da Virada 2026: saiba como funciona o Bolão Caixa - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUk2Nk0xbDRWUE1nQ250WDZvU2RrSUdxb2p2Q1FCVVlTNGtENW9scldJejNzU0doUjUwVTNra0VXcDkwZnFieE9xa2ZybkpzMmNXT3h2aExPZkp5NHFnSjB0TXhmc3o0S2tDaThDb1ZFeVJQdER5cmNORjltRjU0cnFaRW1WNzF0UGN2TjJIQWwyRUpHSVNWVnMzeEFpbHd5V2xwQm5YeDE5bm1MVnZFbTY5N2ZuZnlncDM4NERfRjd5bTJnY1pyZ2tDTHJadw?oc=5",
+          "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "summary": "Mega da Virada 2026: saiba como funciona o Bolão Caixa CAIXA Notícias"
+        },
+        {
+          "title": "CAIXA Notícias - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PVk02T0JlbnY3VGFpajZZT3lFY2o1Z19vYWliRWRzRGlUOC1oeDRzUHp3aVRxa2dBR1dDQVJUeWNjMnpaUEhkNkJLaENjdlpFcjJwbHYwUXpMczVYTzBiQ2V2WkNCamVoSEl1U2ExOXNaWWp5R3c?oc=5",
+          "published_at": "Sat, 25 May 2024 03:54:05 GMT",
+          "summary": "CAIXA Notícias CAIXA Notícias"
+        },
+        {
           "title": "Mega da Virada 2026: confira os números mais sorteados e os que seguem inéditos - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPc0xKSjJQTzNQWFhkZ0tKQlM3MkI1NldQMXp3cTVqcUlCbGNuYW5qQjJuWGY2SWt4TGxvdkM4TTNuQlV3Z2tZeDUzN2dXSk4wUU1ZbEdOak9lc28zNkU0Q1RKdG5fS05SMlV1ek9DTXBOaC0ySnV0NlRZWXhOUUhxQ2RtWFNQY3hLc1ZsS0ZSV2RnVUtCWkYxOFZDMXpSdWltdm96ZWxUanJ3dkFSN3pjbWpmMjA2ZjdZV1UwcjhKb1JZM1pwRTBURm1kc01zU1F4Y00weGliS2ZoaTNBcUdhZHVoWkZGMjk5QWt0aW9BRQ?oc=5",
           "published_at": "Tue, 01 Dec 2026 08:00:00 GMT",
@@ -390,16 +396,22 @@
           "summary": "Caixa disponibiliza Saque Calamidade para quatro municípios baianos CAIXA Notícias"
         },
         {
-          "title": "Caminhão Tudo em Dia Caixa chega a Florianópolis (SC) para negociação de dívidas - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUkFzZGtEcHVaanBVR3hkUGpwOW1YVFRLSUNERzlaOXdFM1ptWGk2TEJtcTlKdnoxbDdvSmpYLVpQcTRXV0hlQ2xEakJ2TGZ1SVlQS2lvZmhuOUpnV05TUThaVll4TW52N205ZVVLT09sMUt1MWpaTElwc01DY2VxR3VRem5qdE04OXhkdDB2V1BsX2NzT2RjVHVzZzZZZU14VXhpbm5rS3JBQmdDQmRDXzkwSUZ3QXUyOW1fNkZuN3B6cEl6Y0JoOXdNQ2pXNnBCd0NMR01Za2NiOHhDZ1ppTk04TE5tU2Z2b2tDbGQzazRiUUFV?oc=5",
-          "published_at": "Tue, 08 Dec 2026 12:23:00 GMT",
-          "summary": "Caminhão Tudo em Dia Caixa chega a Florianópolis (SC) para negociação de dívidas CAIXA Notícias"
+          "title": "Caixa Cultural Belém recebe peça com reflexões sobre afeto, desejo e sexualidade em corpos PCD - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeFJWdUZ1UnFwQlRWUGk3dGFDaEtLWWVfbDVjb0QwZ3ppbXBsTlcyMGNqT0c5bkZwMnJwNUhtQmthM3ZfNW5PTmVYb1I4QTlmNDF5ejdrdFFVN1ZRZFJLUTZnV2JfWllJaDd3bWVKc0tOY3FjUnh2czE4SDBiZ1JIaUlyaVhFZi04akZNX2RjS2xrVGt1dlNab3NOMXUzNlJsUTN0dzZJOUNleHF3VW53cnRONGlRdERIYWxNbTFaUWZPQW1WRGpuaHFackM3Y21NYlFjMkc5WkNOVGZqM0t0ZUpabjgzUzZjQlJ4b1BxWGxQY2s5ZDZ2N2o0dF9wT2llR3c?oc=5",
+          "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Belém recebe peça com reflexões sobre afeto, desejo e sexualidade em corpos PCD CAIXA Notícias"
         },
         {
           "title": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5",
           "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
           "summary": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões CAIXA Notícias"
+        },
+        {
+          "title": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQR3hHUUMwN2NVVGJTRXlTc29ReU81QUpsNTNBbFhLbEozWFc2UURqOUJiNTEwTjdzY21NZmZyMFBlZWM3WV9MQUtnVXcxTHJkcHdWei1raGo2SnBKeER5RlZDbS1aakZjY2tkeDN4T3JiYzVlMXZadzVRdk13ODFnNDVBZElmUzhWM0Z6TW1SMW12R1pGcFNqeXZqVnBvSzNUTndjc2tkY0dNOGd3YjdNb1pNUGhfc3VwQ1J6ZGRselA4YUdOUDctcXRDTUE0Rk9ORHFDaDZtYmNJTDZUeDlKYzNIU0FkblE0VHhEQWpyZ09aTzdSMDhobUlsNDVPaE5WaGJ6ZXlLUmlNd0tWLXhCeFRKejNNVldkT2JkS3k1c2l1WWdLVzhfTHZZRFBQc1pNOFE?oc=5",
+          "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça CAIXA Notícias"
         },
         {
           "title": "Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo - CAIXA Notícias",
@@ -442,18 +454,6 @@
           "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxNZnktMzNZS3JDSGI1NU9fY2drbUdWUU9NOVhEaDQwZ2xPM1NTZXpxRUNFRl8wUWJpamtic0E0UmYzaEdyZ1NPa0lkZkwxX09FV1dvZ0dNM3dJOThhWEo4N2k0OWtQT2ZTUEJUaGFnenl2TlAtQjBjdURVdmRWbkhuNTYwSkRwUzhvMkEzQW1rS0pWS0VuN1lEblNSRTA2RWZMZVJKYldxWTJHTGFUTldBZmpkRzl4WHY0Wms3WHhWcmUxQkMtakUwcTFCZ2dHY3ZWb3ZxdnpPVDlRLWFjLVhUSURfazFSdV9CU3p5NTNCUjA2S0VoZ0hvSlRSWFRleVdweF9acDJQUWV3ZXZ2SHRVLTdyQzF1cnVDMmhpUXVHQ09wdGdFLVE4ZC1NMXlKaVdoZmdUWWxsQURxWjdTTEtrVllIbFhKSVZfRF9n?oc=5",
           "published_at": "Tue, 03 Nov 2026 08:00:00 GMT",
           "summary": "CAIXA Cultural Recife apresenta a peça “O Avesso da Pele”, adaptação do livro homônimo de Jeferson Tenório CAIXA Notícias"
-        },
-        {
-          "title": "Apucarana (PR) conquista Selo Diamante em gestão sustentável da Caixa - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOd1BpeFYwaHhqNmdyYUtaVWo0a0JkbjBHVzM2emRFV1E5TXo0YnV5VU11WFJtTzRQMVpfZGxpS1lVejZXVmNLWVlCNldwWXN5MW9HNjdBUTFxcGI1dkZfb3dXYVFYTFQxTmRrUGJfUkxXQ1BZTjgwQTZEdWluczVnU0NjV0ZJcGl4bUZvQW41ejdSczNBZkdWaVZnS1dpREVfZUowNTJ0ZWlmSlZrckptd1NoaXR3dGNKalIwVFZFem1pMUt4a1lUdHJuRHNNZVBWRUZnNkZaM3ppTHFtSUxV?oc=5",
-          "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
-          "summary": "Apucarana (PR) conquista Selo Diamante em gestão sustentável da Caixa CAIXA Notícias"
-        },
-        {
-          "title": "CAIXA e Governo Federal assinam contrato para construção de novo empreendimento em Cachoeira do Sul (RS) - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNUGhZbDUwd1pQU1NvWE5JS3FHM2V3TnptRmtwR240OU0wd2lQNWdJNWY5N2FPNE5vS3RpS3dta1Ywc2FiVkZwVldmRXVCM3JVY25WUW1HNFdVTlFocWhkOHZ5ZVZmOWlMMjdxZzlHYkZLejRwZTFMUXBDdjVNdERWd2llcjVFTXNLUmxtQ1oxSVhBZFZGcUlMT2loVVR0SzFSVm5LdHNrUUdTS0MxbkJyYl9nRWIyS3YyTW41TG9MeVN5bTZ0UGxRUkhCZnp2dmJUVEFpUjVSeEFfdEsxZW1tbHNBV3FkVXg4U0NVcFZXRTVpZkRxTUkycDlSVEs1dDhHUHJ4SUZ5cVRBbGpKNHc?oc=5",
-          "published_at": "Thu, 05 Nov 2026 08:00:00 GMT",
-          "summary": "CAIXA e Governo Federal assinam contrato para construção de novo empreendimento em Cachoeira do Sul (RS) CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
