@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-18T03:03:28Z",
+    "generated_at_utc": "2026-12-19T03:03:59Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -324,7 +324,8 @@
           "published_at": "Thu, 17 Dec 2026 13:12:00 GMT",
           "summary": "Kayo Magalhães / Câmara dos Deputados Sessão de votações do Plenário O Plenário da Câmara dos Deputados pode retomar, nesta quinta-feira (17), a votação do projeto que regulamenta o registro digital de direitos sobre imóveis. A sessão está marcada para as 10 horas. Entre os 16 itens da pauta, os deputados também podem analisar propostas sobre inteligência artificial, combate à misoginia e ampliação do limite de faturamento dos microempreendedores individuais (MEIs). Confira a pauta completa Registro digital de imóveis O Plenário já aprovou o texto-base do Projeto de Lei 3024/26 , do deputad..."
         }
-      ]
+      ],
+      "note": "Dados preservados da coleta anterior (motivo na execução atual: HTTPSConnectionPool(host='www.camara.leg.br', port=443): Max retries exceeded with url: /noticias/rss/ultimas-noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.camara.leg.br', port=443) at 0x7ff5b4507190>, 'Connection to www.camara.leg.br timed out. (connect timeout=25)')))"
     },
     {
       "id": "caixa_ultimas_noticias",
@@ -336,22 +337,22 @@
       "items_count": 20,
       "items": [
         {
-          "title": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5",
-          "published_at": "Mon, 14 Dec 2026 13:20:00 GMT",
-          "summary": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário CAIXA Notícias"
-        },
-        {
           "title": "Prêmio da Mega da Virada 2026 deve ultrapassar R$ 1 bilhão - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMW5jYWhpTXdKUi1SeU1MWGc0V3V5MnF1QnI1YVlIVHpmR2lYQzJPbGMwRXJ2ajhtZzNQSFM5Z2Jmb0s1VnJLRmlkUWRvakVSaHY3MlY0VGVkNjJvc3UzY1lfYWpWcS1NemhQcjhiTW9QSmgwLTR0Y1FuVmhxRmJHR2U0d2lzWFpxY21oNEhuM0dIaVVYWkVPU01jbEtxZWtJYkNnNDluMFRIaEdOY3hkdG55Wk8xQkhNYXV5eG1NTk5ZbDk5WmVfRzhTOUJsaVhKZFE?oc=5",
           "published_at": "Wed, 04 Nov 2026 08:00:00 GMT",
           "summary": "Prêmio da Mega da Virada 2026 deve ultrapassar R$ 1 bilhão CAIXA Notícias"
         },
         {
-          "title": "Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkZMME1ocHFzbWtwcXI0ZDNuQm02WlQxblpQVHZmNWxKanRXbGtLTk11TzJ0WEJKTEJlVGxINTMxTWNPQkpuYUNqd0dkd0JaRktEVVMxV1I1c0lraUhzcmNaTFpaemdNTnZocGpnNTJtajZLbTNRR3U5bUw2eUZnVDRUTTU2VEd5akV1ZU5GTk15T3FuMWJuQmdwcVpCZTFkQ1A0c1F6V01qQWxlaExPSkZSM1lqTTBDbmZpQ1lCRU9MeURPTUozcjdnZFU4S1VCeXFYUHVaTVhWd0F1QzhmWkxzeUZ2TGFBNE1EWG5n?oc=5",
-          "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
-          "summary": "Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 CAIXA Notícias"
+          "title": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5",
+          "published_at": "Mon, 14 Dec 2026 13:20:00 GMT",
+          "summary": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário CAIXA Notícias"
+        },
+        {
+          "title": "Mega da Virada 2026: saiba como funciona o Bolão Caixa - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUk2Nk0xbDRWUE1nQ250WDZvU2RrSUdxb2p2Q1FCVVlTNGtENW9scldJejNzU0doUjUwVTNra0VXcDkwZnFieE9xa2ZybkpzMmNXT3h2aExPZkp5NHFnSjB0TXhmc3o0S2tDaThDb1ZFeVJQdER5cmNORjltRjU0cnFaRW1WNzF0UGN2TjJIQWwyRUpHSVNWVnMzeEFpbHd5V2xwQm5YeDE5bm1MVnZFbTY5N2ZuZnlncDM4NERfRjd5bTJnY1pyZ2tDTHJadw?oc=5",
+          "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
+          "summary": "Mega da Virada 2026: saiba como funciona o Bolão Caixa CAIXA Notícias"
         },
         {
           "title": "Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site - CAIXA Notícias",
@@ -360,10 +361,10 @@
           "summary": "Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site CAIXA Notícias"
         },
         {
-          "title": "Mega da Virada 2026: saiba como funciona o Bolão Caixa - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUk2Nk0xbDRWUE1nQ250WDZvU2RrSUdxb2p2Q1FCVVlTNGtENW9scldJejNzU0doUjUwVTNra0VXcDkwZnFieE9xa2ZybkpzMmNXT3h2aExPZkp5NHFnSjB0TXhmc3o0S2tDaThDb1ZFeVJQdER5cmNORjltRjU0cnFaRW1WNzF0UGN2TjJIQWwyRUpHSVNWVnMzeEFpbHd5V2xwQm5YeDE5bm1MVnZFbTY5N2ZuZnlncDM4NERfRjd5bTJnY1pyZ2tDTHJadw?oc=5",
-          "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
-          "summary": "Mega da Virada 2026: saiba como funciona o Bolão Caixa CAIXA Notícias"
+          "title": "Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkZMME1ocHFzbWtwcXI0ZDNuQm02WlQxblpQVHZmNWxKanRXbGtLTk11TzJ0WEJKTEJlVGxINTMxTWNPQkpuYUNqd0dkd0JaRktEVVMxV1I1c0lraUhzcmNaTFpaemdNTnZocGpnNTJtajZLbTNRR3U5bUw2eUZnVDRUTTU2VEd5akV1ZU5GTk15T3FuMWJuQmdwcVpCZTFkQ1A0c1F6V01qQWxlaExPSkZSM1lqTTBDbmZpQ1lCRU9MeURPTUozcjdnZFU4S1VCeXFYUHVaTVhWd0F1QzhmWkxzeUZ2TGFBNE1EWG5n?oc=5",
+          "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "summary": "Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 CAIXA Notícias"
         },
         {
           "title": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete - CAIXA Notícias",
@@ -390,6 +391,12 @@
           "summary": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões CAIXA Notícias"
         },
         {
+          "title": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkd2TWVSVGZjSURJQlNUdTZKcnNUc2pIdG1WNl9BR3hYMkxnbDN2SUVFV2dSa0kwUlRTV2ZWWGVxUk5aemlMbW9lTzBaS2VzRkE0VF9DN0JkRVd4Q1B0LUYyOTFnNXZURUFUMWs1QkhoaWFNd2dZRlNqb0pkUVc2ODBrUkZOcHNRYTgwUnN1V1RsdG5oeGR3c0JxWlo0SkhVMHREeW12bjhJSjNSbWJaVFBJNUhZUjVNVFBzUlZvQU50ZG51QjZTR19hdl9LOUR3NXhQd09BUXQxZnF3?oc=5",
+          "published_at": "Wed, 16 Dec 2026 12:33:00 GMT",
+          "summary": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? CAIXA Notícias"
+        },
+        {
           "title": "CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPd3V6ME9WNXpYUmlnd2RLRFJSU0g5ZkNlSk9VblNwSDZoR3g1ZnhQVVRqcHJSX1NyQWFhQ2pMbC03X0hZUWxocVpwZGlqNU1PZVlUcEd2WkN2UWZvQVkwWFdCVnVfQkwwWVZ2SkRSejJnd1ROM3dVOERpcGNBaXd0YzV1enpFUTE0ZDVhOGdrYzN5QUphMjI3SF9vYUppNGRFczRrTHRIcW44dVphdWpIcmR1cjNsSHJNaVFjX3RWaF9wN0F4OGRUTVlaMFNXZEJBSjhkT04zam1hMWE1V09rMmc2MTVwa3hIN3V2RWczanNkY0hJMEFKWnh2bktXTmJxYUNJ?oc=5",
           "published_at": "Wed, 01 Jul 2026 07:00:00 GMT",
@@ -412,6 +419,12 @@
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQR3hHUUMwN2NVVGJTRXlTc29ReU81QUpsNTNBbFhLbEozWFc2UURqOUJiNTEwTjdzY21NZmZyMFBlZWM3WV9MQUtnVXcxTHJkcHdWei1raGo2SnBKeER5RlZDbS1aakZjY2tkeDN4T3JiYzVlMXZadzVRdk13ODFnNDVBZElmUzhWM0Z6TW1SMW12R1pGcFNqeXZqVnBvSzNUTndjc2tkY0dNOGd3YjdNb1pNUGhfc3VwQ1J6ZGRselA4YUdOUDctcXRDTUE0Rk9ORHFDaDZtYmNJTDZUeDlKYzNIU0FkblE0VHhEQWpyZ09aTzdSMDhobUlsNDVPaE5WaGJ6ZXlLUmlNd0tWLXhCeFRKejNNVldkT2JkS3k1c2l1WWdLVzhfTHZZRFBQc1pNOFE?oc=5",
           "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
           "summary": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça CAIXA Notícias"
+        },
+        {
+          "title": "Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVERiUkY2MHdmSl9LQ0hCZXlpRGVYdDNTNUhRWnVWZHRfZkFXMDhaTV9LcnBMdnZqYmF4VTlDemx0emxQcWxPUXVuR2ZmZEVycm4yWnJVcjR2NG9nNTBycGZ5c3d2R1ZWOVNISmtIQ3lTN2xJaHpLZllYRDRlZmxLMVk4bzFFcXdCX2x3bjJZMGJlVEowdElDa1AxOHVPRm5VS0RVaTJhekhhRDRHRHE1emUweFZVU2RubE5tTTRDWERodFZFOWRCdHZjUlBERlVuLUFmUFFXREhYVFdlSzBlZ0tTMWI5UmF1UER6b3BicF9kdkNuUkJEVHBUbHdsVVlHZ3dQUw?oc=5",
+          "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro CAIXA Notícias"
         },
         {
           "title": "Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo - CAIXA Notícias",
@@ -442,18 +455,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZmVwd01scnRmcUd3SWNid1BfVlpxeTMtQmMycFd0dUlkUFNpOXBhS1dYUXdvZ293eUZzZFgwSlRackdDalZfSEpONzdGUXhvS2NQaGFZQmd0TlI0c2ZzLXY1R0ZoQW1MMkpvOE1mYVhLSURYQmZMcVVjQ2sxclBZdTdtV2ZXcGdqVkJab1JuRUh6bGxlMjBWcW5tQXRZR3c5bTFFdkRacG1CcUhDVmsyTm5hM3FUZDVQVElja3hXUmk5WE1jM283T1hTZzNNV0xfUDNQbGJDb1ZBTVNtNXlkX01vZ1drc29uVURoN2ZMMA?oc=5",
           "published_at": "Fri, 27 Nov 2026 20:11:00 GMT",
           "summary": "Caixa inaugura plataforma de atendimento exclusivo para empresas em Sorocaba (SP) CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Curitiba apresenta a exposição “Comigo Ninguém Pode”, do artista visual pernambucano Jeff Alan - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOYXZKVl9DWGIxOGdVb2UzUVhNdU9rZ3gxeE5GbEViZXBReURKYnZITWtMb2pHMnFOTjc4WlNfNnZSN3RUWlFrcmN1WjQzVTBFM1M1S05sNmxqdzVzWHpCcVVSNkp3UUwtUUV0cUNjbjBOY0Y4Z2x2bFJQbHNfVDMyZHoySWF2bWtvU3NMS0h3WVRvcDk3YVhNaFdQb2lYbnZ0QzdaU2NFUUZkWXlmT2k1emVGM0JTVjNJa1hyUk9GX2ppdU1YTmlLSWZJbnQ5ZmZFRXlNN0tyY1ZjZ2pJb1k4VDBpd3lSOUEySTNPTHJ4bXFSLWQ0MUZUaFVUSWJHX1RqTnRuU28yWjc0NkFmM1JnTEhCY1ZBMVdVNGs0c2tyOEVycUUyOWN3OHU3Ml9mLVAxc0FobGdLTQ?oc=5",
-          "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Curitiba apresenta a exposição “Comigo Ninguém Pode”, do artista visual pernambucano Jeff Alan CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Curitiba recebe Cia Favelinha com espetáculos de dança pela 1ª vez na cidade - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWnBpU3RQTFRyeTRHelgySllzdmVua1hrX3luV0dSU2RvVmZkQmFIZmtlYTJEUU45OEx1cENHb1hUWjNqdUxneGdVdjd5elFOb0ZydFFzNDVkMFBkNFN3RFp3ZExnUDU2aDViYURudnVwSWdCTHo3SmF5c1ZIMDEyUU16X0hBSEdjYllLa2ZFTTE0V19JV01OWUZ0ZGhsQ29CWlZBMmNuYjFGd0VuakdpYmpOb2FPTlVfakpJUl9CTUlLRWpnQmNtb0JLSEVySnFqM0lpT2lhZk1FY0FIS1QxT3FLcF9qTTFQUzZlTmhUd0FlaGZwWHkyNmp6X0s4Y0xnazdDQVA2Z0NEeU9qczFHUE5Qcw?oc=5",
-          "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Curitiba recebe Cia Favelinha com espetáculos de dança pela 1ª vez na cidade CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
@@ -467,6 +468,15 @@
       "status": "success",
       "items_count": 20,
       "items": [
+        {
+          "id": 2935,
+          "title": "BB e Secult-MG renovam concessão do CCBB BH por mais 20 anos",
+          "subtitle": "Contrato assegura a continuidade das atividades do centro cultural na Praça da Liberdade que recebeu mais de 11 milhões de visitantes desde 2013",
+          "summary": "Gislane Tanaka, gerente do CCBB BH; Keka Ferrari, executiva de promoção e patrocínio do BB; Josiane de Souza, secretária-adjunta de cultura e turismo de MInas; e Euler Mathias, diretor de governo do BB durante solenidade. Crédito: Divulgação BB O Banco do Brasil e o Governo de Minas...",
+          "content": "O Banco do Brasil e o Governo de Minas Gerais realizaram, nesta sexta-feira (18), cerimônia de renovação por mais 20 anos da concessão do prédio histórico onde funciona o Centro Cultural Banco do Brasil Belo Horizonte (CCBB BH), na Praça da Liberdade. A assinatura do contrato, realizada durante solenidade no próprio centro cultural, assegura a continuidade das atividades do espaço, que integra o Circuito Liberdade desde 2013 e se consolidou como um dos principais equipamentos culturais de Minas Gerais. A iniciativa dá continuidade ao processo de preservação e ocupação cultural do imóvel, que passou por obras de restauração e adaptação antes de receber o CCBB BH. A parceria entre o Banco do Brasil e o Governo de Minas Gerais reforça a importância da atuação conjunta para a preservação e utilização de espaços públicos destinados à cultura. O contrato adota o modelo de concessão onerosa de uso, onde o Banco do Brasil se compromete com um plano de trabalho que prevê a manutenção do nível de investimento em programação cultural e a reforma e o restauro dos andares hoje desocupados do edifício. As obras ficam incorporadas ao patrimônio público, e os custos de operação, manutenção e conservação do prédio tombado seguem por conta do Banco. Participaram da solenidade Euler Mathias, diretor de governo do BB, e Keka Ferrari, executiva de promoção e patrocínio do Banco. O Governo de Minas Gerais foi representado por Josiane de Souza, secretária-adjunta de Estado de Cultura e Turismo. \"Ao assumirmos o compromisso de manter os investimentos em programação cultural, conservar este patrimônio e restaurar os andares ainda desocupados do edifício, estamos criando novas possibilidades para o futuro e deixando um legado para a sociedade mineira\", afirmou Keka Ferrari, executiva de promoção e patrocínio do BB em seu discurso. Um prédio histórico A história do edifício que abriga o CCBB Belo Horizonte começou quase um século antes da inauguração do centro cultural. Projetado pelo arquiteto Luiz Signorelli, o prédio teve sua construção iniciada em 1926 e foi concluído em 1930. Originalmente concebido para sediar a Secretaria de Segurança e Assistência Pública de Minas Gerais, passou a abrigar a Secretaria do Interior de Justiça e, ao longo das décadas, diferentes órgãos da administração pública estadual, incluindo a Secretaria de Segurança Pública e a Procuradoria-Geral do Estado. As obras de restauração e adaptação do imóvel para receber o Centro Cultural Banco do Brasil tiv...",
+          "url": "https://imprensa.bb.com.br/bb-e-secult-mg-renovam-concessao-do-ccbb-bh-por-mais-20-anos",
+          "published_at": "2026-12-18T15:22:12-03:00"
+        },
         {
           "id": 2894,
           "title": "BB recebe selo Diamante do Programa Nacional de Transparência Pública",
@@ -637,15 +647,6 @@
           "content": "O Banco do Brasil iniciou os pagamentos da Bolsa de Atratividade e Formação para a Docência, o Pé-de-Meia Licenciaturas, iniciativa executada pela Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES), fundação vinculada ao Ministério da Educação (MEC). Os créditos serão disponibilizados por meio da Poupança Social BB, disponibilizada para atender o pagamento de bolsas e benefícios sociais de maneira ágil e fácil. A conta é aberta automaticamente após a solicitação da CAPES para o pagamento da bolsa. O beneficiário precisa ativar a conta pelo aplicativo do BB, na opção \"Poupança Social. Para concluir, basta inserir o número do CPF, atualizar os dados cadastrais e adicionar foto do documento e uma selfie. Com a solução, os beneficiários têm acesso, pelo App BB, às principais transações oferecidas pelo Banco, como Pix, transferências, pagamento de contas, recarga de celular, compras com cartão digital e saques, inclusive na rede de correspondentes bancários Mais BB. \"Estamos convencidos de que o investimento em educação é essencial para construir um futuro mais próspero e inclusivo. Por isso, o BB atua não apenas como agente financeiro, mas como um parceiro estratégico do desenvolvimento social, impulsionando políticas públicas que transformam a vida dos jovens e fortalecem as comunidades. Nossa parceria com o MEC e a CAPES reforça o compromisso em promover oportunidades e garantir um futuro melhor para todos\", destaca Euler Mathias, diretor de Negócios Governo do Banco do Brasil. A bolsa faz parte do eixo de atratividade para as licenciaturas, do Programa Mais Professores para o Brasil, instituído pelo Decreto nº 12.358/2025 e que tem como objetivo promover a valorização e a qualificação do magistério da educação básica e o incentivo à docência no Brasil. Detalhes do Programa O Pé-de-Meia Licenciaturas oferece apoio financeiro e acadêmico a estudantes de alto desempenho que ingressam em cursos de licenciatura. Os beneficiários recebem uma bolsa de incentivo financeiro mensal no valor de R$ 1.050,00. Deste valor, R$ 700,00 podem ser utilizados a qualquer momento. Os outros R$ 350,00 (trezentos e cinquenta reais) são depositados em uma poupança bloqueada, podendo ser utilizados somente após atendimento aos requisitos do programa. Atendimento O atendimento aos bolsistas pode ser realizado pela Central de Relacionamento BB (4004-0001, opção 4) ou pelo chatbot BB no WhatsApp, pelo número 4004-0001, basta iniciar a conversa com o tema Poupança S...",
           "url": "https://imprensa.bb.com.br/bb-inicia-pagamentos-do-programa-pe-de-meia-licenciaturas",
           "published_at": "2025-05-13T13:47:24-03:00"
-        },
-        {
-          "id": 1502,
-          "title": "Banco do Brasil firma parceria para modernizar iluminação pública na Alta Mogiana (SP)",
-          "subtitle": "Solução beneficiará mais de 300 mil pessoas em 15 municípios",
-          "summary": "O BB firmou uma parceria inovadora com o Consórcio de Municípios da Alta Mogiana (COMAM) para viabilizar a modernização da iluminação pública no interior de São Paulo. A solução BB Administração de Garantias resultou na assinatura de 15 contratos com os municípios participantes do consórcio, garantindo a...",
-          "content": "O BB firmou uma parceria inovadora com o Consórcio de Municípios da Alta Mogiana (COMAM) para viabilizar a modernização da iluminação pública no interior de São Paulo. A solução BB Administração de Garantias resultou na assinatura de 15 contratos com os municípios participantes do consórcio, garantindo a continuidade da operação da Parceria Público-Privada (PPP) de Iluminação Pública na região. O projeto viabilizará a instalação de 13.730 pontos de LED, beneficiando mais de 300 mil pessoas ao longo do período de vigência da PPP nos municípios de Aramina, Batatais, Buritizal, Ituverava, Jardinópolis, Jeriquara, Miguelópolis, Morro Agudo, Nuporanga, Patrocínio Paulista, Pedregulho, Restinga, Sales Oliveira, São José da Bela Vista e Serrana. Para José Ricardo Sasseron, vice-presidente de Governo e Sustentabilidade Empresarial do Banco do Brasil, compreender as demandas dos municípios foi fundamental para desenvolver uma solução customizada. A modernização da iluminação pública não apenas aumenta a eficiência energética, mas também fortalece a segurança e a qualidade de vida da população. O Banco do Brasil reafirma seu compromisso como parceiro estratégico da administração pública, viabilizando soluções inovadoras e eficientes que impulsionam o desenvolvimento e estreitam o relacionamento com o setor público, destaca. Investimento de longo prazo As operações contratadas têm prazo de 25 anos e permitem que municípios de pequeno e médio porte tenham acesso a financiamento para investimentos públicos de infraestrutura, o que gera modernização, otimização, expansão, eficiência e segurança para a população. A iniciativa reforça a importância das PPPs como alternativa para financiar investimentos municipais e a presença do Banco do Brasil junto às gestões municipais, no apoio e parceria para estruturação de soluções inovadoras.",
-          "url": "https://imprensa.bb.com.br/banco-do-brasil-firma-parceria-para-modernizar-iluminacao-publica-na-alta-mogiana-sp",
-          "published_at": "2025-02-19T18:49:34-03:00"
         }
       ]
     }
