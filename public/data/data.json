@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-19T03:03:59Z",
+    "generated_at_utc": "2026-12-20T02:44:03Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -205,6 +205,84 @@
       "items_count": 20,
       "items": [
         {
+          "title": "Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade",
+          "url": "https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade",
+          "published_at": "Fri, 18 Dec 2026 21:43:00 GMT",
+          "summary": "Vinicius Loures / Câmara dos Deputados Laura Carneiro, relatora na comissão A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou o Projeto de Lei 722/24 , que altera o Código de Trânsito Brasileiro para incorporar o conceito de \"Visão Zero\" ao Plano Nacional de Redução de Mortes e Lesões no Trânsito (Pnatrans). A proposta também altera os limites padrão de velocidade em vias urbanas não sinalizadas e regulamenta a fiscalização por velocidade média. \"Visão zero\" é um conceito internacional de segurança viária que parte da premissa de que nenhuma morte no..."
+        },
+        {
+          "title": "Comissão de Constituição e Justiça aprova criação da Central do Jovem Trabalhador Inovador",
+          "url": "https://www.camara.leg.br/noticias/1331591-comissao-de-constituicao-e-justica-aprova-criacao-da-central-do-jovem-trabalhador-inovador",
+          "published_at": "Fri, 18 Dec 2026 20:23:00 GMT",
+          "summary": "Thiago Cristino / Câmara dos Deputados Ricardo Ayres, relator da proposta na CCJ A Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados aprovou o Projeto de Lei 4306/2019, que institui a Central do Jovem Trabalhador Inovador. A medida altera o Estatuto da Juventude para criar um mecanismo de integração entre a União, os estados, o Distrito Federal e os municípios focado na qualificação profissional e na colocação de jovens em vagas de trabalho. A proposta foi aprovada conforme sugestão do relator, deputado Ricardo Ayres (Republicanos-TO), que fez alterações no texto ant..."
+        },
+        {
+          "title": "Comissão aprova inclusão da prevenção de problemas reprodutivos na Lei do Planejamento Familiar",
+          "url": "https://www.camara.leg.br/noticias/1331628-comissao-aprova-inclusao-da-prevencao-de-problemas-reprodutivos-na-lei-do-planejamento-familiar",
+          "published_at": "Fri, 18 Dec 2026 19:25:00 GMT",
+          "summary": "Vinicius Loures/Câmara dos Deputados Ricardo Ayres, relator na CCJ A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou o Projeto de Lei 4526/2021 , que inclui no Sistema Único de Saúde (SUS) ações de controle, prevenção e acompanhamento de fatores de risco e doenças que possam afetar a saúde reprodutiva, além do tratamento da infertilidade. A proposta altera a Lei do Planejamento Familiar , inserindo essas medidas entre as atividades básicas do programa de atenção integral à saúde. O texto aprovado, por sugestão do relator, deputado Ricardo Ayres (Repub..."
+        },
+        {
+          "title": "Comissão aprova reconhecimento de direitos previdenciários a mulheres da pesca artesanal",
+          "url": "https://www.camara.leg.br/noticias/1331588-comissao-aprova-reconhecimento-de-direitos-previdenciarios-a-mulheres-da-pesca-artesanal",
+          "published_at": "Fri, 18 Dec 2026 18:30:00 GMT",
+          "summary": "Vinicius Loures/Câmara dos Deputados Ricardo Ayres, relator na CCJ A Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados aprovou projeto de lei que reconhece formalmente as mulheres que atuam em todas as etapas da cadeia produtiva da pesca artesanal como trabalhadoras do setor. O Projeto de Lei 145/26, da deputada Laura Carneiro (PSD-RJ), define como trabalhadoras da pesca as mulheres que exercem atividades de preparo de redes e embarcações, captura, cultivo e manejo de organismos aquáticos. Também estão incluídas as fases de beneficiamento (como limpeza, salga e embal..."
+        },
+        {
+          "title": "Comissão aprova criação de programa de parentalidade consciente para pais em processo de divórcio",
+          "url": "https://www.camara.leg.br/noticias/1331540-comissao-aprova-criacao-de-programa-de-parentalidade-consciente-para-pais-em-processo-de-divorcio",
+          "published_at": "Fri, 18 Dec 2026 17:25:00 GMT",
+          "summary": "Vinicius Loures / Câmara dos Deputados Laura Carneiro é a relatora da proposta A Comissão de Previdência, Assistência Social, Infância, Adolescência e Família aprovou o Projeto de Lei 924/26 , da deputada Renata Abreu (Pode-SP), que torna obrigatória a participação de pais e mães em cursos de convivência parental nos processos judiciais de divórcio, dissolução de união estável ou definição de guarda de filhos menores de idade ou incapazes. A medida integra o Programa de Parentalidade Consciente, instituído pela proposta. O projeto prevê ainda que, nos casos de violência doméstica ou familia..."
+        },
+        {
+          "title": "Comissão de Constituição e Justiça aprova proibição gradual do uso de amálgama na odontologia",
+          "url": "https://www.camara.leg.br/noticias/1331453-comissao-de-constituicao-e-justica-aprova-proibicao-gradual-do-uso-de-amalgama-na-odontologia",
+          "published_at": "Fri, 18 Dec 2026 16:17:00 GMT",
+          "summary": "Vinicius Loures / Câmara dos Deputados Soraya Santos, relatora da proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou projeto de lei que proíbe o uso de amálgamas de mercúrio em procedimentos odontológicos para determinados grupos de pacientes. A vedação se aplica a: mulheres grávidas, que estejam amamentando, ou em idade reprodutiva; crianças e adolescentes menores de quatorze anos; pessoas com doenças neurológicas ou renais; ou com antecedentes de exposição prolongada ao mercúrio ou diagnóstico prévio de intoxicação pela substância. A propost..."
+        },
+        {
+          "title": "Comissão aprova projeto que regulamenta a profissão de ecólogo",
+          "url": "https://www.camara.leg.br/noticias/1331479-comissao-aprova-projeto-que-regulamenta-a-profissao-de-ecologo",
+          "published_at": "Fri, 18 Dec 2026 16:14:00 GMT",
+          "summary": "Thiago Cristino / Câmara dos Deputados Nilto Tatto, relator do projeto A Comissão de Constituição e Justiça e de Cidadania (CCJC) da Câmara dos Deputados aprovou o Projeto de Lei 474/19, do ex-deputado Rodrigo Agostinho (SP), que regulamenta o exercício da profissão de ecólogo. Por recomendação do relator, deputado Nilto Tatto (PT-SP), foi aprovado o substitutivo adotado anteriormente pela Comissão de Trabalho. Veja o texto aprovado na íntegra Definição O substitutivo define a categoria como os diplomados em curso superior de ecologia reconhecido pelo Ministério da Educação ou em graduação..."
+        },
+        {
+          "title": "Comissão de Constituição e Justiça aprova distinção entre câmbio manual e automático na CNH",
+          "url": "https://www.camara.leg.br/noticias/1331448-comissao-de-constituicao-e-justica-aprova-distincao-entre-cambio-manual-e-automatico-na-cnh",
+          "published_at": "Fri, 18 Dec 2026 15:13:00 GMT",
+          "summary": "Renato Araújo / Câmara dos Deputados Paulo Azi: proposta modernização processo de habilitação A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou projeto de lei que permite aulas e prova prática de direção em veículos com câmbio automático, mas restringe a habilitação do candidato aprovado à condução desse tipo de carro. Atualmente, não há diferenciação entre veículos automáticos ou manuais em nenhuma categoria de habilitação. Conforme a proposta, a limitação deverá constar no documento de habilitação. Para retirar a restrição e passar a dirigir também..."
+        },
+        {
+          "title": "Seminário debate políticas públicas para pessoas com deficiência",
+          "url": "https://www.camara.leg.br/noticias/1331371-seminario-debate-politicas-publicas-para-pessoas-com-deficiencia",
+          "published_at": "Fri, 18 Dec 2026 14:49:00 GMT",
+          "summary": "Lúcio Bernardo Jr/Agência Brasília Acessibilidade será um dos temas discutidos no encontro A Comissão de Defesa dos Direitos das Pessoas com Deficiência da Câmara dos Deputados promove na segunda-feira (21) seminário sobre políticas públicas e o planejamento governamental voltados às pessoas com deficiência. O debate será realizado no plenário 13, às 10 horas, e atende a pedido da deputada Erika Kokay (PT-DF). Veja quem foi convidado A parlamentar destaca a importância de avaliar os resultados do Plano Nacional dos Direitos da Pessoa com Deficiência – Novo Viver sem Limite, instituído pelo..."
+        },
+        {
+          "title": "Lei institucionaliza Força Nacional do SUS",
+          "url": "https://www.camara.leg.br/noticias/1331405-lei-institucionaliza-forca-nacional-do-sus",
+          "published_at": "Fri, 18 Dec 2026 14:25:00 GMT",
+          "summary": "MS/Divulgação Força Nacional do SUS funciona desde 2011 com base em decreto presidencial A Lei 15.589/26 institucionaliza a Força Nacional do Sistema Único de Saúde (FN-SUS), responsável pelo atendimento a situações de emergência em saúde pública. A norma prevê a atuação da FN-SUS em eventos de grande concentração de pessoas e cria uma equipe de resposta rápida, com profissionais treinados para intervenções imediatas em surtos, epidemias, desastres e acidentes com múltiplas vítimas. Publicada nesta sexta-feira (18) no Diário Oficial da União, a nova lei detalha as atribuições da FN-SUS, amp..."
+        },
+        {
+          "title": "Comissão debate aplicação da Convenção de Haia em casos de violência doméstica",
+          "url": "https://www.camara.leg.br/noticias/1331368-comissao-debate-aplicacao-da-convencao-de-haia-em-casos-de-violencia-domestica",
+          "published_at": "Fri, 18 Dec 2026 13:00:00 GMT",
+          "summary": "Kayo Magalhães / Câmara dos Deputados Erika Kokay solicitou o debate A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados realiza audiência pública nesta sexta-feira (18) para discutir os avanços legislativos e jurisprudenciais relacionados à Convenção de Haia de 1980, que trata da subtração internacional de crianças. O debate atende a pedido da deputada Erika Kokay (PT-DF) e está marcado para as 14 horas, no plenário 14. Veja quem foi convidado A Convenção da Haia estabelece mecanismos de cooperação jurídica internacional para assegurar o retorno de crianças transferidas ou..."
+        },
+        {
+          "title": "Comissão de Constituição e Justiça aprova mudanças em regras sobre testemunhas, interdição e cobrança de dívidas",
+          "url": "https://www.camara.leg.br/noticias/1331375-comissao-de-constituicao-e-justica-aprova-mudancas-em-regras-sobre-testemunhas-interdicao-e-cobranca-de-dividas",
+          "published_at": "Fri, 18 Dec 2026 12:32:00 GMT",
+          "summary": "Bruno Spada / Câmara dos Deputados Roberto Duarte é o relator da proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou projeto de lei que altera regras sobre o depoimento de testemunhas, o pedido de interdição, a cobrança de dívidas e a tradução de documentos na Justiça. O texto aprovado é o substitutivo do relator, deputado Roberto Duarte (Republicanos-AC), ao Projeto de Lei 4902/19, do deputado Gilson Marques (Novo-SC). O colegiado rejeitou uma emenda sobre a atuação de notários e registradores no processo civil. O projeto foi aprovado em carát..."
+        },
+        {
+          "title": "Projeto prevê teleperícia médica permanente do INSS em todo o País",
+          "url": "https://www.camara.leg.br/noticias/1309872-projeto-preve-telepericia-medica-permanente-do-inss-em-todo-o-pais",
+          "published_at": "Fri, 18 Dec 2026 12:19:00 GMT",
+          "summary": "Kayo Magalhães / Câmara dos Deputados Rogéria Santos: projeto confere caráter permanente à teleperícia O Projeto de Lei 1785/26 regulamenta a realização de perícia médica federal por meio de telemedicina no Instituto Nacional do Seguro Social (INSS). O objetivo é ampliar o acesso ao serviço e interiorizar os atendimentos, inclusive em cidades que não possuem agências físicas da Previdência Social. A proposta, em análise na Câmara dos Deputados, altera a Lei de Benefícios da Previdência Social , que trata dos planos de benefícios da Previdência Social. Pelo texto, a teleperícia não será adot..."
+        },
+        {
           "title": "Congresso aprova os projetos da LDO e do Orçamento de 2027",
           "url": "https://www.camara.leg.br/noticias/1331308-congresso-aprova-os-projetos-da-ldo-e-do-orcamento-de-2027",
           "published_at": "Fri, 18 Dec 2026 02:18:00 GMT",
@@ -245,87 +323,8 @@
           "url": "https://www.camara.leg.br/noticias/1330924-comissao-aprova-projeto-que-cria-marco-da-economia-digital-no-brasil",
           "published_at": "Thu, 17 Dec 2026 19:39:00 GMT",
           "summary": "Kayo Magalhães / Câmara dos Deputados Texto aprovado é a versão do relator, Zé Adriano A Comissão de Desenvolvimento Econômico da Câmara dos Deputados aprovou proposta que institui o Marco da Economia Digital no Brasil. O texto define bases para o desenvolvimento de tecnologias digitais e o uso de inteligência artificial no setor produtivo, buscando reduzir a dependência tecnológica externa. A proposta aprovada é a versão do relator, deputado Zé Adriano (PP-AC), para o Projeto de Lei 5960/25 , do deputado Jadyel Alencar (Republicanos-PI). O texto concentra as medidas no fomento à inovação,..."
-        },
-        {
-          "title": "Nova maquete do Congresso substitui a que foi quebrada no 8 de janeiro na Câmara",
-          "url": "https://www.camara.leg.br/noticias/1331108-nova-maquete-do-congresso-substitui-a-que-foi-quebrada-no-8-de-janeiro-na-camara",
-          "published_at": "Thu, 17 Dec 2026 19:29:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Nova maquete do Congresso, que inclui a praça dos Três Poderes e alguns ministérios Já está em exposição a nova maquete do Palácio do Congresso Nacional, que substitui a que foi destruída na invasão de 8 de janeiro de 2023. A inauguração faz parte das homenagens pelo bicentenário da Câmara dos Deputados, comemorado em 6 de maio deste ano. Saiba mais sobre o bicentenário da Câmara Feita a partir de um modelo em três dimensões, a nova maquete, que está no Salão Verde da Câmara, abrange uma área maior que a anterior: além do Congresso e dos anexos, mostra..."
-        },
-        {
-          "title": "Comissão aprova acesso gratuito de entregadores de aplicativos a agua potável e sanitários",
-          "url": "https://www.camara.leg.br/noticias/1331051-comissao-aprova-acesso-gratuito-de-entregadores-de-aplicativos-a-agua-potavel-e-sanitarios",
-          "published_at": "Thu, 17 Dec 2026 19:25:00 GMT",
-          "summary": "Vinicius Loures / Câmara dos Deputados Helder Salomão, relator da proposta na CCJ A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou projeto de lei que garante aos entregadores de aplicativos acesso gratuito a água potável, sanitários e outras facilidades em estabelecimentos comerciais. Pelo texto, o benefício valerá durante o período de trabalho e incluirá também vagas de estacionamento, desde que disponíveis para clientes e funcionários. A proposta proíbe qualquer ato que desrespeite esses trabalhadores ou dificulte o uso das facilidades previstas em..."
-        },
-        {
-          "title": "Comissão Mista de Orçamento aprova Lei Orçamentária de 2027; texto será votado agora pelo Plenário do Congresso Nacional",
-          "url": "https://www.camara.leg.br/noticias/1331116-comissao-mista-de-orcamento-aprova-lei-orcamentaria-de-2027-texto-sera-votado-agora-pelo-plenario-do-congresso-nacional",
-          "published_at": "Thu, 17 Dec 2026 18:36:00 GMT",
-          "summary": "Bruno Spada / Câmara dos Deputados Reunião da Comissão Mista de Planos, Orçamentos Públicos e Fiscalização A Comissão Mista de Orçamento aprovou o relatório final do Orçamento de 2027 ( PLN 24/26 ) que prevê despesas de R$ 7,5 trilhões. O salário-mínimo utilizado nas contas foi de R$ 1.741, mas os cálculos atuais indicam um valor de R$ 1.743. O valor definitivo será fixado por decreto presidencial. O relatório será agora votado pelo Plenário do Congresso Nacional. O texto prevê que as contas fechem com receitas maiores que despesas em R$ 108,5 bilhões, resultado das medidas de ajuste aprova..."
-        },
-        {
-          "title": "Comissão aprova projeto que federaliza trecho da rodovia TO-080 no Tocantins",
-          "url": "https://www.camara.leg.br/noticias/1331011-comissao-aprova-projeto-que-federaliza-trecho-da-rodovia-to-080-no-tocantins",
-          "published_at": "Thu, 17 Dec 2026 17:03:00 GMT",
-          "summary": "Vinicius Loures / Câmara dos Deputados O relator, deputado Ricardo Ayres, recomendou aprovar a proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou o Projeto de Lei 4420/19, que federaliza o trecho da rodovia TO-080 situado entre as rodovias BR-153 (Belém-Brasília) e BR-010, no Tocantins. O trecho liga a capital Palmas às duas rodovias federais e dá acesso ao Terminal Integrador Porto Nacional, ponto de conexão com a Ferrovia Norte-Sul e o Porto do Itaqui (MA). A proposta já havia sido aprovada pelo Senado. Como tramita em caráter conclusivo , s..."
-        },
-        {
-          "title": "Comissão aprova inclusão de novos dados no Relatório Anual Socioeconômico da Mulher",
-          "url": "https://www.camara.leg.br/noticias/1331035-comissao-aprova-inclusao-de-novos-dados-no-relatorio-anual-socioeconomico-da-mulher",
-          "published_at": "Thu, 17 Dec 2026 16:06:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Flávia Morais é a relatora da proposta A Comissão de Defesa dos Direitos da Mulher da Câmara dos Deputados aprovou o Projeto de Lei 1314/26 , do deputado Mário Heringer (PDT-MG), que prevê a inclusão de dados sobre a participação feminina na população com deficiência e de percentuais de vítimas de violência que tenham filhos ou dependentes menores de 18 anos no Relatório Anual Socioeconômico da Mulher (Raseam). A relatora do projeto, deputada Flávia Morais (MDB-GO), recomendou, sem alterações, a aprovação da proposta. Segundo ela, a inclusão dessas info..."
-        },
-        {
-          "title": "Comissão aprova criação de fundo para financiar atividades da Polícia Rodoviária Federal",
-          "url": "https://www.camara.leg.br/noticias/1330978-comissao-aprova-criacao-de-fundo-para-financiar-atividades-da-policia-rodoviaria-federal",
-          "published_at": "Thu, 17 Dec 2026 15:50:00 GMT",
-          "summary": "Vinicius Loures / Câmara dos Deputados Merlong Solano, relator da proposta A Comissão de Finanças e Tributação da Câmara dos Deputados aprovou proposta que cria o Fundo para Aparelhamento e Operacionalização das Atividades da Polícia Rodoviária Federal (FUNPRF). O objetivo é financiar ações de segurança viária e de segurança pública sob responsabilidade da corporação. O texto aprovado é a versão do relator, deputado Merlong Solano (PT-PI), para o Projeto de Lei Complementar (PLP) 98/25, de autoria do deputado Nicoletti (PL-RR). O substitutivo ajusta o texto aprovado à legislação orçamentári..."
-        },
-        {
-          "title": "Comissão aprova projeto que corrige redação de regra sobre venda de bens entre parentes",
-          "url": "https://www.camara.leg.br/noticias/1330987-comissao-aprova-projeto-que-corrige-redacao-de-regra-sobre-venda-de-bens-entre-parentes",
-          "published_at": "Thu, 17 Dec 2026 15:45:00 GMT",
-          "summary": "Vinicius Loures/Câmara dos Deputados Ricardo Ayres: projeto torna harmônicos o caput e o parágrafo único do artigo 496 do Código Civil A Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados aprovou o Projeto de Lei 3437/26, que altera o Código Civil para corrigir a redação de dispositivo que trata da venda de bens entre parentes. A proposta, da deputada Laura Carneiro (PSD-RJ) suprime a expressão \"em ambos os casos\" do artigo que trata da venda de bens de ascendentes para descendentes, como de pais para filhos. Pela regra atual, essa venda pode ser anulada caso não haja..."
-        },
-        {
-          "title": "Comissão aprova pena mais severa para quem oferece drogas a pessoas em situação de rua",
-          "url": "https://www.camara.leg.br/noticias/1330916-comissao-aprova-pena-mais-severa-para-quem-oferece-drogas-a-pessoas-em-situacao-de-rua",
-          "published_at": "Thu, 17 Dec 2026 15:34:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Silvye Alves defendeu a aprovação da proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou o Projeto de Lei 2550/25, que altera a Lei Antidrogas para incluir, entre as causas de aumento de pena, o tráfico de drogas destinado a pessoas em situação de rua. Conforme a proposta, a pena será aumentada de 1/3 até a metade nos casos em que a substância entorpecente for vendida, oferecida, entregue ou distribuída a essas pessoas. A pena geral para o crime de tráfico de drogas é de reclusão de 5 a 15 anos e multa. Os..."
-        },
-        {
-          "title": "Lei dá nome de Raul Randon a trecho da BR-116 entre Rio Grande do Sul e Santa Catarina",
-          "url": "https://www.camara.leg.br/noticias/1329589-lei-da-nome-de-raul-randon-a-trecho-da-br-116-entre-rio-grande-do-sul-e-santa-catarina",
-          "published_at": "Thu, 17 Dec 2026 14:34:00 GMT",
-          "summary": "Grupo Randon / Divulgação Raul Randon morreu em 2018 O trecho da BR-116 entre o município de Caxias do Sul (RS) e a divisa com Santa Catarina agora se chama Rodovia Raul Anselmo Randon. A denominação está prevista na Lei 15.585/26 , sancionada pelo presidente da República em exercício, Geraldo Alckmin, e publicada na terça-feira (15) no Diário Oficial da União (DOU). A norma tem origem no PL 2071/22, de autoria do ex-deputado Giovani Feltes (RS), e homenageia o empresário Raul Anselmo Randon, fundador de um grupo industrial do setor de transportes. A iniciativa reconhece sua contribuição pa..."
-        },
-        {
-          "title": "Comissão aprova proposta que agrava penas de crimes sexuais praticados por parceiros íntimos",
-          "url": "https://www.camara.leg.br/noticias/1330944-comissao-aprova-proposta-que-agrava-penas-de-crimes-sexuais-praticados-por-parceiros-intimos",
-          "published_at": "Thu, 17 Dec 2026 13:49:00 GMT",
-          "summary": "Vinicius Loures / Câmara dos Deputados Laura Carneiro é a relatora da proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou projeto de lei que aumenta as penas para crimes sexuais praticados por pessoas com relação íntima de afeto com a vítima e inclui a divulgação de vídeos ou fotos dessas agressões na Lei dos Crimes Hediondos . Pela proposta, a pena será aumentada de metade se o agente mantiver ou tiver mantido relação íntima de afeto com a vítima, independentemente de coabitação. A causa de aumento alcança, por exemplo, namorados, cônjuges, ex..."
-        },
-        {
-          "title": "Lei amplia número de desembargadores no Tribunal Regional do Trabalho com sede em Goiânia",
-          "url": "https://www.camara.leg.br/noticias/1329558-lei-amplia-numero-de-desembargadores-no-tribunal-regional-do-trabalho-com-sede-em-goiania",
-          "published_at": "Thu, 17 Dec 2026 13:29:00 GMT",
-          "summary": "Aldo Dias/TST Mudança nos cargos foi proposta pelo Tribunal Superior do Trabalho Foi publicada no Diário Oficial da União de terça-feira (15) a Lei 15.583/26 , que amplia de 14 para 18 o número de integrantes do Tribunal Regional do Trabalho da 18ª Região (TRT-18), com sede em Goiânia (GO). A norma transforma sete cargos vagos de juiz do trabalho substituto em quatro cargos de desembargador. A mudança não prevê aumento de despesas, uma vez que utiliza cargos já existentes no quadro permanente do tribunal. O texto também autoriza a criação de cinco cargos em comissão CJ-3 e três funções comi..."
-        },
-        {
-          "title": "Comissão de Constituição e Justiça aprova prazo de 24 horas para emissão da permissão de dirigir",
-          "url": "https://www.camara.leg.br/noticias/1330350-comissao-de-constituicao-e-justica-aprova-prazo-de-24-horas-para-emissao-da-permissao-de-dirigir",
-          "published_at": "Thu, 17 Dec 2026 13:26:00 GMT",
-          "summary": "Thiago Cristino / Câmara dos Deputados Julia Zanatta fez apenas ajustes de redação no texto A Comissão de Constituição e Justiça e de Cidadania da Câmara dos Deputados aprovou o Projeto de Lei 5887/23 , que estabelece prazo máximo de 24 horas para a emissão da Permissão para Dirigir aos candidatos aprovados no exame prático de direção veicular. Os parlamentares acolheram o parecer da relatora , deputada Julia Zanatta (PL-SC), pela aprovação do texto, com ajustes de redação. “As medidas harmonizam-se com o Código de Trânsito Brasileiro ”, disse. A proposta já havia sido aprovada pela Comissã..."
-        },
-        {
-          "title": "Câmara pode retomar votação de projeto sobre registro digital de imóveis",
-          "url": "https://www.camara.leg.br/noticias/1330911-camara-pode-retomar-votacao-de-projeto-sobre-registro-digital-de-imoveis",
-          "published_at": "Thu, 17 Dec 2026 13:12:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Sessão de votações do Plenário O Plenário da Câmara dos Deputados pode retomar, nesta quinta-feira (17), a votação do projeto que regulamenta o registro digital de direitos sobre imóveis. A sessão está marcada para as 10 horas. Entre os 16 itens da pauta, os deputados também podem analisar propostas sobre inteligência artificial, combate à misoginia e ampliação do limite de faturamento dos microempreendedores individuais (MEIs). Confira a pauta completa Registro digital de imóveis O Plenário já aprovou o texto-base do Projeto de Lei 3024/26 , do deputad..."
         }
-      ],
-      "note": "Dados preservados da coleta anterior (motivo na execução atual: HTTPSConnectionPool(host='www.camara.leg.br', port=443): Max retries exceeded with url: /noticias/rss/ultimas-noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.camara.leg.br', port=443) at 0x7ff5b4507190>, 'Connection to www.camara.leg.br timed out. (connect timeout=25)')))"
+      ]
     },
     {
       "id": "caixa_ultimas_noticias",
@@ -379,6 +378,12 @@
           "summary": "Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) CAIXA Notícias"
         },
         {
+          "title": "Aberto cadastro para empreendedores individuais prestarem serviços às agências da Caixa em Mato Grosso do Sul - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNX01wQTFwTkJMOUs0eDJyaXFFcHI5SFJzWU1nc2pHVFJXT1pnekQwMlllRDI0RDhuMG5sZGpwMzZJbVNtc0ZXek43LWlaXzJTblprZkxCckNUUnRRVm9OVE91WGM3RG9QUElLV3ZFaE5haFFua3l0b1c3eGVxd3NPb2FkWXp5RFprYVlEcFZtX2t4S2dBRFMxVzRJTldGRjFlYzJBYjNibDNIY29QWkNUQ05DUVJ5RnI3NXVJNl9JbVRXaHJlQ0tyOEJTa0MxdkpEZV9vd2IzdndHMWhSU21iVGIzRlBPMDJIbWFWdERVQkhrbDYyLXJmaGNMRDAyX19MTUVTdkFCWF9TRHNhbWFpbDFkQWFEd2wtVHhvYUlPOC1qN192azdfYk51cw?oc=5",
+          "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "summary": "Aberto cadastro para empreendedores individuais prestarem serviços às agências da Caixa em Mato Grosso do Sul CAIXA Notícias"
+        },
+        {
           "title": "Caixa Cultural Belém recebe peça com reflexões sobre afeto, desejo e sexualidade em corpos PCD - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPeFJWdUZ1UnFwQlRWUGk3dGFDaEtLWWVfbDVjb0QwZ3ppbXBsTlcyMGNqT0c5bkZwMnJwNUhtQmthM3ZfNW5PTmVYb1I4QTlmNDF5ejdrdFFVN1ZRZFJLUTZnV2JfWllJaDd3bWVKc0tOY3FjUnh2czE4SDBiZ1JIaUlyaVhFZi04akZNX2RjS2xrVGt1dlNab3NOMXUzNlJsUTN0dzZJOUNleHF3VW53cnRONGlRdERIYWxNbTFaUWZPQW1WRGpuaHFackM3Y21NYlFjMkc5WkNOVGZqM0t0ZUpabjgzUzZjQlJ4b1BxWGxQY2s5ZDZ2N2o0dF9wT2llR3c?oc=5",
           "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
@@ -389,12 +394,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5",
           "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
           "summary": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões CAIXA Notícias"
-        },
-        {
-          "title": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkd2TWVSVGZjSURJQlNUdTZKcnNUc2pIdG1WNl9BR3hYMkxnbDN2SUVFV2dSa0kwUlRTV2ZWWGVxUk5aemlMbW9lTzBaS2VzRkE0VF9DN0JkRVd4Q1B0LUYyOTFnNXZURUFUMWs1QkhoaWFNd2dZRlNqb0pkUVc2ODBrUkZOcHNRYTgwUnN1V1RsdG5oeGR3c0JxWlo0SkhVMHREeW12bjhJSjNSbWJaVFBJNUhZUjVNVFBzUlZvQU50ZG51QjZTR19hdl9LOUR3NXhQd09BUXQxZnF3?oc=5",
-          "published_at": "Wed, 16 Dec 2026 12:33:00 GMT",
-          "summary": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? CAIXA Notícias"
         },
         {
           "title": "CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental - CAIXA Notícias",
@@ -415,6 +414,12 @@
           "summary": "Caminhão CAIXA chega a Janaúba (MG) levando oportunidade de regularização de dívidas CAIXA Notícias"
         },
         {
+          "title": "Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOM0tpMW9YZ3ZrS2pOQXRacU9PcHVYbWZsQU5oNnFaTERJN01pU2dWOXVrYWpWaGNUam9UOWxiRHFPY3l1QmtyRmhBOGNmeHpmVjcyeGZJWmZjRmpwMlM0ZldSLVprTzJ4VW5hYVA2WlFsNUN2NG5QQ3FzZTQyX0FsVkJTNDQ2R2lmVk5NbXdiLWctbmotQWJvWnIwLV9jZHNvM0dWZ0E1WGkyX2dTXzFDbG9QbmJiaFl4WmRXR2R0SllJZXdXWlp6RE1udWNxWXlRVkozdGpyVTJpYXlnZmsxRTJoWEZQM2RFdnNCZUJfNlJPMW1VMURuX1BEMnZNX1FJZDNaRHp3VGtyMHBfZzhFa3VLSmlPQms?oc=5",
+          "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra CAIXA Notícias"
+        },
+        {
           "title": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQR3hHUUMwN2NVVGJTRXlTc29ReU81QUpsNTNBbFhLbEozWFc2UURqOUJiNTEwTjdzY21NZmZyMFBlZWM3WV9MQUtnVXcxTHJkcHdWei1raGo2SnBKeER5RlZDbS1aakZjY2tkeDN4T3JiYzVlMXZadzVRdk13ODFnNDVBZElmUzhWM0Z6TW1SMW12R1pGcFNqeXZqVnBvSzNUTndjc2tkY0dNOGd3YjdNb1pNUGhfc3VwQ1J6ZGRselA4YUdOUDctcXRDTUE0Rk9ORHFDaDZtYmNJTDZUeDlKYzNIU0FkblE0VHhEQWpyZ09aTzdSMDhobUlsNDVPaE5WaGJ6ZXlLUmlNd0tWLXhCeFRKejNNVldkT2JkS3k1c2l1WWdLVzhfTHZZRFBQc1pNOFE?oc=5",
           "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
@@ -433,6 +438,12 @@
           "summary": "Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo CAIXA Notícias"
         },
         {
+          "title": "Projeto de PPP de iluminação pública estruturado pela Caixa para São José dos Pinhais (PR) vai a leilão na B3 - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTXljTjRJOXdfTC1vVWM0MVFvQzh4eFZlb2NTa0xYdldEUjFWWjgzVXpmVi1wdGU3aXBtNDFTZW0yZU53R0xxc1FDSFpkV01iUVFOMVV3TlUwdk5XUUZZRE5nYjVoa3BBQUp1UVpWSHd2eEtVWnd5YXg5QU9BX2JyLWVYaXRQYWdfNzd6TjZJVndQUUk4dXNRYjE2aTVxR0lBcmhZUGZmMUtNTlVCX0tKeEY1VjhZZ19FU1F4V21hd1psaWtqX3lVbG5uSDh4NUVxUFVZZkIwbHFlU0pxblFXazNUV2VtNlp5TzFkVDFJTHEzbGo0ZTlLMi03UnlNVEpGU1UtOXJsbFowUzdhOWxZZnFoOHU?oc=5",
+          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "summary": "Projeto de PPP de iluminação pública estruturado pela Caixa para São José dos Pinhais (PR) vai a leilão na B3 CAIXA Notícias"
+        },
+        {
           "title": "Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeTVGUWQ1ckVaVnpfZG5LMHZ3RUc4SElZdVM4c3hpOHdxSENoWWNuUTdMMHdLaFROWHFxWWVjUTNIYmQtMDlYWktFalY1a3hFYUhBN2lKYnJ0SkczYV9mSFZCUlRuZzl5THhaeE9QTDJyV2VMWjZBRlE1N3lad2tTRGFud0E0MjJSbmtnVWNVdXY4aXJZTTNwRjI4Q04ya1BCMURSR1JrNHNuVHUwU2ROUXlkeUNCS1NucTJ5dE9FSE83NUxWRGRVT3JUYU5xQjlKYjJZMmtzbk9RaS0zV01KaWpyUlVIaFh2NFJ4QTdwZ0kxZw?oc=5",
           "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
@@ -443,18 +454,6 @@
           "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk9hZ3VWRUpUMFNfb3lkMDZld3hvOGY0cE5vbFk1eW05TjA0bnhaUG5wM2liS09RSW9WV1d5MVpjZGtURlRIVWVUVGxwazUxczg2ZXMxQmtXMzlYWXc3Y2gtNFpQcGJMZG00ak9IaGdYZWJTLVVEQmg1N0MzcGVic2l3RnE1U29FQkh5NXkyTnNYY1BqbG9GdzdieFE1VlNMOWkxVW9zT0dRR0l5TWlnbC13Q1ZzY0hfTmx0R281ZmpCVWd1WFNqeUVHWDRSaE5yQklMSjlpaUpfZkQyLXZZR0JB?oc=5",
           "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
           "summary": "Caixa Cultural Fortaleza apresenta programação especial de fim de ano CAIXA Notícias"
-        },
-        {
-          "title": "Caminhão Caixa reforça atendimento do programa Compra Assistida em Juiz de Fora (MG) - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOTGplMFlwNkgxeC1GU1Y2aFFRSFZfOFBlSzJOZ1E4XzROZm9XbnVhQUF5ZTRRM2VEOXVKcWUxVnRORGdxMXlIUmNKZ0ZEaEFTYVpUdndIZ0pJeklMUmM3enZDNnRlWFFfSjBLbjctSzJqelZzN1ctNmtwcmxNbDJkUmtBZHlCX3Y3bEFEbUs1QmFfNUVlNWZMeS0tdXJFb184MnBsTzhqbHpYNjQ4TVY3bE9PSUpzUUduRWdMbTZiWTRsR1ExY0l2bnF1M1duLWtBMUYzbGxDaWNhUGc2Mll6dy03RXE4ZFJZUm44WVc3dzNUSllP?oc=5",
-          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "summary": "Caminhão Caixa reforça atendimento do programa Compra Assistida em Juiz de Fora (MG) CAIXA Notícias"
-        },
-        {
-          "title": "Caixa inaugura plataforma de atendimento exclusivo para empresas em Sorocaba (SP) - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNZmVwd01scnRmcUd3SWNid1BfVlpxeTMtQmMycFd0dUlkUFNpOXBhS1dYUXdvZ293eUZzZFgwSlRackdDalZfSEpONzdGUXhvS2NQaGFZQmd0TlI0c2ZzLXY1R0ZoQW1MMkpvOE1mYVhLSURYQmZMcVVjQ2sxclBZdTdtV2ZXcGdqVkJab1JuRUh6bGxlMjBWcW5tQXRZR3c5bTFFdkRacG1CcUhDVmsyTm5hM3FUZDVQVElja3hXUmk5WE1jM283T1hTZzNNV0xfUDNQbGJDb1ZBTVNtNXlkX01vZ1drc29uVURoN2ZMMA?oc=5",
-          "published_at": "Fri, 27 Nov 2026 20:11:00 GMT",
-          "summary": "Caixa inaugura plataforma de atendimento exclusivo para empresas em Sorocaba (SP) CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
