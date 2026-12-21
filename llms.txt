@@ -1,7 +1,7 @@
 # AI Data Aggregator — Setor Público & Notícias Governamentais
 > Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.
 
-- **Última atualização (UTC):** `2026-12-20T02:44:03Z`
+- **Última atualização (UTC):** `2026-12-21T03:04:39Z`
 - **Total de fontes processadas:** `4`
 - **Total de registros extraídos:** `90`
 - **Endpoint JSON Estruturado:** `/public/data/data.json`
@@ -136,6 +136,7 @@
 - **Categoria:** `legislativo_camara`
 - **Origem:** https://www.camara.leg.br/noticias/rss/ultimas-noticias
 - **Status:** `success` (20 itens)
+- **Nota:** Dados preservados da coleta anterior (motivo na execução atual: HTTPSConnectionPool(host='www.camara.leg.br', port=443): Max retries exceeded with url: /noticias/rss/ultimas-noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.camara.leg.br', port=443) at 0x7f93e888b590>, 'Connection to www.camara.leg.br timed out. (connect timeout=25)')))
 
 ### 1. [Comissão aprova projeto que inclui diretrizes da Visão Zero no Código de Trânsito e reduz limites de velocidade](https://www.camara.leg.br/noticias/1331636-comissao-aprova-projeto-que-inclui-diretrizes-da-visao-zero-no-codigo-de-transito-e-reduz-limites-de-velocidade)
 - **published_at:** Fri, 18 Dec 2026 21:43:00 GMT
@@ -230,81 +231,81 @@
 - **published_at:** Wed, 04 Nov 2026 08:00:00 GMT
 - **summary:** Prêmio da Mega da Virada 2026 deve ultrapassar R$ 1 bilhão CAIXA Notícias
 
-### 2. [Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5)
+### 2. [Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? - CAIXA Notícias](https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkd2TWVSVGZjSURJQlNUdTZKcnNUc2pIdG1WNl9BR3hYMkxnbDN2SUVFV2dSa0kwUlRTV2ZWWGVxUk5aemlMbW9lTzBaS2VzRkE0VF9DN0JkRVd4Q1B0LUYyOTFnNXZURUFUMWs1QkhoaWFNd2dZRlNqb0pkUVc2ODBrUkZOcHNRYTgwUnN1V1RsdG5oeGR3c0JxWlo0SkhVMHREeW12bjhJSjNSbWJaVFBJNUhZUjVNVFBzUlZvQU50ZG51QjZTR19hdl9LOUR3NXhQd09BUXQxZnF3?oc=5)
+- **published_at:** Wed, 16 Dec 2026 12:33:00 GMT
+- **summary:** Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? CAIXA Notícias
+
+### 3. [Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5)
 - **published_at:** Mon, 14 Dec 2026 13:20:00 GMT
 - **summary:** Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário CAIXA Notícias
 
-### 3. [Mega da Virada 2026: saiba como funciona o Bolão Caixa - CAIXA Notícias](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUk2Nk0xbDRWUE1nQ250WDZvU2RrSUdxb2p2Q1FCVVlTNGtENW9scldJejNzU0doUjUwVTNra0VXcDkwZnFieE9xa2ZybkpzMmNXT3h2aExPZkp5NHFnSjB0TXhmc3o0S2tDaThDb1ZFeVJQdER5cmNORjltRjU0cnFaRW1WNzF0UGN2TjJIQWwyRUpHSVNWVnMzeEFpbHd5V2xwQm5YeDE5bm1MVnZFbTY5N2ZuZnlncDM4NERfRjd5bTJnY1pyZ2tDTHJadw?oc=5)
+### 4. [Loterias Caixa sorteiam R$ 162 milhões neste domingo - CAIXA Notícias](https://news.google.com/rss/articles/CBMiywFBVV95cUxQTW9zVk1POG9GMkszdmlzV1NBSkRuVzljQ1NnT1hrVGtSeVFSaXNxaDFVV3VDdFZvd25RN1NPM18tdjZRSjhCNHFXSUhEeGRGZVVraUNpWjVtS0s3dmlyV3JJbGV6cmR4OTNqWTZUclRxTnA1bVdER0ZTMXQ0ZVQ0NlY2eXlBVGVzSy0yTHhEVlNMb2FTQjdDRWtObjE1YXA1ekhqcUlldzMxWlhoaFFPTWl3VS1nZm16Q3p5UmhaZHBzcmZhNDBEY0pfSQ?oc=5)
+- **published_at:** Fri, 27 Nov 2026 08:00:00 GMT
+- **summary:** Loterias Caixa sorteiam R$ 162 milhões neste domingo CAIXA Notícias
+
+### 5. [Mega da Virada 2026: saiba como funciona o Bolão Caixa - CAIXA Notícias](https://news.google.com/rss/articles/CBMizgFBVV95cUxPNUk2Nk0xbDRWUE1nQ250WDZvU2RrSUdxb2p2Q1FCVVlTNGtENW9scldJejNzU0doUjUwVTNra0VXcDkwZnFieE9xa2ZybkpzMmNXT3h2aExPZkp5NHFnSjB0TXhmc3o0S2tDaThDb1ZFeVJQdER5cmNORjltRjU0cnFaRW1WNzF0UGN2TjJIQWwyRUpHSVNWVnMzeEFpbHd5V2xwQm5YeDE5bm1MVnZFbTY5N2ZuZnlncDM4NERfRjd5bTJnY1pyZ2tDTHJadw?oc=5)
 - **published_at:** Thu, 03 Dec 2026 08:00:00 GMT
 - **summary:** Mega da Virada 2026: saiba como funciona o Bolão Caixa CAIXA Notícias
 
-### 4. [Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site - CAIXA Notícias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeTJEallSSlFrc0hIWGp3TC03eDFnWmtvMzlLNGRidWdUVXhYWVpBd3piVlJlNWtCOGRpdExWdEdOU0VhT1Q0UW4wVmJkNElDRWpCLWFRRUZKSmJXSVRqQzlJTWJTbU9SNGQ1dVFxWWJzRFlQZG1oTXNScVJKYm5yN1dLcDNjQnlnVEhqTUQzazZOMVkybmZLSXg5T0hQeWliYlhNOEJyaHJEdloxQ0ZlUGl0c3VyVEtfd25vOTVWTk5wNHB2ZGhDbk82VGFlY19Hdlk5RDNha05HaXdtVlV5cW0yQklROG8?oc=5)
+### 6. [Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site - CAIXA Notícias](https://news.google.com/rss/articles/CBMi5wFBVV95cUxPeTJEallSSlFrc0hIWGp3TC03eDFnWmtvMzlLNGRidWdUVXhYWVpBd3piVlJlNWtCOGRpdExWdEdOU0VhT1Q0UW4wVmJkNElDRWpCLWFRRUZKSmJXSVRqQzlJTWJTbU9SNGQ1dVFxWWJzRFlQZG1oTXNScVJKYm5yN1dLcDNjQnlnVEhqTUQzazZOMVkybmZLSXg5T0hQeWliYlhNOEJyaHJEdloxQ0ZlUGl0c3VyVEtfd25vOTVWTk5wNHB2ZGhDbk82VGFlY19Hdlk5RDNha05HaXdtVlV5cW0yQklROG8?oc=5)
 - **published_at:** Tue, 11 Aug 2026 07:00:00 GMT
 - **summary:** Penhor: CAIXA realiza primeiro leilão de joias com lances 100% pelo site CAIXA Notícias
 
-### 5. [Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkZMME1ocHFzbWtwcXI0ZDNuQm02WlQxblpQVHZmNWxKanRXbGtLTk11TzJ0WEJKTEJlVGxINTMxTWNPQkpuYUNqd0dkd0JaRktEVVMxV1I1c0lraUhzcmNaTFpaemdNTnZocGpnNTJtajZLbTNRR3U5bUw2eUZnVDRUTTU2VEd5akV1ZU5GTk15T3FuMWJuQmdwcVpCZTFkQ1A0c1F6V01qQWxlaExPSkZSM1lqTTBDbmZpQ1lCRU9MeURPTUozcjdnZFU4S1VCeXFYUHVaTVhWd0F1QzhmWkxzeUZ2TGFBNE1EWG5n?oc=5)
+### 7. [Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 - CAIXA Notícias](https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMkZMME1ocHFzbWtwcXI0ZDNuQm02WlQxblpQVHZmNWxKanRXbGtLTk11TzJ0WEJKTEJlVGxINTMxTWNPQkpuYUNqd0dkd0JaRktEVVMxV1I1c0lraUhzcmNaTFpaemdNTnZocGpnNTJtajZLbTNRR3U5bUw2eUZnVDRUTTU2VEd5akV1ZU5GTk15T3FuMWJuQmdwcVpCZTFkQ1A0c1F6V01qQWxlaExPSkZSM1lqTTBDbmZpQ1lCRU9MeURPTUozcjdnZFU4S1VCeXFYUHVaTVhWd0F1QzhmWkxzeUZ2TGFBNE1EWG5n?oc=5)
 - **published_at:** Mon, 07 Dec 2026 08:00:00 GMT
 - **summary:** Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 CAIXA Notícias
 
-### 6. [Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1V1alVNWTVfVWsyMG1qd0ZQWFFTRWVJdXBrN3Z6SDhlUFJFZzR5Mldsb05KZER6NUVXcGJzVE9XSWszaEpNSmx4b3VLVGhZZ01FemxRLXdsalpSVmlqQXl3Z20zd1BvSkx5dVVQUnNwTEdvVGgxQVhkZHpaQ1E4X0hOOVR2MU1KazMxWTM2ZXM4cUZsUVY2cUdUV0hpamg2WmYzWlJfcTVqczloMEtyNUxTU3N4ZTNEMGtwS0dsTWVhamZ2Q2V1US1lRlZiVUZWNE12VFgtUHJjWnlQN3JHU0MwOTNwR2pRM0I5c09wX250Y0U?oc=5)
+### 8. [Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1V1alVNWTVfVWsyMG1qd0ZQWFFTRWVJdXBrN3Z6SDhlUFJFZzR5Mldsb05KZER6NUVXcGJzVE9XSWszaEpNSmx4b3VLVGhZZ01FemxRLXdsalpSVmlqQXl3Z20zd1BvSkx5dVVQUnNwTEdvVGgxQVhkZHpaQ1E4X0hOOVR2MU1KazMxWTM2ZXM4cUZsUVY2cUdUV0hpamg2WmYzWlJfcTVqczloMEtyNUxTU3N4ZTNEMGtwS0dsTWVhamZ2Q2V1US1lRlZiVUZWNE12VFgtUHJjWnlQN3JHU0MwOTNwR2pRM0I5c09wX250Y0U?oc=5)
 - **published_at:** Wed, 18 Nov 2026 08:00:00 GMT
 - **summary:** Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete CAIXA Notícias
 
-### 7. [Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUzhYNzMzMjZnWUVONDRqdkhLZlk2WUwwX1JSSU56ZjUxWEZ2V2xKSTBpbUtybzFSelBhXzFZNlJscjNUeUxIcDFFT2ZqVnFrbnRsZE8wQlYtTWVSNjRleHBqcU9PM3Z0VHJFWGZFRlpoa3BWRjlSMDhIQ0xZWG9UYzhfb0w3b2VfR1ptOGFjcmpEZU1kenNyWW5hSHlHa2g3bjFsenZhNmVzZDZjOGRQbkVZakFmR3BCVTNTYkgzdWdDMl9jSE9OZnk3cTlEczluZktwWHRrNGtiWlE?oc=5)
+### 9. [Caixa Cultural Curitiba apresenta peça Diatribe de Amor, de Gabriel García Márquez - CAIXA Notícias](https://news.google.com/rss/articles/CBMijAJBVV95cUxQaGNQbTJSQkxvQzJWN085RzF4V1ZCV0dySGNwaFczdVZsWTJOQm03S1BFV2NzUUdhWDl0aV90ajRnNlJrUTlvNjRoSy1CTmtCWVl1eF9TOVp3NTlJVjVyeTNLLWlYTWstRmFjU1RxLURSek9JS3MtUlM3YkM2SEVEUTZIX3ZnRDNPTUYwS1dPbkFpT05weVhmYV9LeG5RYmRJeExMdGV4V2RwRjF0aGppTUM1ZC1MZlVlM1JBLUtNUDNDcHIxMEtVMXJUSGtNdUdDNlhQUzJoZmNGN2VucS01Q0hkRG9FQUF3ODJfUFU0UlEwLUI2dUwtQ2FmWl9FZUh0azlaRnRPM0daX2Iw?oc=5)
+- **published_at:** Thu, 19 Nov 2026 08:00:00 GMT
+- **summary:** Caixa Cultural Curitiba apresenta peça Diatribe de Amor, de Gabriel García Márquez CAIXA Notícias
+
+### 10. [CAIXA e Visa lançam promoção com viagem temática para a Islândia e prêmios semanais - CAIXA Notícias](https://news.google.com/rss/articles/CBMimwJBVV95cUxNNmpRN0QxUWI0X3NicHprSDRtOWoxbHBORmtXMldheVZkUncwNXRVT3l0blphMlVQbkJNS0luN256SEhYNFZQRzdKTUpPX1lrYU9sZEJHcVQ2cEhlbTl1Y1FXYlE1dExSQ1hYdE9KcTlqMEhqZlN3Mm0xVG5HT3JLRHZlZVFJZzNHYnFWOFpXa2c0QzR3YS1hUUhldzJaRWVwUDNYSnB4c1FQS09XdUxmdXNFTExsbkF5ZjA3ZEx5YTEwVEh3akNyWFVLNkpRMW5TOThWSmpYNmlMbGdsR01QcFUzTlY1Mk51N2VaS2JtMlNMMlVPa0JDN0dnWlp5aXUtbldkS0RycG44SUpheW9sdEhETlZVQWhyRFM4?oc=5)
+- **published_at:** Tue, 03 Nov 2026 08:00:00 GMT
+- **summary:** CAIXA e Visa lançam promoção com viagem temática para a Islândia e prêmios semanais CAIXA Notícias
+
+### 11. [Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) - CAIXA Notícias](https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUzhYNzMzMjZnWUVONDRqdkhLZlk2WUwwX1JSSU56ZjUxWEZ2V2xKSTBpbUtybzFSelBhXzFZNlJscjNUeUxIcDFFT2ZqVnFrbnRsZE8wQlYtTWVSNjRleHBqcU9PM3Z0VHJFWGZFRlpoa3BWRjlSMDhIQ0xZWG9UYzhfb0w3b2VfR1ptOGFjcmpEZU1kenNyWW5hSHlHa2g3bjFsenZhNmVzZDZjOGRQbkVZakFmR3BCVTNTYkgzdWdDMl9jSE9OZnk3cTlEczluZktwWHRrNGtiWlE?oc=5)
 - **published_at:** Fri, 27 Nov 2026 08:00:00 GMT
 - **summary:** Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) CAIXA Notícias
 
-### 8. [Aberto cadastro para empreendedores individuais prestarem serviços às agências da Caixa em Mato Grosso do Sul - CAIXA Notícias](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNX01wQTFwTkJMOUs0eDJyaXFFcHI5SFJzWU1nc2pHVFJXT1pnekQwMlllRDI0RDhuMG5sZGpwMzZJbVNtc0ZXek43LWlaXzJTblprZkxCckNUUnRRVm9OVE91WGM3RG9QUElLV3ZFaE5haFFua3l0b1c3eGVxd3NPb2FkWXp5RFprYVlEcFZtX2t4S2dBRFMxVzRJTldGRjFlYzJBYjNibDNIY29QWkNUQ05DUVJ5RnI3NXVJNl9JbVRXaHJlQ0tyOEJTa0MxdkpEZV9vd2IzdndHMWhSU21iVGIzRlBPMDJIbWFWdERVQkhrbDYyLXJmaGNMRDAyX19MTUVTdkFCWF9TRHNhbWFpbDFkQWFEd2wtVHhvYUlPOC1qN192azdfYk51cw?oc=5)
+### 12. [Aberto cadastro para empreendedores individuais prestarem serviços às agências da Caixa em Mato Grosso do Sul - CAIXA Notícias](https://news.google.com/rss/articles/CBMiqwJBVV95cUxNX01wQTFwTkJMOUs0eDJyaXFFcHI5SFJzWU1nc2pHVFJXT1pnekQwMlllRDI0RDhuMG5sZGpwMzZJbVNtc0ZXek43LWlaXzJTblprZkxCckNUUnRRVm9OVE91WGM3RG9QUElLV3ZFaE5haFFua3l0b1c3eGVxd3NPb2FkWXp5RFprYVlEcFZtX2t4S2dBRFMxVzRJTldGRjFlYzJBYjNibDNIY29QWkNUQ05DUVJ5RnI3NXVJNl9JbVRXaHJlQ0tyOEJTa0MxdkpEZV9vd2IzdndHMWhSU21iVGIzRlBPMDJIbWFWdERVQkhrbDYyLXJmaGNMRDAyX19MTUVTdkFCWF9TRHNhbWFpbDFkQWFEd2wtVHhvYUlPOC1qN192azdfYk51cw?oc=5)
 - **published_at:** Tue, 17 Nov 2026 08:00:00 GMT
 - **summary:** Aberto cadastro para empreendedores individuais prestarem serviços às agências da Caixa em Mato Grosso do Sul CAIXA Notícias
 
-### 9. [Caixa Cultural Belém recebe peça com reflexões sobre afeto, desejo e sexualidade em corpos PCD - CAIXA Notícias](https://news.google.com/rss/articles/CBMiggJBVV95cUxPeFJWdUZ1UnFwQlRWUGk3dGFDaEtLWWVfbDVjb0QwZ3ppbXBsTlcyMGNqT0c5bkZwMnJwNUhtQmthM3ZfNW5PTmVYb1I4QTlmNDF5ejdrdFFVN1ZRZFJLUTZnV2JfWllJaDd3bWVKc0tOY3FjUnh2czE4SDBiZ1JIaUlyaVhFZi04akZNX2RjS2xrVGt1dlNab3NOMXUzNlJsUTN0dzZJOUNleHF3VW53cnRONGlRdERIYWxNbTFaUWZPQW1WRGpuaHFackM3Y21NYlFjMkc5WkNOVGZqM0t0ZUpabjgzUzZjQlJ4b1BxWGxQY2s5ZDZ2N2o0dF9wT2llR3c?oc=5)
+### 13. [Caixa Cultural Belém recebe peça com reflexões sobre afeto, desejo e sexualidade em corpos PCD - CAIXA Notícias](https://news.google.com/rss/articles/CBMiggJBVV95cUxPeFJWdUZ1UnFwQlRWUGk3dGFDaEtLWWVfbDVjb0QwZ3ppbXBsTlcyMGNqT0c5bkZwMnJwNUhtQmthM3ZfNW5PTmVYb1I4QTlmNDF5ejdrdFFVN1ZRZFJLUTZnV2JfWllJaDd3bWVKc0tOY3FjUnh2czE4SDBiZ1JIaUlyaVhFZi04akZNX2RjS2xrVGt1dlNab3NOMXUzNlJsUTN0dzZJOUNleHF3VW53cnRONGlRdERIYWxNbTFaUWZPQW1WRGpuaHFackM3Y21NYlFjMkc5WkNOVGZqM0t0ZUpabjgzUzZjQlJ4b1BxWGxQY2s5ZDZ2N2o0dF9wT2llR3c?oc=5)
 - **published_at:** Tue, 10 Nov 2026 08:00:00 GMT
 - **summary:** Caixa Cultural Belém recebe peça com reflexões sobre afeto, desejo e sexualidade em corpos PCD CAIXA Notícias
 
-### 10. [Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5)
+### 14. [Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5)
 - **published_at:** Tue, 10 Nov 2026 08:00:00 GMT
 - **summary:** Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões CAIXA Notícias
 
-### 11. [CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental - CAIXA Notícias](https://news.google.com/rss/articles/CBMigwJBVV95cUxPd3V6ME9WNXpYUmlnd2RLRFJSU0g5ZkNlSk9VblNwSDZoR3g1ZnhQVVRqcHJSX1NyQWFhQ2pMbC03X0hZUWxocVpwZGlqNU1PZVlUcEd2WkN2UWZvQVkwWFdCVnVfQkwwWVZ2SkRSejJnd1ROM3dVOERpcGNBaXd0YzV1enpFUTE0ZDVhOGdrYzN5QUphMjI3SF9vYUppNGRFczRrTHRIcW44dVphdWpIcmR1cjNsSHJNaVFjX3RWaF9wN0F4OGRUTVlaMFNXZEJBSjhkT04zam1hMWE1V09rMmc2MTVwa3hIN3V2RWczanNkY0hJMEFKWnh2bktXTmJxYUNJ?oc=5)
+### 15. [CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental - CAIXA Notícias](https://news.google.com/rss/articles/CBMigwJBVV95cUxPd3V6ME9WNXpYUmlnd2RLRFJSU0g5ZkNlSk9VblNwSDZoR3g1ZnhQVVRqcHJSX1NyQWFhQ2pMbC03X0hZUWxocVpwZGlqNU1PZVlUcEd2WkN2UWZvQVkwWFdCVnVfQkwwWVZ2SkRSejJnd1ROM3dVOERpcGNBaXd0YzV1enpFUTE0ZDVhOGdrYzN5QUphMjI3SF9vYUppNGRFczRrTHRIcW44dVphdWpIcmR1cjNsSHJNaVFjX3RWaF9wN0F4OGRUTVlaMFNXZEJBSjhkT04zam1hMWE1V09rMmc2MTVwa3hIN3V2RWczanNkY0hJMEFKWnh2bktXTmJxYUNJ?oc=5)
 - **published_at:** Wed, 01 Jul 2026 07:00:00 GMT
 - **summary:** CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental CAIXA Notícias
 
-### 12. [Caixa Cultural Rio de Janeiro celebra 50 anos do Teatro Nelson Rodrigues com programação especial - CAIXA Notícias](https://news.google.com/rss/articles/CBMihwJBVV95cUxOQXA0LUdFVnhHSVEzWnh6U2V0al94MVlmaURuVmx3VjJDY3BvVGtKbXNnOUNXUHdpcWRzcVN0RDFpV0lxckVKZG9QWG5ydEE4M0l3M3RlRUFTeENpQV9TNHJPbGJfbjd1Z0pQSnVFM1BjSWdGRnl2YU5PdmJmZDhvSFQwTFdCT2h5ZjQzSkJsM1JQT2ZBM0RtSzlDRGZ5ckQ3WGN3MFVJd3p0Y01ieUZqSlBPdlUwMWpQYWV2eXMwZm1OU3ZuN19yUGN5czZVajhSRlN3NUtsQWo3RGFnOVdFdy1uQW55QWZEQTIxTmFXaVI3OW0wLS05MEZhQVRDODN5RW4tUHNLMA?oc=5)
+### 16. [Caixa Cultural Rio de Janeiro celebra 50 anos do Teatro Nelson Rodrigues com programação especial - CAIXA Notícias](https://news.google.com/rss/articles/CBMihwJBVV95cUxOQXA0LUdFVnhHSVEzWnh6U2V0al94MVlmaURuVmx3VjJDY3BvVGtKbXNnOUNXUHdpcWRzcVN0RDFpV0lxckVKZG9QWG5ydEE4M0l3M3RlRUFTeENpQV9TNHJPbGJfbjd1Z0pQSnVFM1BjSWdGRnl2YU5PdmJmZDhvSFQwTFdCT2h5ZjQzSkJsM1JQT2ZBM0RtSzlDRGZ5ckQ3WGN3MFVJd3p0Y01ieUZqSlBPdlUwMWpQYWV2eXMwZm1OU3ZuN19yUGN5czZVajhSRlN3NUtsQWo3RGFnOVdFdy1uQW55QWZEQTIxTmFXaVI3OW0wLS05MEZhQVRDODN5RW4tUHNLMA?oc=5)
 - **published_at:** Thu, 26 Nov 2026 08:00:00 GMT
 - **summary:** Caixa Cultural Rio de Janeiro celebra 50 anos do Teatro Nelson Rodrigues com programação especial CAIXA Notícias
 
-### 13. [Caminhão CAIXA chega a Janaúba (MG) levando oportunidade de regularização de dívidas - CAIXA Notícias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOR2prcS1BX3ZOYzkwR0JWRWxhcVcwclNZN05FTG1GNVl2ZnFKVUdyTnZCU0hOOW8teXAwRUxGSG1tYk5TSVU1S0t3ZnVETXp5enpxZ2RVdHJxWEEwdkNrRDZGMEtIc2FtLVUxemNlbkJPQklKM3pxTjZ2M0xTMnBNRmJwZlUwOWF1bXFlNXdsV0MxRzZPQXI0MXVTZHRIbUpHaTBXQ0U4alhxTWkyckJtenBXTjd5NWlnWkdZZWJ6aUFfa2RiYUcxdXlFMXdnWG81U01fLUh3aUM4YnAxNzBWVk1NemZHMmVkdVkwR2xBODVHLV8z?oc=5)
+### 17. [Caminhão CAIXA chega a Janaúba (MG) levando oportunidade de regularização de dívidas - CAIXA Notícias](https://news.google.com/rss/articles/CBMi9AFBVV95cUxOR2prcS1BX3ZOYzkwR0JWRWxhcVcwclNZN05FTG1GNVl2ZnFKVUdyTnZCU0hOOW8teXAwRUxGSG1tYk5TSVU1S0t3ZnVETXp5enpxZ2RVdHJxWEEwdkNrRDZGMEtIc2FtLVUxemNlbkJPQklKM3pxTjZ2M0xTMnBNRmJwZlUwOWF1bXFlNXdsV0MxRzZPQXI0MXVTZHRIbUpHaTBXQ0U4alhxTWkyckJtenBXTjd5NWlnWkdZZWJ6aUFfa2RiYUcxdXlFMXdnWG81U01fLUh3aUM4YnAxNzBWVk1NemZHMmVkdVkwR2xBODVHLV8z?oc=5)
 - **published_at:** Tue, 03 Nov 2026 08:00:00 GMT
 - **summary:** Caminhão CAIXA chega a Janaúba (MG) levando oportunidade de regularização de dívidas CAIXA Notícias
 
-### 14. [Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra - CAIXA Notícias](https://news.google.com/rss/articles/CBMilwJBVV95cUxOM0tpMW9YZ3ZrS2pOQXRacU9PcHVYbWZsQU5oNnFaTERJN01pU2dWOXVrYWpWaGNUam9UOWxiRHFPY3l1QmtyRmhBOGNmeHpmVjcyeGZJWmZjRmpwMlM0ZldSLVprTzJ4VW5hYVA2WlFsNUN2NG5QQ3FzZTQyX0FsVkJTNDQ2R2lmVk5NbXdiLWctbmotQWJvWnIwLV9jZHNvM0dWZ0E1WGkyX2dTXzFDbG9QbmJiaFl4WmRXR2R0SllJZXdXWlp6RE1udWNxWXlRVkozdGpyVTJpYXlnZmsxRTJoWEZQM2RFdnNCZUJfNlJPMW1VMURuX1BEMnZNX1FJZDNaRHp3VGtyMHBfZzhFa3VLSmlPQms?oc=5)
+### 18. [Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra - CAIXA Notícias](https://news.google.com/rss/articles/CBMilwJBVV95cUxOM0tpMW9YZ3ZrS2pOQXRacU9PcHVYbWZsQU5oNnFaTERJN01pU2dWOXVrYWpWaGNUam9UOWxiRHFPY3l1QmtyRmhBOGNmeHpmVjcyeGZJWmZjRmpwMlM0ZldSLVprTzJ4VW5hYVA2WlFsNUN2NG5QQ3FzZTQyX0FsVkJTNDQ2R2lmVk5NbXdiLWctbmotQWJvWnIwLV9jZHNvM0dWZ0E1WGkyX2dTXzFDbG9QbmJiaFl4WmRXR2R0SllJZXdXWlp6RE1udWNxWXlRVkozdGpyVTJpYXlnZmsxRTJoWEZQM2RFdnNCZUJfNlJPMW1VMURuX1BEMnZNX1FJZDNaRHp3VGtyMHBfZzhFa3VLSmlPQms?oc=5)
 - **published_at:** Wed, 11 Nov 2026 08:00:00 GMT
 - **summary:** Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra CAIXA Notícias
 
-### 15. [Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça - CAIXA Notícias](https://news.google.com/rss/articles/CBMisgJBVV95cUxQR3hHUUMwN2NVVGJTRXlTc29ReU81QUpsNTNBbFhLbEozWFc2UURqOUJiNTEwTjdzY21NZmZyMFBlZWM3WV9MQUtnVXcxTHJkcHdWei1raGo2SnBKeER5RlZDbS1aakZjY2tkeDN4T3JiYzVlMXZadzVRdk13ODFnNDVBZElmUzhWM0Z6TW1SMW12R1pGcFNqeXZqVnBvSzNUTndjc2tkY0dNOGd3YjdNb1pNUGhfc3VwQ1J6ZGRselA4YUdOUDctcXRDTUE0Rk9ORHFDaDZtYmNJTDZUeDlKYzNIU0FkblE0VHhEQWpyZ09aTzdSMDhobUlsNDVPaE5WaGJ6ZXlLUmlNd0tWLXhCeFRKejNNVldkT2JkS3k1c2l1WWdLVzhfTHZZRFBQc1pNOFE?oc=5)
-- **published_at:** Thu, 12 Nov 2026 08:00:00 GMT
-- **summary:** Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça CAIXA Notícias
+### 19. [Caixa Cultural Salvador leva o encontro de teatro Lambe-Lambe à Praça da Sé - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWUNiNTl0b3VGdEtPQ1h5eXBPeXVweWYyYlZTTjdBZTEwRFhjc3lRelM1cWpEZ3lIeWMyblNUZHhWT1F1N2NnSzNZMVpXb0F2Z2haQzFoSFdVMjhLa20zbXZyeS1mdmt4cFUxYzZ5OW1xVHNqTFZEQnYwa181V1RUc1ZnVXBkN1NCbWlJV3dmVnBwOEE3UXplSEdKZVZITUNoLURmUjRCd3pRZ19WdHZsUlJfWjBHckEyRzZCcFNPSVl3a1BlUElJNmthbElmbTFoaHBRZ2lMSnNaclYxNlpHa0NjNEkzM1J1NUE?oc=5)
+- **published_at:** Thu, 19 Nov 2026 08:00:00 GMT
+- **summary:** Caixa Cultural Salvador leva o encontro de teatro Lambe-Lambe à Praça da Sé CAIXA Notícias
 
-### 16. [Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro - CAIXA Notícias](https://news.google.com/rss/articles/CBMihAJBVV95cUxNVERiUkY2MHdmSl9LQ0hCZXlpRGVYdDNTNUhRWnVWZHRfZkFXMDhaTV9LcnBMdnZqYmF4VTlDemx0emxQcWxPUXVuR2ZmZEVycm4yWnJVcjR2NG9nNTBycGZ5c3d2R1ZWOVNISmtIQ3lTN2xJaHpLZllYRDRlZmxLMVk4bzFFcXdCX2x3bjJZMGJlVEowdElDa1AxOHVPRm5VS0RVaTJhekhhRDRHRHE1emUweFZVU2RubE5tTTRDWERodFZFOWRCdHZjUlBERlVuLUFmUFFXREhYVFdlSzBlZ0tTMWI5UmF1UER6b3BicF9kdkNuUkJEVHBUbHdsVVlHZ3dQUw?oc=5)
+### 20. [Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro - CAIXA Notícias](https://news.google.com/rss/articles/CBMihAJBVV95cUxNVERiUkY2MHdmSl9LQ0hCZXlpRGVYdDNTNUhRWnVWZHRfZkFXMDhaTV9LcnBMdnZqYmF4VTlDemx0emxQcWxPUXVuR2ZmZEVycm4yWnJVcjR2NG9nNTBycGZ5c3d2R1ZWOVNISmtIQ3lTN2xJaHpLZllYRDRlZmxLMVk4bzFFcXdCX2x3bjJZMGJlVEowdElDa1AxOHVPRm5VS0RVaTJhekhhRDRHRHE1emUweFZVU2RubE5tTTRDWERodFZFOWRCdHZjUlBERlVuLUFmUFFXREhYVFdlSzBlZ0tTMWI5UmF1UER6b3BicF9kdkNuUkJEVHBUbHdsVVlHZ3dQUw?oc=5)
 - **published_at:** Wed, 11 Nov 2026 08:00:00 GMT
 - **summary:** Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro CAIXA Notícias
-
-### 17. [Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo - CAIXA Notícias](https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOGQ4U19vNUxOTzdlN3FZbmJMUWx4NXByTUlSbG53WnZ2Q28zV1E1ZnFRQjV6Qy1fNl9ndTNLM213TWlMWmxPcnJXWUxVVV9Ta04wLWpZQS0tb19GNDFubTBHc3JXYTJKRHVucWF5b2pZMXRFT2hWYVZCVV9ZQ3dDU0tDa09GOXZtZ0xUUnA1cGh2NkFuYklVZDhJSlN0QWgyd3ZHVWxEcEVTeWNjTkZPRnVZeHhFZDlIZE0xYlRKbVVwYTg0S0RncEhBNmZsNmJFVlVDNjNjQUIwa2JPTWREMkhmSUl1X2NR?oc=5)
-- **published_at:** Mon, 05 Oct 2026 07:00:00 GMT
-- **summary:** Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo CAIXA Notícias
-
-### 18. [Projeto de PPP de iluminação pública estruturado pela Caixa para São José dos Pinhais (PR) vai a leilão na B3 - CAIXA Notícias](https://news.google.com/rss/articles/CBMilAJBVV95cUxOTXljTjRJOXdfTC1vVWM0MVFvQzh4eFZlb2NTa0xYdldEUjFWWjgzVXpmVi1wdGU3aXBtNDFTZW0yZU53R0xxc1FDSFpkV01iUVFOMVV3TlUwdk5XUUZZRE5nYjVoa3BBQUp1UVpWSHd2eEtVWnd5YXg5QU9BX2JyLWVYaXRQYWdfNzd6TjZJVndQUUk4dXNRYjE2aTVxR0lBcmhZUGZmMUtNTlVCX0tKeEY1VjhZZ19FU1F4V21hd1psaWtqX3lVbG5uSDh4NUVxUFVZZkIwbHFlU0pxblFXazNUV2VtNlp5TzFkVDFJTHEzbGo0ZTlLMi03UnlNVEpGU1UtOXJsbFowUzdhOWxZZnFoOHU?oc=5)
-- **published_at:** Fri, 27 Nov 2026 08:00:00 GMT
-- **summary:** Projeto de PPP de iluminação pública estruturado pela Caixa para São José dos Pinhais (PR) vai a leilão na B3 CAIXA Notícias
-
-### 19. [Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia - CAIXA Notícias](https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeTVGUWQ1ckVaVnpfZG5LMHZ3RUc4SElZdVM4c3hpOHdxSENoWWNuUTdMMHdLaFROWHFxWWVjUTNIYmQtMDlYWktFalY1a3hFYUhBN2lKYnJ0SkczYV9mSFZCUlRuZzl5THhaeE9QTDJyV2VMWjZBRlE1N3lad2tTRGFud0E0MjJSbmtnVWNVdXY4aXJZTTNwRjI4Q04ya1BCMURSR1JrNHNuVHUwU2ROUXlkeUNCS1NucTJ5dE9FSE83NUxWRGRVT3JUYU5xQjlKYjJZMmtzbk9RaS0zV01KaWpyUlVIaFh2NFJ4QTdwZ0kxZw?oc=5)
-- **published_at:** Thu, 19 Nov 2026 08:00:00 GMT
-- **summary:** Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia CAIXA Notícias
-
-### 20. [Caixa Cultural Fortaleza apresenta programação especial de fim de ano - CAIXA Notícias](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk9hZ3VWRUpUMFNfb3lkMDZld3hvOGY0cE5vbFk1eW05TjA0bnhaUG5wM2liS09RSW9WV1d5MVpjZGtURlRIVWVUVGxwazUxczg2ZXMxQmtXMzlYWXc3Y2gtNFpQcGJMZG00ak9IaGdYZWJTLVVEQmg1N0MzcGVic2l3RnE1U29FQkh5NXkyTnNYY1BqbG9GdzdieFE1VlNMOWkxVW9zT0dRR0l5TWlnbC13Q1ZzY0hfTmx0R281ZmpCVWd1WFNqeUVHWDRSaE5yQklMSjlpaUpfZkQyLXZZR0JB?oc=5)
-- **published_at:** Fri, 27 Nov 2026 08:00:00 GMT
-- **summary:** Caixa Cultural Fortaleza apresenta programação especial de fim de ano CAIXA Notícias
 
 ---
 

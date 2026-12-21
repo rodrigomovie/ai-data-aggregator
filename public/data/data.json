@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-20T02:44:03Z",
+    "generated_at_utc": "2026-12-21T03:04:39Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -324,7 +324,8 @@
           "published_at": "Thu, 17 Dec 2026 19:39:00 GMT",
           "summary": "Kayo Magalhães / Câmara dos Deputados Texto aprovado é a versão do relator, Zé Adriano A Comissão de Desenvolvimento Econômico da Câmara dos Deputados aprovou proposta que institui o Marco da Economia Digital no Brasil. O texto define bases para o desenvolvimento de tecnologias digitais e o uso de inteligência artificial no setor produtivo, buscando reduzir a dependência tecnológica externa. A proposta aprovada é a versão do relator, deputado Zé Adriano (PP-AC), para o Projeto de Lei 5960/25 , do deputado Jadyel Alencar (Republicanos-PI). O texto concentra as medidas no fomento à inovação,..."
         }
-      ]
+      ],
+      "note": "Dados preservados da coleta anterior (motivo na execução atual: HTTPSConnectionPool(host='www.camara.leg.br', port=443): Max retries exceeded with url: /noticias/rss/ultimas-noticias (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.camara.leg.br', port=443) at 0x7f93e888b590>, 'Connection to www.camara.leg.br timed out. (connect timeout=25)')))"
     },
     {
       "id": "caixa_ultimas_noticias",
@@ -342,10 +343,22 @@
           "summary": "Prêmio da Mega da Virada 2026 deve ultrapassar R$ 1 bilhão CAIXA Notícias"
         },
         {
+          "title": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkd2TWVSVGZjSURJQlNUdTZKcnNUc2pIdG1WNl9BR3hYMkxnbDN2SUVFV2dSa0kwUlRTV2ZWWGVxUk5aemlMbW9lTzBaS2VzRkE0VF9DN0JkRVd4Q1B0LUYyOTFnNXZURUFUMWs1QkhoaWFNd2dZRlNqb0pkUVc2ODBrUkZOcHNRYTgwUnN1V1RsdG5oeGR3c0JxWlo0SkhVMHREeW12bjhJSjNSbWJaVFBJNUhZUjVNVFBzUlZvQU50ZG51QjZTR19hdl9LOUR3NXhQd09BUXQxZnF3?oc=5",
+          "published_at": "Wed, 16 Dec 2026 12:33:00 GMT",
+          "summary": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? CAIXA Notícias"
+        },
+        {
           "title": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5",
           "published_at": "Mon, 14 Dec 2026 13:20:00 GMT",
           "summary": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário CAIXA Notícias"
+        },
+        {
+          "title": "Loterias Caixa sorteiam R$ 162 milhões neste domingo - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTW9zVk1POG9GMkszdmlzV1NBSkRuVzljQ1NnT1hrVGtSeVFSaXNxaDFVV3VDdFZvd25RN1NPM18tdjZRSjhCNHFXSUhEeGRGZVVraUNpWjVtS0s3dmlyV3JJbGV6cmR4OTNqWTZUclRxTnA1bVdER0ZTMXQ0ZVQ0NlY2eXlBVGVzSy0yTHhEVlNMb2FTQjdDRWtObjE1YXA1ekhqcUlldzMxWlhoaFFPTWl3VS1nZm16Q3p5UmhaZHBzcmZhNDBEY0pfSQ?oc=5",
+          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "summary": "Loterias Caixa sorteiam R$ 162 milhões neste domingo CAIXA Notícias"
         },
         {
           "title": "Mega da Virada 2026: saiba como funciona o Bolão Caixa - CAIXA Notícias",
@@ -370,6 +383,18 @@
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1V1alVNWTVfVWsyMG1qd0ZQWFFTRWVJdXBrN3Z6SDhlUFJFZzR5Mldsb05KZER6NUVXcGJzVE9XSWszaEpNSmx4b3VLVGhZZ01FemxRLXdsalpSVmlqQXl3Z20zd1BvSkx5dVVQUnNwTEdvVGgxQVhkZHpaQ1E4X0hOOVR2MU1KazMxWTM2ZXM4cUZsUVY2cUdUV0hpamg2WmYzWlJfcTVqczloMEtyNUxTU3N4ZTNEMGtwS0dsTWVhamZ2Q2V1US1lRlZiVUZWNE12VFgtUHJjWnlQN3JHU0MwOTNwR2pRM0I5c09wX250Y0U?oc=5",
           "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
           "summary": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete CAIXA Notícias"
+        },
+        {
+          "title": "Caixa Cultural Curitiba apresenta peça Diatribe de Amor, de Gabriel García Márquez - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQaGNQbTJSQkxvQzJWN085RzF4V1ZCV0dySGNwaFczdVZsWTJOQm03S1BFV2NzUUdhWDl0aV90ajRnNlJrUTlvNjRoSy1CTmtCWVl1eF9TOVp3NTlJVjVyeTNLLWlYTWstRmFjU1RxLURSek9JS3MtUlM3YkM2SEVEUTZIX3ZnRDNPTUYwS1dPbkFpT05weVhmYV9LeG5RYmRJeExMdGV4V2RwRjF0aGppTUM1ZC1MZlVlM1JBLUtNUDNDcHIxMEtVMXJUSGtNdUdDNlhQUzJoZmNGN2VucS01Q0hkRG9FQUF3ODJfUFU0UlEwLUI2dUwtQ2FmWl9FZUh0azlaRnRPM0daX2Iw?oc=5",
+          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Curitiba apresenta peça Diatribe de Amor, de Gabriel García Márquez CAIXA Notícias"
+        },
+        {
+          "title": "CAIXA e Visa lançam promoção com viagem temática para a Islândia e prêmios semanais - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNmpRN0QxUWI0X3NicHprSDRtOWoxbHBORmtXMldheVZkUncwNXRVT3l0blphMlVQbkJNS0luN256SEhYNFZQRzdKTUpPX1lrYU9sZEJHcVQ2cEhlbTl1Y1FXYlE1dExSQ1hYdE9KcTlqMEhqZlN3Mm0xVG5HT3JLRHZlZVFJZzNHYnFWOFpXa2c0QzR3YS1hUUhldzJaRWVwUDNYSnB4c1FQS09XdUxmdXNFTExsbkF5ZjA3ZEx5YTEwVEh3akNyWFVLNkpRMW5TOThWSmpYNmlMbGdsR01QcFUzTlY1Mk51N2VaS2JtMlNMMlVPa0JDN0dnWlp5aXUtbldkS0RycG44SUpheW9sdEhETlZVQWhyRFM4?oc=5",
+          "published_at": "Tue, 03 Nov 2026 08:00:00 GMT",
+          "summary": "CAIXA e Visa lançam promoção com viagem temática para a Islândia e prêmios semanais CAIXA Notícias"
         },
         {
           "title": "Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) - CAIXA Notícias",
@@ -420,40 +445,16 @@
           "summary": "Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra CAIXA Notícias"
         },
         {
-          "title": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQR3hHUUMwN2NVVGJTRXlTc29ReU81QUpsNTNBbFhLbEozWFc2UURqOUJiNTEwTjdzY21NZmZyMFBlZWM3WV9MQUtnVXcxTHJkcHdWei1raGo2SnBKeER5RlZDbS1aakZjY2tkeDN4T3JiYzVlMXZadzVRdk13ODFnNDVBZElmUzhWM0Z6TW1SMW12R1pGcFNqeXZqVnBvSzNUTndjc2tkY0dNOGd3YjdNb1pNUGhfc3VwQ1J6ZGRselA4YUdOUDctcXRDTUE0Rk9ORHFDaDZtYmNJTDZUeDlKYzNIU0FkblE0VHhEQWpyZ09aTzdSMDhobUlsNDVPaE5WaGJ6ZXlLUmlNd0tWLXhCeFRKejNNVldkT2JkS3k1c2l1WWdLVzhfTHZZRFBQc1pNOFE?oc=5",
-          "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça CAIXA Notícias"
+          "title": "Caixa Cultural Salvador leva o encontro de teatro Lambe-Lambe à Praça da Sé - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWUNiNTl0b3VGdEtPQ1h5eXBPeXVweWYyYlZTTjdBZTEwRFhjc3lRelM1cWpEZ3lIeWMyblNUZHhWT1F1N2NnSzNZMVpXb0F2Z2haQzFoSFdVMjhLa20zbXZyeS1mdmt4cFUxYzZ5OW1xVHNqTFZEQnYwa181V1RUc1ZnVXBkN1NCbWlJV3dmVnBwOEE3UXplSEdKZVZITUNoLURmUjRCd3pRZ19WdHZsUlJfWjBHckEyRzZCcFNPSVl3a1BlUElJNmthbElmbTFoaHBRZ2lMSnNaclYxNlpHa0NjNEkzM1J1NUE?oc=5",
+          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Salvador leva o encontro de teatro Lambe-Lambe à Praça da Sé CAIXA Notícias"
         },
         {
           "title": "Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNVERiUkY2MHdmSl9LQ0hCZXlpRGVYdDNTNUhRWnVWZHRfZkFXMDhaTV9LcnBMdnZqYmF4VTlDemx0emxQcWxPUXVuR2ZmZEVycm4yWnJVcjR2NG9nNTBycGZ5c3d2R1ZWOVNISmtIQ3lTN2xJaHpLZllYRDRlZmxLMVk4bzFFcXdCX2x3bjJZMGJlVEowdElDa1AxOHVPRm5VS0RVaTJhekhhRDRHRHE1emUweFZVU2RubE5tTTRDWERodFZFOWRCdHZjUlBERlVuLUFmUFFXREhYVFdlSzBlZ0tTMWI5UmF1UER6b3BicF9kdkNuUkJEVHBUbHdsVVlHZ3dQUw?oc=5",
           "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
           "summary": "Caixa inaugura novas instalações da Plataforma Empresas Zona Oeste no Rio de Janeiro CAIXA Notícias"
-        },
-        {
-          "title": "Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOGQ4U19vNUxOTzdlN3FZbmJMUWx4NXByTUlSbG53WnZ2Q28zV1E1ZnFRQjV6Qy1fNl9ndTNLM213TWlMWmxPcnJXWUxVVV9Ta04wLWpZQS0tb19GNDFubTBHc3JXYTJKRHVucWF5b2pZMXRFT2hWYVZCVV9ZQ3dDU0tDa09GOXZtZ0xUUnA1cGh2NkFuYklVZDhJSlN0QWgyd3ZHVWxEcEVTeWNjTkZPRnVZeHhFZDlIZE0xYlRKbVVwYTg0S0RncEhBNmZsNmJFVlVDNjNjQUIwa2JPTWREMkhmSUl1X2NR?oc=5",
-          "published_at": "Mon, 05 Oct 2026 07:00:00 GMT",
-          "summary": "Tom Zé recebe homenagem em experiência imersiva na CAIXA Cultural São Paulo CAIXA Notícias"
-        },
-        {
-          "title": "Projeto de PPP de iluminação pública estruturado pela Caixa para São José dos Pinhais (PR) vai a leilão na B3 - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOTXljTjRJOXdfTC1vVWM0MVFvQzh4eFZlb2NTa0xYdldEUjFWWjgzVXpmVi1wdGU3aXBtNDFTZW0yZU53R0xxc1FDSFpkV01iUVFOMVV3TlUwdk5XUUZZRE5nYjVoa3BBQUp1UVpWSHd2eEtVWnd5YXg5QU9BX2JyLWVYaXRQYWdfNzd6TjZJVndQUUk4dXNRYjE2aTVxR0lBcmhZUGZmMUtNTlVCX0tKeEY1VjhZZ19FU1F4V21hd1psaWtqX3lVbG5uSDh4NUVxUFVZZkIwbHFlU0pxblFXazNUV2VtNlp5TzFkVDFJTHEzbGo0ZTlLMi03UnlNVEpGU1UtOXJsbFowUzdhOWxZZnFoOHU?oc=5",
-          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "summary": "Projeto de PPP de iluminação pública estruturado pela Caixa para São José dos Pinhais (PR) vai a leilão na B3 CAIXA Notícias"
-        },
-        {
-          "title": "Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOeTVGUWQ1ckVaVnpfZG5LMHZ3RUc4SElZdVM4c3hpOHdxSENoWWNuUTdMMHdLaFROWHFxWWVjUTNIYmQtMDlYWktFalY1a3hFYUhBN2lKYnJ0SkczYV9mSFZCUlRuZzl5THhaeE9QTDJyV2VMWjZBRlE1N3lad2tTRGFud0E0MjJSbmtnVWNVdXY4aXJZTTNwRjI4Q04ya1BCMURSR1JrNHNuVHUwU2ROUXlkeUNCS1NucTJ5dE9FSE83NUxWRGRVT3JUYU5xQjlKYjJZMmtzbk9RaS0zV01KaWpyUlVIaFh2NFJ4QTdwZ0kxZw?oc=5",
-          "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa concede Selo Gestão Sustentável aos municípios de Catanduva e Santa Adélia CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Fortaleza apresenta programação especial de fim de ano - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQQk9hZ3VWRUpUMFNfb3lkMDZld3hvOGY0cE5vbFk1eW05TjA0bnhaUG5wM2liS09RSW9WV1d5MVpjZGtURlRIVWVUVGxwazUxczg2ZXMxQmtXMzlYWXc3Y2gtNFpQcGJMZG00ak9IaGdYZWJTLVVEQmg1N0MzcGVic2l3RnE1U29FQkh5NXkyTnNYY1BqbG9GdzdieFE1VlNMOWkxVW9zT0dRR0l5TWlnbC13Q1ZzY0hfTmx0R281ZmpCVWd1WFNqeUVHWDRSaE5yQklMSjlpaUpfZkQyLXZZR0JB?oc=5",
-          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Fortaleza apresenta programação especial de fim de ano CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
