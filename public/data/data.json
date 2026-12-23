@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-22T04:45:05Z",
+    "generated_at_utc": "2026-12-23T03:56:25Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -205,6 +205,66 @@
       "items_count": 20,
       "items": [
         {
+          "title": "Projeto transforma em lei a Política Nacional das Artes",
+          "url": "https://www.camara.leg.br/noticias/1314165-projeto-transforma-em-lei-a-politica-nacional-das-artes",
+          "published_at": "Tue, 22 Dec 2026 22:03:00 GMT",
+          "summary": "Kayo Magalhães / Câmara dos Deputados Laura Carneiro: mudança confere estabilidade jurídica O Projeto de Lei 3668/26 institui a Política Nacional das Artes (PNA) com o objetivo de ampliar o acesso da população às manifestações culturais e garantir direitos aos profissionais do setor. O texto está em análise na Câmara dos Deputados. A autora, deputada Laura Carneiro (PSD-RJ), explicou que a intenção é transformar em lei as regras do Decreto 12.916/26 , que instituiu a política no âmbito do Poder Executivo. Segundo ela, a mudança confere \"estabilidade jurídica, perenidade e força instituciona..."
+        },
+        {
+          "title": "Projeto reforça proteção de dados de aposentados e pensionistas",
+          "url": "https://www.camara.leg.br/noticias/1313775-projeto-reforca-protecao-de-dados-de-aposentados-e-pensionistas",
+          "published_at": "Tue, 22 Dec 2026 20:44:00 GMT",
+          "summary": "Depositphotos Proposta busca prevenir fraudes, assédio comercial e contratação indevida de serviços financeiros O Projeto de Lei 3685/26 institui normas especiais para proteger os dados pessoais de aposentados, pensionistas e beneficiários de prestações previdenciárias e assistenciais administradas pela União. Apresentada pelos deputados do PT Rogério Correia (MG), Alencar Santana (SP) e Paulo Pimenta (RS), a proposta busca prevenir fraudes, assédio comercial e a contratação indevida de serviços financeiros. O texto está em análise na Câmara dos Deputados. Pelo projeto, passam a ter proteçã..."
+        },
+        {
+          "title": "Projeto amplia incentivos fiscais para pesquisa e inovação em empresas",
+          "url": "https://www.camara.leg.br/noticias/1311412-projeto-amplia-incentivos-fiscais-para-pesquisa-e-inovacao-em-empresas",
+          "published_at": "Tue, 22 Dec 2026 19:10:00 GMT",
+          "summary": "Kayo Magalhães/Câmara dos Deputados Deputado José Medeiros, autor da proposta O Projeto de Lei 2967/26 amplia o acesso a incentivos fiscais destinados à pesquisa, ao desenvolvimento tecnológico e à inovação. A proposta inclui microempresas, empresas de pequeno porte, startups , cooperativas e empresas tributadas pelo lucro presumido entre os possíveis beneficiários. O texto também contempla empresas do Simples Nacional, empresas de base tecnológica certificadas, cooperativas agroindustriais, industriais e tecnológicas e consórcios empresariais voltados à pesquisa e à inovação. A proposta pr..."
+        },
+        {
+          "title": "Comissão aprova projeto que atualiza custas judiciais no Distrito Federal",
+          "url": "https://www.camara.leg.br/noticias/1332310-comissao-aprova-projeto-que-atualiza-custas-judiciais-no-distrito-federal",
+          "published_at": "Tue, 22 Dec 2026 17:36:00 GMT",
+          "summary": "Vinicius Loures / Câmara dos Deputados Bia Kicis é a relatora da proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no último dia 15, projeto de lei que altera as custas cobradas pela Justiça do Distrito Federal e dos Territórios. Custas são as taxas pagas por quem utiliza os serviços da Justiça. Nas ações cíveis de procedimento comum, as custas iniciais corresponderão a 2% do valor da causa, com piso de R$ 193,20 e teto de R$ 9.517,68. Entre as mudanças previstas está o aumento das custas para a apresentação de recursos. Na apelação, o valor..."
+        },
+        {
+          "title": "Comissão aprova assistência multidisciplinar a idosos em situação de vulnerabilidade em processos judiciais",
+          "url": "https://www.camara.leg.br/noticias/1332305-comissao-aprova-assistencia-multidisciplinar-a-idosos-em-situacao-de-vulnerabilidade-em-processos-judiciais",
+          "published_at": "Tue, 22 Dec 2026 16:55:00 GMT",
+          "summary": "Bruno Spada / Câmara dos Deputados Weliton Prado é o relator da matéria A Comissão de Defesa dos Direitos da Pessoa Idosa aprovou o Projeto de Lei 3773/26 , do deputado Cabo Gilberto Silva (PL-PB), que altera o Estatuto da Pessoa Idosa para estabelecer assistência multidisciplinar às pessoas idosas comprovadamente em situação de vulnerabilidade socioeconômica, nos processos judiciais em que figurem como parte e essa condição possa comprometer o pleno exercício de seus direitos. O relator do projeto, deputado Weliton Prado (PSD-MG), recomendou aprovar a proposta sem alterações. Segundo ele,..."
+        },
+        {
+          "title": "Projeto cria direitos para cuidador de pessoa com deficiência",
+          "url": "https://www.camara.leg.br/noticias/1309622-projeto-cria-direitos-para-cuidador-de-pessoa-com-deficiencia",
+          "published_at": "Tue, 22 Dec 2026 15:30:00 GMT",
+          "summary": "Bruno Spada/Câmara dos Deputados Linhares: reconhecer o responsável legal atípico é reconhecer que o cuidado tem custo O Projeto de Lei (PL) 3079/26 cria um documento oficial de identificação e garante novos direitos aos cuidadores de pessoas com deficiência. Entre as medidas, estão prazos maiores para pagar contas de consumo e regras para renegociar financiamentos habitacionais. A proposta está em análise na Câmara dos Deputados. O autor, deputado Fred Linhares (Republicanos-DF), relatou que muitas famílias reorganizam suas vidas para se dedicar ao cuidado, abandonando empregos e assumindo..."
+        },
+        {
+          "title": "Projeto restringe propaganda e proíbe crédito para apostas online",
+          "url": "https://www.camara.leg.br/noticias/1312665-projeto-restringe-propaganda-e-proibe-credito-para-apostas-online",
+          "published_at": "Tue, 22 Dec 2026 13:45:00 GMT",
+          "summary": "Kayo Magalhães/Câmara dos Deputados Pedro Campos: medidas adotadas pelas próprias empresas de apostas foram insuficientes O Projeto de Lei 2478/26 proíbe a publicidade e o patrocínio de casas de apostas online e veda o uso de cartão de crédito e empréstimos nesses sites. Com a medida, as empresas só poderão fazer comunicações institucionais e informativas em seus próprios sites e aplicativos oficiais. O objetivo é proteger a saúde mental, o consumidor e a economia familiar dos impactos das apostas de quota fixa. Em análise na Câmara dos Deputados, a proposta, de autoria do deputado Pedro Ca..."
+        },
+        {
+          "title": "Sessenta deputados se despedem da Câmara em discursos no Plenário",
+          "url": "https://www.camara.leg.br/noticias/1331737-sessenta-deputados-se-despedem-da-camara-em-discursos-no-plenario",
+          "published_at": "Tue, 22 Dec 2026 13:02:00 GMT",
+          "summary": "Bruno Spada / Câmara dos Deputados Aos 92 anos, Erundina faz seu discurso de despedida no Plenário Dos 202 deputados federais que não voltarão à Câmara na próxima legislatura , 60 se despediram da Casa em discursos na tribuna do Plenário desde o resultado das eleições de outubro até a última quinta-feira (17). Entre os que saem estão duas deputadas que ajudaram a escrever a Constituição de 1988: Benedita da Silva (PT-RJ) e Lídice da Mata (PSB-BA). “Tive a honra de participar da Assembleia Nacional Constituinte ao lado de apenas 25 outras mulheres”, lembrou Lídice, que não se reelegeu. Bened..."
+        },
+        {
+          "title": "Comissão aprova inclusão da imagem da infração nas notificações de infração e de multa de trânsito",
+          "url": "https://www.camara.leg.br/noticias/1332172-comissao-aprova-inclusao-da-imagem-da-infracao-nas-notificacoes-de-infracao-e-de-multa-de-transito",
+          "published_at": "Tue, 22 Dec 2026 12:35:00 GMT",
+          "summary": "Renato Araújo / Câmara dos Deputados Paulo Azi foi o relator da matérias A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou projeto de lei que obriga a incluir, nas notificações enviadas ao motorista ou ao proprietário do veículo, a imagem da infração de trânsito quando registrada por equipamento audiovisual. O relator, deputado Paulo Azi (União-BA), recomendou a aprovação do Projeto de Lei 544/26 , do deputado Danilo Forte (PP-CE), com emenda adotada pela Comissão de Viação e Transportes . Como tramitou em caráter conclusivo , o projeto poderá agora s..."
+        },
+        {
+          "title": "Projeto dispensa pagamento prévio de multa para recorrer de punição",
+          "url": "https://www.camara.leg.br/noticias/1308072-projeto-dispensa-pagamento-previo-de-multa-para-recorrer-de-punicao",
+          "published_at": "Tue, 22 Dec 2026 11:51:00 GMT",
+          "summary": "Bruno Spada / Câmara dos Deputados Deputado Jonas Donizette, autor da proposta O Projeto de Lei 3354/26 dispensa o pagamento antecipado de multa judicial quando o cidadão entrar com recurso justamente para questionar a própria punição. A proposta está em análise na Câmara dos Deputados. O texto altera o Código de Processo Civil . Atualmente, a lei estabelece que, se um recurso contra a decisão individual de um juiz for negado por unanimidade e considerado sem fundamento, a parte derrotada recebe uma multa. Para tentar recorrer novamente, ela deve depositar previamente o valor dessa penalida..."
+        },
+        {
           "title": "Câmara aprova projeto que considera abusiva a conduta do fabricante de limitar a vida útil de produtos",
           "url": "https://www.camara.leg.br/noticias/1332002-camara-aprova-projeto-que-considera-abusiva-a-conduta-do-fabricante-de-limitar-a-vida-util-de-produtos",
           "published_at": "Mon, 21 Dec 2026 19:49:00 GMT",
@@ -263,66 +323,6 @@
           "url": "https://www.camara.leg.br/noticias/1331912-aprovada-urgencia-para-projeto-que-proibe-a-reducao-proposital-da-vida-util-dos-produtos",
           "published_at": "Mon, 21 Dec 2026 16:53:00 GMT",
           "summary": "Bruno Spada / Câmara dos Deputados Sessão deliberativa desta segunda-feira (21) A Câmara dos Deputados aprovou o regime de urgência para o Projeto de Lei 805/24, do Senado, que proíbe a chamada “obsolescência programada” — a redução proposital da vida útil dos produtos — e regulamenta o direito do consumidor ao reparo. Os projetos com urgência podem ser votados diretamente no Plenário, sem passar antes pelas comissões da Câmara."
-        },
-        {
-          "title": "Deputados iniciam votações em Plenário; acompanhe",
-          "url": "https://www.camara.leg.br/noticias/1331839-deputados-iniciam-votacoes-em-plenario-acompanhe",
-          "published_at": "Mon, 21 Dec 2026 16:36:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Sessão do Plenário da Câmara A Câmara dos Deputados começou há pouco a Ordem do Dia e vota, neste momento, requerimento de urgência para a análise do PL 805/24, que trata do direito ao reparo e combate à obsolescência programada. O presidente da Câmara, Hugo Motta, afirmou que o mérito da proposta será votado ainda hoje. Assista à sessão ao vivo Mais informações em instantes"
-        },
-        {
-          "title": "Votação do projeto da Lei Geral de Inteligência Artificial fica para fevereiro",
-          "url": "https://www.camara.leg.br/noticias/1331837-votacao-do-projeto-da-lei-geral-de-inteligencia-artificial-fica-para-fevereiro",
-          "published_at": "Mon, 21 Dec 2026 16:31:00 GMT",
-          "summary": "Bruno Spada / Câmara dos Deputados Hugo Motta preside a sessão do Plenário desta segunda-feira (21) O presidente da Câmara dos Deputados, Hugo Motta (Republicanos-PB), informou na abertura da sessão do Plenário desta segunda-feira (21) que a votação do projeto de Lei Geral da Inteligência Artificial, que estava prevista para hoje, ficou para o início de fevereiro. Motta lembrou que a proposta está em debate em uma comissão especial da Câmara há dois anos. Nesse período, especialistas e a sociedade foram ouvidos. Agora, afirmou, a palavra final cabe ao Plenário, para que o sentimento da maio..."
-        },
-        {
-          "title": "Comissão aprova projeto que institui apoio ao empreendedorismo inovador na Amazônia Legal",
-          "url": "https://www.camara.leg.br/noticias/1331799-comissao-aprova-projeto-que-institui-apoio-ao-empreendedorismo-inovador-na-amazonia-legal",
-          "published_at": "Mon, 21 Dec 2026 16:15:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Erika Kokay é a relatora do projeto A Comissão de Direitos Humanos, Minorias e Igualdade Racial da Câmara dos Deputados aprovou o Projeto de Lei 6946/25, do deputado Duda Ramos (Pode-RR), que institui o Programa Nacional de Apoio ao Empreendedorismo Inovador na Amazônia Legal, com medidas de incentivo a iniciativas tecnológicas, científicas, sociais e ambientais. A proposta estabelece mecanismos de financiamento, apoio a startups, fortalecimento de centros de pesquisa e criação de oportunidades econômicas sustentáveis na região. Entre os objetivos do pr..."
-        },
-        {
-          "title": "Comissão aprova plano de logística integrada para a Zona Franca de Manaus e a Amazônia Legal",
-          "url": "https://www.camara.leg.br/noticias/1331810-comissao-aprova-plano-de-logistica-integrada-para-a-zona-franca-de-manaus-e-a-amazonia-legal",
-          "published_at": "Mon, 21 Dec 2026 14:54:00 GMT",
-          "summary": "Vinicius Loures/Câmara dos Deputados Ricardo Ayres, relator na comissão A Comissão de Viação e Transportes aprovou o Projeto de Lei 3548/26 , que estabelece diretrizes para a criação do Plano de Logística Integrada da Zona Franca de Manaus e da Amazônia Legal. A proposta, de autoria do deputado Capitão Alberto Neto (PL-AM), prevê a integração dos transportes fluvial, rodoviário e aéreo, a modernização de portos e aeroportos e a melhoria de rodovias estratégicas, com o objetivo de reduzir custos de transporte e ampliar a eficiência no deslocamento de cargas e passageiros. O texto também prev..."
-        },
-        {
-          "title": "Comissão aprova projeto que cria estatuto de proteção financeira da pessoa idosa",
-          "url": "https://www.camara.leg.br/noticias/1331802-comissao-aprova-projeto-que-cria-estatuto-de-protecao-financeira-da-pessoa-idosa",
-          "published_at": "Mon, 21 Dec 2026 14:32:00 GMT",
-          "summary": "Thiago Cristino / Câmara dos Deputados Juliana Cardoso é a relatora da proposta A Comissão da Amazônia e dos Povos Originários e Tradicionais da Câmara dos Deputados aprovou o Projeto de Lei 2994/26 , do deputado Duda Ramos (Pode-RR), que institui o Estatuto Nacional de Proteção Financeira da Pessoa Idosa, com o objetivo de prevenir e combater fraudes financeiras, golpes patrimoniais e abusos econômicos que afetam a população idosa. A proposta estabelece diretrizes para proteger aposentadorias, pensões e o Benefício de Prestação Continuada (BPC). Pelo texto, a pessoa idosa passa a ter uma C..."
-        },
-        {
-          "title": "Comissão aprova proposta que amplia prazo para regularização de núcleos urbanos informais",
-          "url": "https://www.camara.leg.br/noticias/1331640-comissao-aprova-proposta-que-amplia-prazo-para-regularizacao-de-nucleos-urbanos-informais",
-          "published_at": "Mon, 21 Dec 2026 13:53:00 GMT",
-          "summary": "Bruno Spada / Câmara dos Deputados Diego Garcia é o relator da proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou proposta que permite a regularização fundiária de núcleos urbanos informais comprovadamente existentes até 31 de dezembro de 2024. O texto aprovado altera a Lei 13.465/17 , que trata da regularização fundiária rural e urbana e da liquidação de créditos concedidos aos assentados da reforma agrária. A proposta também abrange conjuntos habitacionais ou condomínios de interesse social construídos pelo poder público, diretamente ou por..."
-        },
-        {
-          "title": "Medida Provisória prevê empréstimo de R$ 3 bilhões ao Banco de Brasília e proteção a depósitos judiciais",
-          "url": "https://www.camara.leg.br/noticias/1331796-medida-provisoria-preve-emprestimo-de-r-3-bilhoes-ao-banco-de-brasilia-e-protecao-a-depositos-judiciais",
-          "published_at": "Mon, 21 Dec 2026 13:32:00 GMT",
-          "summary": "Paulo H. Carvalho/Agencia Brasilia Fachada do Banco de Brasília (BRB) A Medida Provisória (MP) 1408/26 estabelece regras temporárias para proteger os depósitos judiciais e administrativos e os recursos destinados ao pagamento de precatórios e requisições de pequeno valor (RPVs) mantidos no Banco de Brasília (BRB). O texto também autoriza a Caixa Econômica Federal a conceder um empréstimo de R$ 3 bilhões ao banco, com prazo de pagamento de dez anos, desde que sejam cumpridas as condições previstas na MP. Os juros serão limitados a 100% da taxa média dos Certificados de Depósito Interbancário..."
-        },
-        {
-          "title": "Comissão aprova vale-cultura em formato de cartão com chip e com permissão para uso online",
-          "url": "https://www.camara.leg.br/noticias/1331639-comissao-aprova-vale-cultura-em-formato-de-cartao-com-chip-e-com-permissao-para-uso-online",
-          "published_at": "Mon, 21 Dec 2026 12:28:00 GMT",
-          "summary": "Vinicius Loures/Câmara dos Deputados Maria Arraes, relatora da matéria na CCJ A Comissão de Constituição e Justiça e de Cidadania aprovou o Projeto de Lei 4775/23, que estabelece que o vale-cultura seja fornecido aos trabalhadores preferencialmente por meio de cartão magnético com chip e com funcionalidade para compras pela internet. A proposta altera a Lei 12.761/12 , que instituiu o Programa de Cultura do Trabalhador e hoje já prevê o fornecimento do benefício por meio magnético, mas não menciona expressamente o cartão com chip nem a utilização em compras online. O projeto é de autoria da..."
-        },
-        {
-          "title": "Câmara pode votar hoje projeto que institui a Lei Geral de Inteligência Artificial",
-          "url": "https://www.camara.leg.br/noticias/1331756-camara-pode-votar-hoje-projeto-que-institui-a-lei-geral-de-inteligencia-artificial",
-          "published_at": "Mon, 21 Dec 2026 12:00:00 GMT",
-          "summary": "Vinicius Loures/Câmara dos Deputados Parlamentares na sessão conjunta do Congresso Nacional nesta quinta-feira (17) O Plenário da Câmara dos Deputados pode votar, nesta segunda-feira (21), o projeto de lei que institui a Lei Geral de Inteligência Artificial (LGIA), com regras para o desenvolvimento e o uso responsável da inteligência artificial e medidas de incentivo à tecnologia ( PL 2338/23 ). A sessão está marcada para as 10 horas, com 14 itens na pauta. A proposta sobre IA estava na pauta do Plenário de quinta-feira (17), mas não foi votada em razão do prolongamento da sessão do Congres..."
-        },
-        {
-          "title": "Comissão externa discute e vota relatório sobre enfrentamento da tuberculose",
-          "url": "https://www.camara.leg.br/noticias/1329186-comissao-externa-discute-e-vota-relatorio-sobre-enfrentamento-da-tuberculose",
-          "published_at": "Mon, 21 Dec 2026 11:15:00 GMT",
-          "summary": "Vinicius Loures/Câmara dos Deputados O deputado Antônio Brito é o coordenador do colegiado A Comissão Externa de Enfrentamento à Tuberculose da Câmara dos Deputados discute e vota, nesta segunda-feira (21), o relatório final do coordenador, deputado Antonio Brito (PSD-BA). A reunião será realizada às 9 horas, no plenário 9. Veja informações sobre a reunião O Relatório 1/26 recomenda aumentar os investimentos no combate à doença, ampliar a oferta de exames e de tratamentos preventivos e melhorar o acesso dos pacientes aos benefícios sociais existentes, especialmente os relacionados à aliment..."
         }
       ]
     },
@@ -336,12 +336,6 @@
       "items_count": 20,
       "items": [
         {
-          "title": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkd2TWVSVGZjSURJQlNUdTZKcnNUc2pIdG1WNl9BR3hYMkxnbDN2SUVFV2dSa0kwUlRTV2ZWWGVxUk5aemlMbW9lTzBaS2VzRkE0VF9DN0JkRVd4Q1B0LUYyOTFnNXZURUFUMWs1QkhoaWFNd2dZRlNqb0pkUVc2ODBrUkZOcHNRYTgwUnN1V1RsdG5oeGR3c0JxWlo0SkhVMHREeW12bjhJSjNSbWJaVFBJNUhZUjVNVFBzUlZvQU50ZG51QjZTR19hdl9LOUR3NXhQd09BUXQxZnF3?oc=5",
-          "published_at": "Wed, 16 Dec 2026 12:33:00 GMT",
-          "summary": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? CAIXA Notícias"
-        },
-        {
           "title": "Loterias Caixa sorteiam R$ 162 milhões neste domingo - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTW9zVk1POG9GMkszdmlzV1NBSkRuVzljQ1NnT1hrVGtSeVFSaXNxaDFVV3VDdFZvd25RN1NPM18tdjZRSjhCNHFXSUhEeGRGZVVraUNpWjVtS0s3dmlyV3JJbGV6cmR4OTNqWTZUclRxTnA1bVdER0ZTMXQ0ZVQ0NlY2eXlBVGVzSy0yTHhEVlNMb2FTQjdDRWtObjE1YXA1ekhqcUlldzMxWlhoaFFPTWl3VS1nZm16Q3p5UmhaZHBzcmZhNDBEY0pfSQ?oc=5",
           "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
@@ -352,12 +346,6 @@
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5",
           "published_at": "Mon, 14 Dec 2026 13:20:00 GMT",
           "summary": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário CAIXA Notícias"
-        },
-        {
-          "title": "Loteca terá dois concursos especiais em novembro com R$ 4,5 milhões em prêmios - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQMVdiU3lzUFdmc2lmTFRWdzlHRUVCeHA5UDlQLVhMdWQ3dUZLVG9CNzNCTGFRMTJpNjFwV2JQT0ZUQ3Rkd0I3a1dEVHlGUllPak1sOUJXZ3BYSWhndHA1azI4VjV3Mzh4MXY3dk44bE1kWGZMVElicUhJOEhuSWxJUmZqcFp2Nlg3cjEtRDA1d2g3cEVXbkhSUlBveVVwZ040TEdfOEY4d1ZaQk1lYTJnYThHNzdZcFo2WUJvX0xpenV0bkV4dGVULTRwaHc2dmZmQkc2eDZNaUZmU1I4RndwNlBtaHRjY1pwRjktOVNfdXpwNGtjOXhmYVAtTFVoS2prMlE?oc=5",
-          "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "summary": "Loteca terá dois concursos especiais em novembro com R$ 4,5 milhões em prêmios CAIXA Notícias"
         },
         {
           "title": "Mega da Virada 2026: prêmio saltou de R$ 144,9 milhões para R$ 1 bilhão desde 2009 - CAIXA Notícias",
@@ -372,10 +360,22 @@
           "summary": "Caixa Cultural Curitiba apresenta peça Diatribe de Amor, de Gabriel García Márquez CAIXA Notícias"
         },
         {
+          "title": "Caminhão Tudo em Dia Caixa chega a Florianópolis (SC) para negociação de dívidas - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOUkFzZGtEcHVaanBVR3hkUGpwOW1YVFRLSUNERzlaOXdFM1ptWGk2TEJtcTlKdnoxbDdvSmpYLVpQcTRXV0hlQ2xEakJ2TGZ1SVlQS2lvZmhuOUpnV05TUThaVll4TW52N205ZVVLT09sMUt1MWpaTElwc01DY2VxR3VRem5qdE04OXhkdDB2V1BsX2NzT2RjVHVzZzZZZU14VXhpbm5rS3JBQmdDQmRDXzkwSUZ3QXUyOW1fNkZuN3B6cEl6Y0JoOXdNQ2pXNnBCd0NMR01Za2NiOHhDZ1ppTk04TE5tU2Z2b2tDbGQzazRiUUFV?oc=5",
+          "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "summary": "Caminhão Tudo em Dia Caixa chega a Florianópolis (SC) para negociação de dívidas CAIXA Notícias"
+        },
+        {
           "title": "CAIXA e Visa lançam promoção com viagem temática para a Islândia e prêmios semanais - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNNmpRN0QxUWI0X3NicHprSDRtOWoxbHBORmtXMldheVZkUncwNXRVT3l0blphMlVQbkJNS0luN256SEhYNFZQRzdKTUpPX1lrYU9sZEJHcVQ2cEhlbTl1Y1FXYlE1dExSQ1hYdE9KcTlqMEhqZlN3Mm0xVG5HT3JLRHZlZVFJZzNHYnFWOFpXa2c0QzR3YS1hUUhldzJaRWVwUDNYSnB4c1FQS09XdUxmdXNFTExsbkF5ZjA3ZEx5YTEwVEh3akNyWFVLNkpRMW5TOThWSmpYNmlMbGdsR01QcFUzTlY1Mk51N2VaS2JtMlNMMlVPa0JDN0dnWlp5aXUtbldkS0RycG44SUpheW9sdEhETlZVQWhyRFM4?oc=5",
           "published_at": "Tue, 03 Nov 2026 08:00:00 GMT",
           "summary": "CAIXA e Visa lançam promoção com viagem temática para a Islândia e prêmios semanais CAIXA Notícias"
+        },
+        {
+          "title": "Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUzhYNzMzMjZnWUVONDRqdkhLZlk2WUwwX1JSSU56ZjUxWEZ2V2xKSTBpbUtybzFSelBhXzFZNlJscjNUeUxIcDFFT2ZqVnFrbnRsZE8wQlYtTWVSNjRleHBqcU9PM3Z0VHJFWGZFRlpoa3BWRjlSMDhIQ0xZWG9UYzhfb0w3b2VfR1ptOGFjcmpEZU1kenNyWW5hSHlHa2g3bjFsenZhNmVzZDZjOGRQbkVZakFmR3BCVTNTYkgzdWdDMl9jSE9OZnk3cTlEczluZktwWHRrNGtiWlE?oc=5",
+          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) CAIXA Notícias"
         },
         {
           "title": "Aberto cadastro para empreendedores individuais prestarem serviços às agências da Caixa em Mato Grosso do Sul - CAIXA Notícias",
@@ -388,18 +388,6 @@
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5",
           "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
           "summary": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões CAIXA Notícias"
-        },
-        {
-          "title": "CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPd3V6ME9WNXpYUmlnd2RLRFJSU0g5ZkNlSk9VblNwSDZoR3g1ZnhQVVRqcHJSX1NyQWFhQ2pMbC03X0hZUWxocVpwZGlqNU1PZVlUcEd2WkN2UWZvQVkwWFdCVnVfQkwwWVZ2SkRSejJnd1ROM3dVOERpcGNBaXd0YzV1enpFUTE0ZDVhOGdrYzN5QUphMjI3SF9vYUppNGRFczRrTHRIcW44dVphdWpIcmR1cjNsSHJNaVFjX3RWaF9wN0F4OGRUTVlaMFNXZEJBSjhkT04zam1hMWE1V09rMmc2MTVwa3hIN3V2RWczanNkY0hJMEFKWnh2bktXTmJxYUNJ?oc=5",
-          "published_at": "Wed, 01 Jul 2026 07:00:00 GMT",
-          "summary": "CAIXA lança edital para Igualdade Étnico-Racial e destina R$ 10 milhões pelo Fundo Socioambiental CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Rio de Janeiro celebra 50 anos do Teatro Nelson Rodrigues com programação especial - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOQXA0LUdFVnhHSVEzWnh6U2V0al94MVlmaURuVmx3VjJDY3BvVGtKbXNnOUNXUHdpcWRzcVN0RDFpV0lxckVKZG9QWG5ydEE4M0l3M3RlRUFTeENpQV9TNHJPbGJfbjd1Z0pQSnVFM1BjSWdGRnl2YU5PdmJmZDhvSFQwTFdCT2h5ZjQzSkJsM1JQT2ZBM0RtSzlDRGZ5ckQ3WGN3MFVJd3p0Y01ieUZqSlBPdlUwMWpQYWV2eXMwZm1OU3ZuN19yUGN5czZVajhSRlN3NUtsQWo3RGFnOVdFdy1uQW55QWZEQTIxTmFXaVI3OW0wLS05MEZhQVRDODN5RW4tUHNLMA?oc=5",
-          "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Rio de Janeiro celebra 50 anos do Teatro Nelson Rodrigues com programação especial CAIXA Notícias"
         },
         {
           "title": "Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra - CAIXA Notícias",
@@ -454,6 +442,18 @@
           "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdXFEaHVWV1FTMnZ6TDFTX3dveUZYZVJWRVd5WVN3MmVrMnN4U2xLekdtbVQ3bDV4UVgyNEpmSVF6NEhpbzRDQ0NCOHZ6RFRmaE1mMEZyZk1SMENBM1p5RWlYRVZMdlBSNHg1SGswX1c5QVg5Snl6bG5tM3NPeDVpYnpxRURwcWMwbHlaLW9fM1dlNmdjdVZhUWl4RzBuRnVSc3JDVGhibXloVV9EWmdnZjkxTWFia080SzlyMmVaMnpDcFp2UktqTUZUcDRZajItaHJTbDdOZ2Nhb1pmS09TRkY0ZnNmUlZGMWVRbDZkMXpwT21LTWtQdFl1SXlOUC15dGRnMnpZMFZXaDdFOEtwZ1lsWmYtdkRJaUJSSS1zUEEzdE4xQlE?oc=5",
           "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
           "summary": "Caixa Cultural Salvador recebe exposição que celebra o protagonismo feminino na obra de Tereza Costa Rêgo CAIXA Notícias"
+        },
+        {
+          "title": "Caminhão Caixa presta atendimento emergencial à população de Chapecó (SC) - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbHNVUS1CblB4dUhOVVo1Q29HYjFCOVZsa0d3TU44YmtSbEtBYzFHTEtOMzBEdUc0RUVMeXp2Szc4eXZlMTVBMWg4enhHdWlPYkVJeUNyUW5pQVhESXRGV3p3QzAxd19sOXRxN0xSYXJsQzNmVWlxb3FEY0dscml6UjBzSWUwVERGY05BcUhjRUJJSlcwbFVvSlM4S2pabmo0YVAtSl9kNkdQMlZSTk9IOUNOU01qanNkTFhxbjN6RWpfeTdQckxRZGhRVEc5T2JCTzMxVUtiSjNYYVZMcDA1bVlGYnNOZmJ4ZXpj?oc=5",
+          "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "summary": "Caminhão Caixa presta atendimento emergencial à população de Chapecó (SC) CAIXA Notícias"
+        },
+        {
+          "title": "Caixa assina contratos para 215 moradias em comunidades quilombolas - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPOVdsVUliVnY4cHFwUmNEd2VPcHdFM0JLLW5ET2FJYzR0djQ2eUp4UHhvXy1GQlFGTDhjYWRyWHVqcjF4THVoNmxvbW9CalZkWS1BNEMzTTFiNk1VS0xfNGZKbFVVZVFfX3puRlhiM3lRNF82RUNTTE0tOHdaR0JYZHlYMllCbWo1aHRRYmhKVnJoLTFwdzJYbjhmZ0lCNldLX3BSQ0loOWZucGlXOW5GcHBQWVRIOFcxZzY2aUxNY2Y3LUZXOWVvQ0J1MmlSUkdSdHhFdVVkQVlwSW9qbGN3?oc=5",
+          "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa assina contratos para 215 moradias em comunidades quilombolas CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
