@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-24T03:59:20Z",
+    "generated_at_utc": "2026-12-25T03:46:08Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -378,10 +378,16 @@
           "summary": "Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) CAIXA Notícias"
         },
         {
-          "title": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5",
-          "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões CAIXA Notícias"
+          "title": "Caixa Cultural Curitiba promove oficina sobre fotografia documental e construção de narrativas sociais - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa25PMXZxOFRIQV8yVjFVbFJQb1NCSHdzTWtGN0RjRTFWVFV0WGRjTFRjUkZLenVxRWx3R25xMmI4cFVsV3EyQmRsNzcxSFdMVENldUZDdDJjWGdRUjBNUUx1WUV4TGtaaFI2d2tnODdiVDBFcDdNOTlORVVXWnpra2p6YjhHQjNwVlo4WGRjMWRPLVRHdnRFaktuaXdqSE9YTEp4cnJOYktBLXh4VUNKN0c4c29LdVU4RmJMdlVBUmNkanVkeDRBWk1CMTRwTnphYUE4SHdsY3VaVDdsNk5wcDRGMjkzNjhtVDFuNkIzYmd4WlREZThFN3VLQzRnSXJyckp6cVBLRWFFaUZsdmc?oc=5",
+          "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Curitiba promove oficina sobre fotografia documental e construção de narrativas sociais CAIXA Notícias"
+        },
+        {
+          "title": "Mega-Sena distribuiu mais de R$ 3,7 bilhões em prêmios em 2026 - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNQ3F2ZDFLR3lXdUoxWEtiZHpyaERORVJZT1ZvNGd5T3B4dGZ5ak9NWVhhc3RSSFV3TjJjZHlaZkVCTDlqSzNFNDNmOEFkdEViTm8yUTMyLUt3X293YVczNDlxTDFtQ1R6MVpWYWlwbkp5LUVjYUxvcnBnOVBhZW9JaE9maWtyUFU3aUpxZzk0eWtobjRKM3BYNVVNcHg2b0wzSTA2cDkwX2tvWFhvXy1sX0VQQTVYa2cwVnl0ak9sTDhiQmxfRHk1eENQeVVrWk0yaHA0WVA2YUM?oc=5",
+          "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
+          "summary": "Mega-Sena distribuiu mais de R$ 3,7 bilhões em prêmios em 2026 CAIXA Notícias"
         },
         {
           "title": "Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra - CAIXA Notícias",
@@ -438,22 +444,16 @@
           "summary": "Caixa Cultural Rio de Janeiro recebe o Festival Repique do Tambor CAIXA Notícias"
         },
         {
+          "title": "Caixa Cultural Brasília apresenta Na Trilha do Mestre, rumo ao centenário de Ariano Suassuna - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYi1jcmxsSG5zVGIyeFlFanhack9zOHFteU42dFppN3Z6ajI4eWNxMDVHaWwxOUlkN1kzZVdyNmtLcEJBOTY1dkU5R205ZXlKVzJTa3BvelJwNkg3Z2VCWWNjSVNvbWY0MHZFN19hOUk2OEV3TGw1akhpY0hPd0doV084alFVdmg4SDFFQnFoaWNyUG85YzcyVHN4TlpGZFFhWHdVZzg0N2VZbmU2SFU0eXh0cDJuR3hOVk14UDJUR25uWGRscWpBRUZieFlseXNSM2ZhN1hmUFdfbkRRV2J6Uk9yVmNFNmlPNndnZGZJZFBGWVE4RmdsTUxmbDFwbEZqMFJFblFUYW04eFpCTVE?oc=5",
+          "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Brasília apresenta Na Trilha do Mestre, rumo ao centenário de Ariano Suassuna CAIXA Notícias"
+        },
+        {
           "title": "CAIXA Cultural Curitiba recebe Sandra Sá e Caio Prado em tributo a Elza Soares - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSHlUMmphRGJnQngzcFVMbk9RRW5hNnBsS3ktUHR1dEFIc044ek85ZkxHdzA1VWVyVHYzRmNTSXVYYUI4b3loVTFxdXNJU0pkTWhmcjNjR3d4a3JZVHVSYm1YMWVweFNaUDlQTFlDQW1HTzdSdF8zRGN5LWdwbUhMZURWYXc1N3M3eGdoYmpFQ1BEaFd3RkRJdFVpUEllRFdGNFYxdGxJendDc3Y1bUFJT3NtcFoxUTlJQUtzUDQ3MmFsSHZRV25LbTlmN05KMEdRbEtwWnhpN0FobG1DU2xnWk5ubWp1OTNVN0NGd1lB?oc=5",
           "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
           "summary": "CAIXA Cultural Curitiba recebe Sandra Sá e Caio Prado em tributo a Elza Soares CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Curitiba apresenta a exposição “Comigo Ninguém Pode”, do artista visual pernambucano Jeff Alan - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOYXZKVl9DWGIxOGdVb2UzUVhNdU9rZ3gxeE5GbEViZXBReURKYnZITWtMb2pHMnFOTjc4WlNfNnZSN3RUWlFrcmN1WjQzVTBFM1M1S05sNmxqdzVzWHpCcVVSNkp3UUwtUUV0cUNjbjBOY0Y4Z2x2bFJQbHNfVDMyZHoySWF2bWtvU3NMS0h3WVRvcDk3YVhNaFdQb2lYbnZ0QzdaU2NFUUZkWXlmT2k1emVGM0JTVjNJa1hyUk9GX2ppdU1YTmlLSWZJbnQ5ZmZFRXlNN0tyY1ZjZ2pJb1k4VDBpd3lSOUEySTNPTHJ4bXFSLWQ0MUZUaFVUSWJHX1RqTnRuU28yWjc0NkFmM1JnTEhCY1ZBMVdVNGs0c2tyOEVycUUyOWN3OHU3Ml9mLVAxc0FobGdLTQ?oc=5",
-          "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Curitiba apresenta a exposição “Comigo Ninguém Pode”, do artista visual pernambucano Jeff Alan CAIXA Notícias"
-        },
-        {
-          "title": "CAIXA disponibiliza vale-recarga do Programa Gás do Povo para cerca de 3,1 milhões de famílias nesta terça-feira (10) - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxQNW1uQ3JHWmQxUDVZZFVHY0I3Nk5VMkdVLXJ6R2dOUTk3RUpGbkc4VVFzUDIzNUNERmM1UjkyZnlmeGR0Rnp6MjRPWUYyQTNicU83VzdsODBIbDNRaW94M0FEc1ZfdEVYenZHdm5nVGhfdmF5aEVqeTZUOGF4VUwyOEVmNTh0eG03aHZhWDVXeFY4MVYzZ2pfWnR6cl9RSWtkcGd4X0FHYk1xWTBmVVVreXlheWdoSmNmMU1kdjlyemkxMDFnSERHUnVtMWljWEk3ZnVlR19mTzBMNTg5RGpwOTNXbko0UnFLWXNxSC1VSENfaHNuRURyZndIcklPVS1URmc3a0o5TW9BTDBfNWhab0xGWWZCaVFNUEY2VkNmd2lLLUFjMWZSSUl5bzM2TG95QmF5dTlpT0ZDZ2ZuOWc?oc=5",
-          "published_at": "Fri, 06 Nov 2026 08:00:00 GMT",
-          "summary": "CAIXA disponibiliza vale-recarga do Programa Gás do Povo para cerca de 3,1 milhões de famílias nesta terça-feira (10) CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
