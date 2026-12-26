@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-25T03:46:08Z",
+    "generated_at_utc": "2026-12-26T03:43:47Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -338,8 +338,20 @@
         {
           "title": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1V1alVNWTVfVWsyMG1qd0ZQWFFTRWVJdXBrN3Z6SDhlUFJFZzR5Mldsb05KZER6NUVXcGJzVE9XSWszaEpNSmx4b3VLVGhZZ01FemxRLXdsalpSVmlqQXl3Z20zd1BvSkx5dVVQUnNwTEdvVGgxQVhkZHpaQ1E4X0hOOVR2MU1KazMxWTM2ZXM4cUZsUVY2cUdUV0hpamg2WmYzWlJfcTVqczloMEtyNUxTU3N4ZTNEMGtwS0dsTWVhamZ2Q2V1US1lRlZiVUZWNE12VFgtUHJjWnlQN3JHU0MwOTNwR2pRM0I5c09wX250Y0U?oc=5",
-          "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
+          "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
           "summary": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete CAIXA Notícias"
+        },
+        {
+          "title": "CAIXA inicia operação das novas condições do Minha Casa, Minha Vida na próxima quarta-feira (22) - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOaUs3cnF1dk45d09teWI1SFhkQjNCaDFIbEVrcEFoeTNXTEF2Mk1ScGZrS3VRelBQVzRYN0t1RHJkWG9iNXNhS0QwWlpBdUIyWWE1Ml94WUo5U2Y1c1VVTFdsWlRNdlJIMFYwcU1XVE5CQ210TXJCZGdCVk54TnZ3bU9USzdZbTY2R2RCSkxsVTBMSDF2ZUpLbmIzamthbUNaTEFnQWRlYW8tZl9adTd3c0x6WTJrQzJCUC16VWRpcTc0UG13MDhFb1hQckpTajRDQWdQeGlQX3pGeHFMUlUzZ0pzRXhGSm43VjVrV2VlaVZPXzNNNnhaWVVqZ1hObHFfX0gydE9WOUNfY21LdTlqdVFDb0lHVXUzUmY1Vk85el9hSlU?oc=5",
+          "published_at": "Fri, 17 Apr 2026 07:00:00 GMT",
+          "summary": "CAIXA inicia operação das novas condições do Minha Casa, Minha Vida na próxima quarta-feira (22) CAIXA Notícias"
+        },
+        {
+          "title": "Mega da Virada 2025: saiba como funciona o bolão CAIXA - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHJXWWphS3JqcWlzX1NMc1JyNWQ0dVZoeUFsY3g4eTNHbHRLYmJRZTRsaGlMS2haNHFlUE85OXU5Ym5aOWRyOU5LR2pyUkJ2OFdRcW9oSnlnSlQtSXJVWGxoLVBOX29nNHYtNE9ObDczTGVnZXRwSWQwVjB4cC01OHlxcmEyT1ZOTE1ab1pzNXpNc1htSFBpRlYzMFNKOEF2dEp2Tll0VmRXTWFvUGFBMzBjdnVZTkJyX2w1b244cGZXdmp6WHJkbUltLUI?oc=5",
+          "published_at": "Mon, 08 Dec 2025 08:00:00 GMT",
+          "summary": "Mega da Virada 2025: saiba como funciona o bolão CAIXA CAIXA Notícias"
         },
         {
           "title": "Loterias Caixa sorteiam R$ 162 milhões neste domingo - CAIXA Notícias",
@@ -402,6 +414,12 @@
           "summary": "Caixa Cultural Salvador leva o encontro de teatro Lambe-Lambe à Praça da Sé CAIXA Notícias"
         },
         {
+          "title": "Caixa Cultural São Paulo destaca últimos dias de “Tom Zé”, “Amostradas” e “Serpente do Mundo” - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPajNVUEYtVmp4ZTJsV2lvR0wzRHN5RllxSUVHNVlybkYwZDJOMU96NzJhX096Ym9sYnFaZlBBeVphUFNfWkVtdVRWV0VkajQyOFR5dklmYmQ2R2V0SUVfZnh2bUNUY3JDM2RqT0JwblA1RHQ2bXI0RlU0VndJbUZ3SU4tSVAyTGUzTkc2NFZYbVBNR2otRF9haHRtRWc4Z0doNlJNbUpwdU5FM2JnZ0tPbFlfMzk3YnVJTDhTT3BvZEJWdVVPLTh0THljTkVxcUNKdWZJU0ZmdWtlVTU5LUZfSFpTbC1kME5FYmw1dXZSbW04ekFsWDRxSWROYndzakk?oc=5",
+          "published_at": "Wed, 02 Dec 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural São Paulo destaca últimos dias de “Tom Zé”, “Amostradas” e “Serpente do Mundo” CAIXA Notícias"
+        },
+        {
           "title": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQR3hHUUMwN2NVVGJTRXlTc29ReU81QUpsNTNBbFhLbEozWFc2UURqOUJiNTEwTjdzY21NZmZyMFBlZWM3WV9MQUtnVXcxTHJkcHdWei1raGo2SnBKeER5RlZDbS1aakZjY2tkeDN4T3JiYzVlMXZadzVRdk13ODFnNDVBZElmUzhWM0Z6TW1SMW12R1pGcFNqeXZqVnBvSzNUTndjc2tkY0dNOGd3YjdNb1pNUGhfc3VwQ1J6ZGRselA4YUdOUDctcXRDTUE0Rk9ORHFDaDZtYmNJTDZUeDlKYzNIU0FkblE0VHhEQWpyZ09aTzdSMDhobUlsNDVPaE5WaGJ6ZXlLUmlNd0tWLXhCeFRKejNNVldkT2JkS3k1c2l1WWdLVzhfTHZZRFBQc1pNOFE?oc=5",
           "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
@@ -426,34 +444,16 @@
           "summary": "CAIXA realiza ações voltadas ao público da 72ª Feira do Livro de Porto Alegre CAIXA Notícias"
         },
         {
+          "title": "Caixa realiza pagamento do Bolsa Família para todos os beneficiários no dia 10 de dezembro - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNamU5UjR3ZTY0RHAtZzhSSXZHYS1lT2RDZ1dmZGRSNklDVTR0UjVwUVU4bUVwbXNjbHBrMzg4QmJ4UTJuYzBDaUdVWTFnSnZhX19LTEo0NkhNUDdIblpjX21NX3VGSVIwdFNMbnlRd1owNVdTeTNMMjRhWkg2UTlhejhFdVZPMlBSMVctZEZ4LUhEV3cxWE41enc3cm8zN2trUGdINlVTWlVOanMzNzZuNjMzSEZwRThpLTN0UllRTFZvdndOZm5YU2swVld1cUZSMU1DamdvX2RiOHBibjl4cWR2c3FhcV92LVBpMmtsRTJmTFMzeE5hZFZzcWk2Qmhpc01XZXh3WG1SWVk?oc=5",
+          "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
+          "summary": "Caixa realiza pagamento do Bolsa Família para todos os beneficiários no dia 10 de dezembro CAIXA Notícias"
+        },
+        {
           "title": "Caixa Cultural Salvador recebe exposição que celebra o protagonismo feminino na obra de Tereza Costa Rêgo - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdXFEaHVWV1FTMnZ6TDFTX3dveUZYZVJWRVd5WVN3MmVrMnN4U2xLekdtbVQ3bDV4UVgyNEpmSVF6NEhpbzRDQ0NCOHZ6RFRmaE1mMEZyZk1SMENBM1p5RWlYRVZMdlBSNHg1SGswX1c5QVg5Snl6bG5tM3NPeDVpYnpxRURwcWMwbHlaLW9fM1dlNmdjdVZhUWl4RzBuRnVSc3JDVGhibXloVV9EWmdnZjkxTWFia080SzlyMmVaMnpDcFp2UktqTUZUcDRZajItaHJTbDdOZ2Nhb1pmS09TRkY0ZnNmUlZGMWVRbDZkMXpwT21LTWtQdFl1SXlOUC15dGRnMnpZMFZXaDdFOEtwZ1lsWmYtdkRJaUJSSS1zUEEzdE4xQlE?oc=5",
           "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
           "summary": "Caixa Cultural Salvador recebe exposição que celebra o protagonismo feminino na obra de Tereza Costa Rêgo CAIXA Notícias"
-        },
-        {
-          "title": "Caminhão Caixa presta atendimento emergencial à população de Chapecó (SC) - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbHNVUS1CblB4dUhOVVo1Q29HYjFCOVZsa0d3TU44YmtSbEtBYzFHTEtOMzBEdUc0RUVMeXp2Szc4eXZlMTVBMWg4enhHdWlPYkVJeUNyUW5pQVhESXRGV3p3QzAxd19sOXRxN0xSYXJsQzNmVWlxb3FEY0dscml6UjBzSWUwVERGY05BcUhjRUJJSlcwbFVvSlM4S2pabmo0YVAtSl9kNkdQMlZSTk9IOUNOU01qanNkTFhxbjN6RWpfeTdQckxRZGhRVEc5T2JCTzMxVUtiSjNYYVZMcDA1bVlGYnNOZmJ4ZXpj?oc=5",
-          "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
-          "summary": "Caminhão Caixa presta atendimento emergencial à população de Chapecó (SC) CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Rio de Janeiro recebe o Festival Repique do Tambor - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTExIcVFoUEdONVhPSU1lVXR2dDFpQlJuNUNtcHZFYW5Zd3FPLXpRNWRBUGlfRkZSMXdUaEljQ2VYTDhyaEEwbWJ3bTNMWTFXWXJNbWw4UlZ5VTdqc3FWUTd1R25sVTNDbkJKS25fMFV1V1JEWnl0WDZpUGx4d01UNUpMUlBLWTlldWRmLTU0U28zdVFxWDMtZ19SNnFnTHVBSmJ2UTZVdk9GVXQxLUFRNXJNRGRXUU90MDlLLTdERnBKbVNyMEMtTXg0TjlPOWdHbFZCWUVrTDZYX0dj?oc=5",
-          "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Rio de Janeiro recebe o Festival Repique do Tambor CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Brasília apresenta Na Trilha do Mestre, rumo ao centenário de Ariano Suassuna - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYi1jcmxsSG5zVGIyeFlFanhack9zOHFteU42dFppN3Z6ajI4eWNxMDVHaWwxOUlkN1kzZVdyNmtLcEJBOTY1dkU5R205ZXlKVzJTa3BvelJwNkg3Z2VCWWNjSVNvbWY0MHZFN19hOUk2OEV3TGw1akhpY0hPd0doV084alFVdmg4SDFFQnFoaWNyUG85YzcyVHN4TlpGZFFhWHdVZzg0N2VZbmU2SFU0eXh0cDJuR3hOVk14UDJUR25uWGRscWpBRUZieFlseXNSM2ZhN1hmUFdfbkRRV2J6Uk9yVmNFNmlPNndnZGZJZFBGWVE4RmdsTUxmbDFwbEZqMFJFblFUYW04eFpCTVE?oc=5",
-          "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Brasília apresenta Na Trilha do Mestre, rumo ao centenário de Ariano Suassuna CAIXA Notícias"
-        },
-        {
-          "title": "CAIXA Cultural Curitiba recebe Sandra Sá e Caio Prado em tributo a Elza Soares - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPSHlUMmphRGJnQngzcFVMbk9RRW5hNnBsS3ktUHR1dEFIc044ek85ZkxHdzA1VWVyVHYzRmNTSXVYYUI4b3loVTFxdXNJU0pkTWhmcjNjR3d4a3JZVHVSYm1YMWVweFNaUDlQTFlDQW1HTzdSdF8zRGN5LWdwbUhMZURWYXc1N3M3eGdoYmpFQ1BEaFd3RkRJdFVpUEllRFdGNFYxdGxJendDc3Y1bUFJT3NtcFoxUTlJQUtzUDQ3MmFsSHZRV25LbTlmN05KMEdRbEtwWnhpN0FobG1DU2xnWk5ubWp1OTNVN0NGd1lB?oc=5",
-          "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
-          "summary": "CAIXA Cultural Curitiba recebe Sandra Sá e Caio Prado em tributo a Elza Soares CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
