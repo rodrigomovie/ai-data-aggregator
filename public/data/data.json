@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-27T03:16:53Z",
+    "generated_at_utc": "2026-12-28T03:48:18Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -348,34 +348,22 @@
           "summary": "Mega da Virada 2026: saiba como funciona o Bolão Caixa CAIXA Notícias"
         },
         {
-          "title": "CAIXA inicia operação das novas condições do Minha Casa, Minha Vida na próxima quarta-feira (22) - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOaUs3cnF1dk45d09teWI1SFhkQjNCaDFIbEVrcEFoeTNXTEF2Mk1ScGZrS3VRelBQVzRYN0t1RHJkWG9iNXNhS0QwWlpBdUIyWWE1Ml94WUo5U2Y1c1VVTFdsWlRNdlJIMFYwcU1XVE5CQ210TXJCZGdCVk54TnZ3bU9USzdZbTY2R2RCSkxsVTBMSDF2ZUpLbmIzamthbUNaTEFnQWRlYW8tZl9adTd3c0x6WTJrQzJCUC16VWRpcTc0UG13MDhFb1hQckpTajRDQWdQeGlQX3pGeHFMUlUzZ0pzRXhGSm43VjVrV2VlaVZPXzNNNnhaWVVqZ1hObHFfX0gydE9WOUNfY21LdTlqdVFDb0lHVXUzUmY1Vk85el9hSlU?oc=5",
-          "published_at": "Fri, 17 Apr 2026 07:00:00 GMT",
-          "summary": "CAIXA inicia operação das novas condições do Minha Casa, Minha Vida na próxima quarta-feira (22) CAIXA Notícias"
-        },
-        {
           "title": "Mega da Virada 2025: saiba como funciona o bolão CAIXA - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNHJXWWphS3JqcWlzX1NMc1JyNWQ0dVZoeUFsY3g4eTNHbHRLYmJRZTRsaGlMS2haNHFlUE85OXU5Ym5aOWRyOU5LR2pyUkJ2OFdRcW9oSnlnSlQtSXJVWGxoLVBOX29nNHYtNE9ObDczTGVnZXRwSWQwVjB4cC01OHlxcmEyT1ZOTE1ab1pzNXpNc1htSFBpRlYzMFNKOEF2dEp2Tll0VmRXTWFvUGFBMzBjdnVZTkJyX2w1b244cGZXdmp6WHJkbUltLUI?oc=5",
           "published_at": "Mon, 08 Dec 2025 08:00:00 GMT",
           "summary": "Mega da Virada 2025: saiba como funciona o bolão CAIXA CAIXA Notícias"
         },
         {
-          "title": "Loterias Caixa sorteiam R$ 162 milhões neste domingo - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQTW9zVk1POG9GMkszdmlzV1NBSkRuVzljQ1NnT1hrVGtSeVFSaXNxaDFVV3VDdFZvd25RN1NPM18tdjZRSjhCNHFXSUhEeGRGZVVraUNpWjVtS0s3dmlyV3JJbGV6cmR4OTNqWTZUclRxTnA1bVdER0ZTMXQ0ZVQ0NlY2eXlBVGVzSy0yTHhEVlNMb2FTQjdDRWtObjE1YXA1ekhqcUlldzMxWlhoaFFPTWl3VS1nZm16Q3p5UmhaZHBzcmZhNDBEY0pfSQ?oc=5",
-          "published_at": "Fri, 27 Nov 2026 08:00:00 GMT",
-          "summary": "Loterias Caixa sorteiam R$ 162 milhões neste domingo CAIXA Notícias"
+          "title": "CAIXA Notícias - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9pSjR4SXJKRDdHZ2Q3RUk3ZnpmbFZfd0dLQmdHSTBKNW83VGRqbnh4dFZ2MVRzZy02WElTNlM3Ym93elZQS3JmQzR1RQ?oc=5",
+          "published_at": "Thu, 28 Feb 2019 21:37:15 GMT",
+          "summary": "CAIXA Notícias CAIXA Notícias"
         },
         {
-          "title": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNVkd2TWVSVGZjSURJQlNUdTZKcnNUc2pIdG1WNl9BR3hYMkxnbDN2SUVFV2dSa0kwUlRTV2ZWWGVxUk5aemlMbW9lTzBaS2VzRkE0VF9DN0JkRVd4Q1B0LUYyOTFnNXZURUFUMWs1QkhoaWFNd2dZRlNqb0pkUVc2ODBrUkZOcHNRYTgwUnN1V1RsdG5oeGR3c0JxWlo0SkhVMHREeW12bjhJSjNSbWJaVFBJNUhZUjVNVFBzUlZvQU50ZG51QjZTR19hdl9LOUR3NXhQd09BUXQxZnF3?oc=5",
-          "published_at": "Wed, 16 Dec 2026 08:00:00 GMT",
-          "summary": "Mega da Virada 2026: quanto tempo levaria para gastar R$ 1 bilhão? CAIXA Notícias"
-        },
-        {
-          "title": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5",
-          "published_at": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "summary": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário CAIXA Notícias"
+          "title": "Caixa Cultural Curitiba recebe espetáculo sobre as contradições da maternidade contemporânea - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNX0RKZzRZX1hVN2QyQ3E3ck84bE15aG9qbGQ3cnAwQXU3REFTOFR1MTdFaUtvOFNtWDZ6REUtelRpbV9PVWdJSlJRcTJ1RmRkbjBwNmhPanJPUTdPNVVSQ1J0V1Awc2FCRUV4UkdBRWRYbVUzN2Z1clRkWWROcjJGQ2FHbVg3RnJhZjlGRXVBbWlYelZBc1d4b0pYa3BvZ29vdE12MFJxNTVmUUplLXpvdFlFa2JUWGJaN2VxS3lXZWNmcXFpR1FSWTFkeVMyV0RLSENPM2pqZzBaTS1xZmxqY0dJeGRmWll6RFB3SGYyRTVfamQtYVdhdmt0QjgxeVdETndubElEMjlXM3hlX0lac2NKNnhkb3FqRGtB?oc=5",
+          "published_at": "Fri, 04 Dec 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Curitiba recebe espetáculo sobre as contradições da maternidade contemporânea CAIXA Notícias"
         },
         {
           "title": "Caminhão Tudo em Dia Caixa chega a Florianópolis (SC) para negociação de dívidas - CAIXA Notícias",
@@ -396,6 +384,18 @@
           "summary": "Caixa disponibiliza Saque Calamidade para Pavão e Raul Soares (MG) CAIXA Notícias"
         },
         {
+          "title": "Caixa Cultural Rio de Janeiro celebra legado de Nelson Cavaquinho com três noites de shows - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQQ2I0WmxyMmJncU55UFFTb0JiUTB3QTM1d19KR3NhX0ZneWZFWkxGREJRMmhhaFBaemJvd1ZNNFZaV1dUbWl1aGZKSndFY3I1NkYyNklQMG5wd0thbXl5c0dDcmRBRTVUR05DYjBSS1VCVU04SEZUdjdtd1JnYzRWbFZtbm1iTm9lUUZ3dkF6dm5uQ3dFUXlOeXNaaF9fcUJwMnVNLUx0UFlJTjUwSXdZclFCOEZyeUEwQ1Ztb3BOazIyNmRUNEdrUDlRSHF0dzNKTFpPaGQ1SjAwNTdGaWlNMjRXNXYzUUtrRDZfa0F6MUcteS10VFJHRGxmWVcwQQ?oc=5",
+          "published_at": "Fri, 11 Dec 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Rio de Janeiro celebra legado de Nelson Cavaquinho com três noites de shows CAIXA Notícias"
+        },
+        {
+          "title": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5",
+          "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
+          "summary": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões CAIXA Notícias"
+        },
+        {
           "title": "Caixa Cultural Curitiba promove oficina sobre fotografia documental e construção de narrativas sociais - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa25PMXZxOFRIQV8yVjFVbFJQb1NCSHdzTWtGN0RjRTFWVFV0WGRjTFRjUkZLenVxRWx3R25xMmI4cFVsV3EyQmRsNzcxSFdMVENldUZDdDJjWGdRUjBNUUx1WUV4TGtaaFI2d2tnODdiVDBFcDdNOTlORVVXWnpra2p6YjhHQjNwVlo4WGRjMWRPLVRHdnRFaktuaXdqSE9YTEp4cnJOYktBLXh4VUNKN0c4c29LdVU4RmJMdlVBUmNkanVkeDRBWk1CMTRwTnphYUE4SHdsY3VaVDdsNk5wcDRGMjkzNjhtVDFuNkIzYmd4WlREZThFN3VLQzRnSXJyckp6cVBLRWFFaUZsdmc?oc=5",
           "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
@@ -412,6 +412,12 @@
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWUNiNTl0b3VGdEtPQ1h5eXBPeXVweWYyYlZTTjdBZTEwRFhjc3lRelM1cWpEZ3lIeWMyblNUZHhWT1F1N2NnSzNZMVpXb0F2Z2haQzFoSFdVMjhLa20zbXZyeS1mdmt4cFUxYzZ5OW1xVHNqTFZEQnYwa181V1RUc1ZnVXBkN1NCbWlJV3dmVnBwOEE3UXplSEdKZVZITUNoLURmUjRCd3pRZ19WdHZsUlJfWjBHckEyRzZCcFNPSVl3a1BlUElJNmthbElmbTFoaHBRZ2lMSnNaclYxNlpHa0NjNEkzM1J1NUE?oc=5",
           "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
           "summary": "Caixa Cultural Salvador leva o encontro de teatro Lambe-Lambe à Praça da Sé CAIXA Notícias"
+        },
+        {
+          "title": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5",
+          "published_at": "Mon, 14 Dec 2026 08:00:00 GMT",
+          "summary": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário CAIXA Notícias"
         },
         {
           "title": "Caixa Cultural São Paulo destaca últimos dias de “Tom Zé”, “Amostradas” e “Serpente do Mundo” - CAIXA Notícias",
@@ -448,12 +454,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNamU5UjR3ZTY0RHAtZzhSSXZHYS1lT2RDZ1dmZGRSNklDVTR0UjVwUVU4bUVwbXNjbHBrMzg4QmJ4UTJuYzBDaUdVWTFnSnZhX19LTEo0NkhNUDdIblpjX21NX3VGSVIwdFNMbnlRd1owNVdTeTNMMjRhWkg2UTlhejhFdVZPMlBSMVctZEZ4LUhEV3cxWE41enc3cm8zN2trUGdINlVTWlVOanMzNzZuNjMzSEZwRThpLTN0UllRTFZvdndOZm5YU2swVld1cUZSMU1DamdvX2RiOHBibjl4cWR2c3FhcV92LVBpMmtsRTJmTFMzeE5hZFZzcWk2Qmhpc01XZXh3WG1SWVk?oc=5",
           "published_at": "Mon, 07 Dec 2026 08:00:00 GMT",
           "summary": "Caixa realiza pagamento do Bolsa Família para todos os beneficiários no dia 10 de dezembro CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Salvador recebe exposição que celebra o protagonismo feminino na obra de Tereza Costa Rêgo - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPdXFEaHVWV1FTMnZ6TDFTX3dveUZYZVJWRVd5WVN3MmVrMnN4U2xLekdtbVQ3bDV4UVgyNEpmSVF6NEhpbzRDQ0NCOHZ6RFRmaE1mMEZyZk1SMENBM1p5RWlYRVZMdlBSNHg1SGswX1c5QVg5Snl6bG5tM3NPeDVpYnpxRURwcWMwbHlaLW9fM1dlNmdjdVZhUWl4RzBuRnVSc3JDVGhibXloVV9EWmdnZjkxTWFia080SzlyMmVaMnpDcFp2UktqTUZUcDRZajItaHJTbDdOZ2Nhb1pmS09TRkY0ZnNmUlZGMWVRbDZkMXpwT21LTWtQdFl1SXlOUC15dGRnMnpZMFZXaDdFOEtwZ1lsWmYtdkRJaUJSSS1zUEEzdE4xQlE?oc=5",
-          "published_at": "Thu, 26 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Salvador recebe exposição que celebra o protagonismo feminino na obra de Tereza Costa Rêgo CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
