@@ -3,7 +3,7 @@
   "metadata": {
     "project_name": "AI Data Aggregator — Setor Público & Notícias Governamentais",
     "description": "Feed consolidado de soluções e notícias do Setor Público (Banco do Brasil, Câmara dos Deputados e CAIXA) otimizado para consumo por Agentes de IA.",
-    "generated_at_utc": "2026-12-29T05:12:38Z",
+    "generated_at_utc": "2026-12-30T04:00:46Z",
     "total_sources": 4,
     "successful_sources": 4,
     "total_items": 90
@@ -205,6 +205,78 @@
       "items_count": 20,
       "items": [
         {
+          "title": "Vetada inclusão da equoterapia entre práticas terapêuticas do SUS; prática já é oferecida como reabilitação",
+          "url": "https://www.camara.leg.br/noticias/1332779-vetada-inclusao-da-equoterapia-entre-praticas-terapeuticas-do-sus-pratica-ja-e-oferecida-como-reabilitacao",
+          "published_at": "Tue, 29 Dec 2026 21:47:00 GMT",
+          "summary": "Lúcio Bernardes Jr/Agência Brasília Método é usado no desenvolvimento de pessoas com deficiência ou condições de saúde específicas O presidente da República, Luiz Inácio Lula da Silva, vetou integralmente projeto de lei (PL 3446/19) que autorizava a inclusão da equoterapia entre as práticas terapêuticas do Sistema Único de Saúde (SUS). Segundo o governo, a equoterapia já está prevista no SUS como recurso de reabilitação. Na mensagem de veto , Lula disse que, após consulta ao Ministério da Saúde, concluiu que a proposta contraria o interesse público. O PL 3446/19, de autoria do deputado Andr..."
+        },
+        {
+          "title": "Posse Presidencial: as tradições da cerimônia; assista",
+          "url": "https://www.camara.leg.br/noticias/1333267-posse-presidencial-as-tradicoes-da-cerimonia-assista",
+          "published_at": "Tue, 29 Dec 2026 21:16:00 GMT",
+          "summary": "Do cortejo oficial pela Esplanada dos Ministérios ao juramento constitucional no Plenário Ulysses Guimarães, cada etapa da posse presidencial segue um protocolo rigoroso que une tradição, segurança e história. No vídeo especial Posse Presidencial no Congresso: as tradições da cerimônia, a TV Câmara mostra os bastidores desse rito — incluindo o trabalho da comissão de recepção, os detalhes do livro de posse utilizado desde 1891, a simbologia do primeiro discurso e a preparação minuciosa do cerimonial para evitar improvisos. Assista e conheça como funciona um dos momentos mais importantes da..."
+        },
+        {
+          "title": "Faixa Presidencial: histórias e curiosidades de um símbolo do poder; assista",
+          "url": "https://www.camara.leg.br/noticias/1333255-faixa-presidencial-historias-e-curiosidades-de-um-simbolo-do-poder-assista",
+          "published_at": "Tue, 29 Dec 2026 21:02:00 GMT",
+          "summary": "Conheça a história da faixa presidencial brasileira, criada em 1910, e as curiosidades que marcaram mais de um século de tradição. A reportagem da TV Câmara relembra mudanças no protocolo de transmissão do poder, episódios históricos, o desaparecimento de um broche de ouro com 21 diamantes e explica o significado da faixa nas cerimônias de posse presidencial."
+        },
+        {
+          "title": "Entenda por que a posse presidencial mudou de data",
+          "url": "https://www.camara.leg.br/noticias/1332473-entenda-por-que-a-posse-presidencial-mudou-de-data",
+          "published_at": "Tue, 29 Dec 2026 20:56:00 GMT",
+          "summary": "Tomaz Silva/Agência Brasil Cerimônia de posse Luiz Inácio Lula da Silva em 2023 A partir de 2027, o dia 1º de janeiro deixará de ser a data de posse do presidente da República e dos governadores. A mudança, aprovada pelo Congresso Nacional em 2021, busca facilitar a organização das cerimônias e a participação de autoridades brasileiras e estrangeiras. A Emenda Constitucional 111/21 estabeleceu o dia 5 de janeiro para a posse presidencial e o dia 6 de janeiro para a dos governadores. Deputados federais e senadores continuam a tomar posse em 1º de fevereiro. Veja a galeria dos presidentes da..."
+        },
+        {
+          "title": "Comissão de Constituição e Justiça aprova divulgação ampla dos direitos da Política Nacional de Cuidados",
+          "url": "https://www.camara.leg.br/noticias/1332971-comissao-de-constituicao-e-justica-aprova-divulgacao-ampla-dos-direitos-da-politica-nacional-de-cuidados",
+          "published_at": "Tue, 29 Dec 2026 20:09:00 GMT",
+          "summary": "Kayo Magalhães / Câmara dos Deputados Diego Coronel: garantir que a informação chegue ao o cidadão é essencial para o cuidado digno A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no dia 9 de dezembro, projeto que determina a realização de campanhas de conscientização e ações de disseminação sobre os direitos e benefícios previstos na Política Nacional de Cuidados . O texto inclui entre as diretrizes dessa política pública a promoção de ampla divulgação dos direitos garantidos por lei a cuidadores e pessoas que necessitam de cuidados especiais, com..."
+        },
+        {
+          "title": "Comissão de Constituição e Justiça aprova garantia de pagamento a profissionais de saúde em parcerias com Organizações Sociais",
+          "url": "https://www.camara.leg.br/noticias/1332980-comissao-de-constituicao-e-justica-aprova-garantia-de-pagamento-a-profissionais-de-saude-em-parcerias-com-organizacoes-sociais",
+          "published_at": "Tue, 29 Dec 2026 19:14:00 GMT",
+          "summary": "Kayo Magalhães / Câmara dos Deputados Lucas Redecker: proposta respeita a Constituição A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no dia 9 de dezembro, projeto que estabelece mecanismos de fiscalização e repasse direto de remunerações a profissionais de saúde em parcerias celebradas entre a administração pública e Organizações Sociais (OSs). Por recomendação do relator , deputado Lucas Redecker (PSD-RS), a proposta foi aprovada na forma do substitutivo da Comissão de Administração e Serviço Público e com a emenda aditiva da Comissão de Saúde a..."
+        },
+        {
+          "title": "Lula assume seu quarto mandato em 5 de janeiro com festa na Esplanada dos Ministérios",
+          "url": "https://www.camara.leg.br/noticias/1332451-lula-assume-seu-quarto-mandato-em-5-de-janeiro-com-festa-na-esplanada-dos-ministerios",
+          "published_at": "Tue, 29 Dec 2026 18:37:00 GMT",
+          "summary": "Fabio Rodrigues-Pozzebom/ Agência Brasil Estão previstos oito grandes shows na Esplanada dos Ministérios, com a participação de mais de 70 artistas Luiz Inácio Lula da Silva toma posse em 5 de janeiro de 2027 para seu quarto mandato como presidente da República. Pela primeira vez, a posse será realizada na nova data estabelecida pela Emenda Constitucional 111, de 2021, e não mais em 1º de janeiro. A cerimônia de posse segue um protocolo que reúne tradições e símbolos da história republicana brasileira, entre eles o juramento à Constituição, a assinatura do termo de posse e o primeiro discur..."
+        },
+        {
+          "title": "Comissão aprova projeto que exige detalhamento de gastos orçamentários com crianças e adolescentes",
+          "url": "https://www.camara.leg.br/noticias/1333127-comissao-aprova-projeto-que-exige-detalhamento-de-gastos-orcamentarios-com-criancas-e-adolescentes",
+          "published_at": "Tue, 29 Dec 2026 17:39:00 GMT",
+          "summary": "Kayo Magalhães / Câmara dos Deputados Rogéria Santos recomendou a aprovação da proposta A Comissão de Previdência, Assistência Social, Infância, Adolescência e Família da Câmara dos Deputados aprovou, no dia 9 de dezembro, projeto que obriga a União, os estados, o Distrito Federal e os municípios a detalhar na proposta orçamentária os valores destinados a ações voltadas a crianças e adolescentes. Pelo Projeto de Lei 3078/26 , de autoria da deputada Laura Carneiro (PSD-RJ), os projetos orçamentários anuais deverão trazer o quadro \"Orçamento Criança – Proposta\". Além disso, os governos deverã..."
+        },
+        {
+          "title": "Comissão de Constituição e Justiça aprova programa de certificação do artesanato brasileiro",
+          "url": "https://www.camara.leg.br/noticias/1332975-comissao-de-constituicao-e-justica-aprova-programa-de-certificacao-do-artesanato-brasileiro",
+          "published_at": "Tue, 29 Dec 2026 16:41:00 GMT",
+          "summary": "Bruno Spada / Câmara dos Deputados Erika Kokay: certificação contribuirá para preservar as tradições locais A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no dia 9 de dezembro, o Projeto de Lei 246/22 , que determina ao Poder Público a criação do programa de certificação do artesanato brasileiro. A proposta, da então senadora Maria do Carmo Alves (SE), já falecida, foi aprovada com parecer favorável da relatora, deputada Erika Kokay (PT-DF), que concluiu pela constitucionalidade, juridicidade e boa técnica legislativa do texto, sem apresentação de..."
+        },
+        {
+          "title": "Governo veta projeto que proíbe alterações no texto da Bíblia",
+          "url": "https://www.camara.leg.br/noticias/1333035-governo-veta-projeto-que-proibe-alteracoes-no-texto-da-biblia",
+          "published_at": "Tue, 29 Dec 2026 15:26:00 GMT",
+          "summary": "GettyImages Governo afirma que a proposta interfere na liberdade e diversidade religiosa O vice-presidente Geraldo Alckmin, no exercício da Presidência da República, vetou integralmente o projeto que proíbe qualquer alteração, adaptação, edição, supressão ou acréscimo nos textos da Bíblia Sagrada. O governo argumentou que o Projeto de Lei 4606/19 é inconstitucional e contraria o interesse público. Segundo o Executivo, a proibição “enseja indevida interferência estatal em questões de natureza religiosa, em prejuízo da liberdade e da diversidade religiosa”. De autoria do deputado Pastor Sarge..."
+        },
+        {
+          "title": "Lei cria símbolo nacional de acessibilidade para pessoas com visão monocular",
+          "url": "https://www.camara.leg.br/noticias/1332773-lei-cria-simbolo-nacional-de-acessibilidade-para-pessoas-com-visao-monocular",
+          "published_at": "Tue, 29 Dec 2026 14:03:00 GMT",
+          "summary": "Símbolo que representa a visão monocular A Lei 15.597/26 , promulgada no último dia 23, institui o Símbolo Nacional de Acessibilidade da Pessoa com Visão Monocular e estabelece regras para sua utilização em espaços públicos e privados. O símbolo, que mostra um homem com a mão sobre o olho cego, foi criado em 2017 pelo Instituto Nacional da Pessoa com Visão Monocular. O emblema deverá ser fixado em todos os locais que possuam acessibilidade para monoculares e nos serviços destinados a essas pessoas com prioridade. Serão proibidas modificações no desenho oficial do símbolo. Histórico A nova n..."
+        },
+        {
+          "title": "Comissão aprova projeto que criminaliza conteúdo sexual criado por IA sem autorização",
+          "url": "https://www.camara.leg.br/noticias/1332967-comissao-aprova-projeto-que-criminaliza-conteudo-sexual-criado-por-ia-sem-autorizacao",
+          "published_at": "Tue, 29 Dec 2026 12:51:00 GMT",
+          "summary": "Bruno Spada / Câmara dos Deputados Helder Salomão, relator da proposta A Comissão de Constituição e Justiça e de Cidadania (CCJ) da Câmara dos Deputados aprovou, no dia 15 de dezembro, o Projeto de Lei 5342/23 que criminaliza a produção, a divulgação e a comercialização não autorizadas de imagens, vídeos e registros de nudez ou cunho sexual gerados por softwares de inteligência artificial (IA) – a prática conhecida como pornô fake ou deepfake pornográfico. A proposta foi aprovada conforme a versão apresentada pelo relator, deputado Helder Salomão (PT-ES), que reuniu em um único texto o proj..."
+        },
+        {
           "title": "Lei preserva incentivos fiscais à cultura, ao audiovisual e ao esporte",
           "url": "https://www.camara.leg.br/noticias/1332629-lei-preserva-incentivos-fiscais-a-cultura-ao-audiovisual-e-ao-esporte",
           "published_at": "Mon, 28 Dec 2026 22:01:00 GMT",
@@ -251,78 +323,6 @@
           "url": "https://www.camara.leg.br/noticias/1332490-comissao-aprova-projeto-que-concede-porte-de-arma-para-zootecnista",
           "published_at": "Mon, 28 Dec 2026 15:01:00 GMT",
           "summary": "Bruno Spada/Câmara dos Deputados A comissão aprovou o parecer favorável de Sargento Fahur A Comissão de Segurança Pública da Câmara dos Deputados aprovou, no dia 15 de dezembro, o Projeto de Lei 5975/25 , que permite conceder porte de arma de fogo para zootecnistas registrados no conselho profissional. A medida destina-se à defesa pessoal e à proteção da integridade física desses profissionais. Para conseguir o porte, o interessado deverá comprovar: inscrição ativa no conselho; exercício da profissão; residência fixa; ausência de antecedentes criminais nas Justiças Federal, Estadual, Milita..."
-        },
-        {
-          "title": "Comissão aprova porte de arma para profissionais de segurança digital",
-          "url": "https://www.camara.leg.br/noticias/1332474-comissao-aprova-porte-de-arma-para-profissionais-de-seguranca-digital",
-          "published_at": "Mon, 28 Dec 2026 13:17:00 GMT",
-          "summary": "Renato Araújo / Câmara dos Deputados Capitão Alden recomendou a aprovação do projeto A Comissão de Segurança Pública da Câmara dos Deputados aprovou, no dia 15 de dezembro, o Projeto de Lei 6049/25, que permite a concessão do porte de arma de fogo para defesa pessoal a profissionais que atuam nas áreas de segurança digital, segurança da informação e cibersegurança. A medida abrange analistas, engenheiros, consultores e especialistas em resposta a incidentes cibernéticos, entre outras categorias. Pré-requisitos Para pedir a autorização, os interessados deverão: comprovar o exercício da ativi..."
-        },
-        {
-          "title": "Comissão aprova projeto que cria cadastro nacional de torcedores",
-          "url": "https://www.camara.leg.br/noticias/1332452-comissao-aprova-projeto-que-cria-cadastro-nacional-de-torcedores",
-          "published_at": "Mon, 28 Dec 2026 12:53:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Coronel Ulysses apresentou parecer favorável ao projeto A Comissão de Segurança Pública da Câmara dos Deputados aprovou, no dia 16 de dezembro, o Projeto de Lei 6014/25 , que institui o Programa Nacional de Segurança nos Estádios, denominado “Estádio Seguro”, com medidas para prevenir e combater a violência em eventos esportivos. A proposta prevê a criação do Cadastro Nacional de Torcedores (CNT), que será utilizado para identificar os torcedores e vincular a compra de ingressos ao registro individual. Pelo texto, a inscrição no cadastro será exigida pa..."
-        },
-        {
-          "title": "Comissão aprova projeto que institui política de proteção a mulheres ribeirinhas",
-          "url": "https://www.camara.leg.br/noticias/1332443-comissao-aprova-projeto-que-institui-politica-de-protecao-a-mulheres-ribeirinhas",
-          "published_at": "Mon, 28 Dec 2026 11:54:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Airton Faleiro recomendou a aprovação do projeto A Comissão da Amazônia e dos Povos Originários e Tradicionais da Câmara dos Deputados aprovou, no dia 15 de dezembro, o Projeto de Lei 2462/26 , que institui a Política Nacional de Proteção, Promoção e Garantia de Direitos das Mulheres Ribeirinhas. A proposta tem o objetivo de assegurar a inclusão social, a justiça territorial e o desenvolvimento sustentável das comunidades ribeirinhas brasileiras. O texto considera mulher ribeirinha aquela que habita áreas rurais ou de difícil acesso às margens de rios,..."
-        },
-        {
-          "title": "Comissão aprova criação de sistema nacional para mapear violência contra mulheres com deficiência",
-          "url": "https://www.camara.leg.br/noticias/1332465-comissao-aprova-criacao-de-sistema-nacional-para-mapear-violencia-contra-mulheres-com-deficiencia",
-          "published_at": "Wed, 23 Dec 2026 20:22:00 GMT",
-          "summary": "Renato Araújo / Câmara dos Deputados Delegada Ione, relatora da proposta na comissão A Comissão de Segurança Pública da Câmara dos Deputados aprovou, no dia 16 de dezembro, o Projeto de Lei 2065/26 , que institui o Sistema Nacional de Mapeamento da Violência contra Mulheres com Deficiência (Sinamud) e cria um banco de dados nacional para reunir informações sobre casos de violência contra esse público. O sistema deverá reunir registros de diferentes órgãos e serviços públicos, incluindo delegacias, unidades do Sistema Único de Saúde (SUS), centros de assistência social, Poder Judiciário, Min..."
-        },
-        {
-          "title": "Comissão aprova projeto que estende benefício tributário de áreas de livre comércio a todos os estados do Norte",
-          "url": "https://www.camara.leg.br/noticias/1332441-comissao-aprova-projeto-que-estende-beneficio-tributario-de-areas-de-livre-comercio-a-todos-os-estados-do-norte",
-          "published_at": "Wed, 23 Dec 2026 18:31:00 GMT",
-          "summary": "Antonio Araujo / Câmara dos Deputados Socorro Neri, relatora da proposta na comissão A Comissão de Integração Nacional e Desenvolvimento Regional da Câmara dos Deputados aprovou, no dia 2 de dezembro, o Projeto de Lei 2697/23 , do Senado, que garante a todas as empresas instaladas nas diferentes áreas de livre comércio (ALCs) da Região Norte o mesmo tratamento tributário. O texto prevê estender a todas essas áreas a equiparação à exportação nas vendas de mercadorias nacionais ou nacionalizadas entre empresas instaladas dentro das próprias regiões. A equiparação à exportação implica a não in..."
-        },
-        {
-          "title": "Projeto confirma período de auxílio-doença como tempo de contribuição para a Previdência",
-          "url": "https://www.camara.leg.br/noticias/1308172-projeto-confirma-periodo-de-auxilio-doenca-como-tempo-de-contribuicao-para-a-previdencia",
-          "published_at": "Wed, 23 Dec 2026 17:03:00 GMT",
-          "summary": "Kayo Magalhães / Câmara dos Deputados Donizette: proposta não cria novas despesas, mas esclarece a contagem de um período já reconhecido pelos tribunais O Projeto de Lei 3348/26 estabelece expressamente que o período em que o trabalhador recebe benefício por incapacidade temporária ou permanente é equiparado a tempo de contribuição previdenciária, desde que esteja intercalado com períodos de atividade ou de contribuição. A proposta altera a Lei de Benefícios da Previdência Social e está sendo analisada pela Câmara dos Deputados. Pelo texto, o tempo em que o segurado permanece afastado por a..."
-        },
-        {
-          "title": "Consultoria da Câmara divulga Raio X do Orçamento de 2027",
-          "url": "https://www.camara.leg.br/noticias/1332457-consultoria-da-camara-divulga-raio-x-do-orcamento-de-2027",
-          "published_at": "Wed, 23 Dec 2026 14:46:00 GMT",
-          "summary": "Vinicius Loures / Câmara dos Deputados Parlamentares na sessão conjunta do Congresso Nacional A Consultoria de Orçamento da Câmara dos Deputados divulgou o Raio X do Orçamento de 2027 (PLN 24/26) com números atualizados após a aprovação pelo Congresso Nacional em 17 de dezembro . As receitas de impostos e contribuições somam R$ 3,4 trilhões, mas R$ 612,7 bilhões serão transferidos para estados e municípios. O cálculo das despesas obrigatórias do Orçamento ficou em 89,4% do total de R$ 2,8 trilhões disponíveis, que é a diferença entre as receitas e as transferências. As despesas que podem se..."
-        },
-        {
-          "title": "Retrospectiva 2026: Câmara aprovou tributação das big techs e novas regras de concorrência no mercado digital",
-          "url": "https://www.camara.leg.br/noticias/1332208-retrospectiva-2026-camara-aprovou-tributacao-das-big-techs-e-novas-regras-de-concorrencia-no-mercado-digital",
-          "published_at": "Wed, 23 Dec 2026 14:00:00 GMT",
-          "summary": "Jefferson Rudy/Agência Senado Cade terá superintendência para analisar mercado digital Entre os destaques aprovados pela Câmara dos Deputados em 2026, no que diz respeito ao direito digital, estão a criação de um tributo de 5% sobre determinados serviços prestados pelas grandes empresas de tecnologia ( big techs ) e a aprovação de mecanismos para evitar práticas prejudiciais à concorrência no mercado digital. Os parlamentares também aprovaram projeto que regulamenta o uso de sistemas de reconhecimento facial e identificação biométrica, com restrições à vigilância em massa e ao uso discrimin..."
-        },
-        {
-          "title": "Retrospectiva 2026: Câmara aprova PEC da Segurança, Lei Antifacção e aumenta penas",
-          "url": "https://www.camara.leg.br/noticias/1332196-retrospectiva-2026-camara-aprova-pec-da-seguranca-lei-antifaccao-e-aumenta-penas",
-          "published_at": "Wed, 23 Dec 2026 13:55:00 GMT",
-          "summary": "Depositphotos Nova lei amplia punição para agressores de mulheres A Câmara dos Deputados aprovou projeto de lei que aumenta as penas para vários crimes de natureza sexual previstos no Estatuto da Criança e do Adolescente (ECA), classificando-os como hediondos. A matéria foi convertida na Lei 15.487/26 . De autoria do deputado Osmar Terra (PL-RS), o Projeto de Lei 3066/25 foi relatado pela deputada Rogéria Santos (Republicanos-BA) e dá nova definição aos crimes relacionados à pedofilia: “violência sexual contra criança ou adolescente”. A pena de reclusão para a oferta, troca, transmissão, di..."
-        },
-        {
-          "title": "Retrospectiva 2026: Câmara aprovou cancelamento simplificado de assinaturas e medidas contra a obsolescência programada",
-          "url": "https://www.camara.leg.br/noticias/1332210-retrospectiva-2026-camara-aprovou-cancelamento-simplificado-de-assinaturas-e-medidas-contra-a-obsolescencia-programada",
-          "published_at": "Wed, 23 Dec 2026 13:18:00 GMT",
-          "summary": "Igor Sobral/Prefeitura de Pelotas-RS Obsolescência programada é a redução artificial da vida útil dos produtos Facilitar o cancelamento de contratos com renovação automática, combater a redução artificial da vida útil dos produtos e ampliar a liberdade dos consumidores na negociação de pontos e milhas de programas de fidelidade estão entre os objetivos dos projetos aprovados pela Câmara dos Deputados em 2026 na área de defesa do consumidor. As propostas também buscam garantir o acesso a peças e informações necessárias ao reparo de produtos fora das redes de assistência técnica autorizadas...."
-        },
-        {
-          "title": "Retrospectiva 2026: Câmara aprova novas regras para frete, transporte público, aviação e Código de Trânsito",
-          "url": "https://www.camara.leg.br/noticias/1332191-retrospectiva-2026-camara-aprova-novas-regras-para-frete-transporte-publico-aviacao-e-codigo-de-transito",
-          "published_at": "Wed, 23 Dec 2026 13:15:00 GMT",
-          "summary": "Depositphotos Lei busca impedir pagamento de frete abaixo do piso A Câmara dos Deputados aprovou a Medida Provisória 1343/26, que reforça a aplicação do piso mínimo do frete rodoviário de cargas e torna obrigatório o cadastramento das operações desse transporte, com geração do Código Identificador da Operação de Transporte (Ciot). Transformada na Lei 15.485/26, a norma busca impedir contratos com pagamento abaixo do piso definido pela Agência Nacional de Transportes Terrestres (ANTT). O registro deve reunir dados como o contratante, o transportador, a origem e o destino da carga, além do va..."
-        },
-        {
-          "title": "Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0",
-          "url": "https://www.camara.leg.br/noticias/1332186-retrospectiva-2026-camara-aprova-acordo-mercosul-ue-ajuste-fiscal-gas-do-povo-e-desenrola-3-0",
-          "published_at": "Wed, 23 Dec 2026 13:13:00 GMT",
-          "summary": "Depois de décadas de negociações, a Câmara dos Deputados aprovou o acordo provisório de comércio entre o Mercosul e a União Europeia, com previsão de redução de tarifas de importação para diversos setores, dentro de um cronograma de desoneração de até 18 anos para certos produtos. Publicado por meio do Decreto Legislativo 14/26, o texto foi aprovado no Projeto de Decreto Legislativo (PDL) 41/26 e relatado em Plenário pelo deputado Marcos Pereira (Republicanos-SP). Conheça os termos do acordo O acordo provisório (ITA, na sigla em inglês) foi assinado em janeiro deste ano juntamente com o aco..."
         }
       ]
     },
@@ -335,6 +335,12 @@
       "status": "success",
       "items_count": 20,
       "items": [
+        {
+          "title": "Da Espanha para o Brasil: a história de como nasceu a Mega da Virada - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOa0xiZWtxYUZSRDlKTG9vOFRBR3Nub0F6WDJBcnl4eFNkMjhaMXVXeUtJeUk2Y2ZVbkRIOEM3ZDJra0dhdkJvenc3cUM1cGhTckg0aXQwUjRFN0dGN3RRN3JsRDcxdGlIWVlrRExidDdxLXBqLTBEcDNzdFZ5RWVzZUNkaGVEQ0dnbzBKOC1MRllqUEdzVlNqSHZzMzU4b1h4X25la0UwWXE4SkpUdFduYWRxWUE5UDczRmF6eTlBWHJTS1kzcjZEaUZKMGhIaDhvQzV5QmttZy0xbTFrM3M4ZlExVVZmZw?oc=5",
+          "published_at": "Mon, 21 Dec 2026 08:00:00 GMT",
+          "summary": "Da Espanha para o Brasil: a história de como nasceu a Mega da Virada CAIXA Notícias"
+        },
         {
           "title": "Mega da Virada 2026: saiba os cuidados necessários para proteger o seu bilhete - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNU1V1alVNWTVfVWsyMG1qd0ZQWFFTRWVJdXBrN3Z6SDhlUFJFZzR5Mldsb05KZER6NUVXcGJzVE9XSWszaEpNSmx4b3VLVGhZZ01FemxRLXdsalpSVmlqQXl3Z20zd1BvSkx5dVVQUnNwTEdvVGgxQVhkZHpaQ1E4X0hOOVR2MU1KazMxWTM2ZXM4cUZsUVY2cUdUV0hpamg2WmYzWlJfcTVqczloMEtyNUxTU3N4ZTNEMGtwS0dsTWVhamZ2Q2V1US1lRlZiVUZWNE12VFgtUHJjWnlQN3JHU0MwOTNwR2pRM0I5c09wX250Y0U?oc=5",
@@ -366,6 +372,12 @@
           "summary": "Caixa Cultural Rio de Janeiro celebra legado de Nelson Cavaquinho com três noites de shows CAIXA Notícias"
         },
         {
+          "title": "Conta aí, IA: quais são os números da Mega da Virada 2026? - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRTF4WXBnS3A4YTh5aFdPYWxJczhvMGFRclVjdUFaQnZJbkd1ODhYUXNqTldKT3Bha2N6bEF6c1R2WHRUZ1BVN3d2OTNiTVVvZ2hFRUkyMXFzQ2owZmkxV3JOekVLWWpvOGZoSUQ1cUxvN04tblMxN2NuZTJjQzc4T3N0SDdJUmZEaThCOG5jUUJRLUNwV09USEZ2bmpVWV9Za2lvTER5Vm5YeEFPSnh3VFRuRS11YzdRR2ZTWERHdlNseUxwN0UtcEdCWHh2dDktQU11enNLRE00OFJnUnF1MTVRN1c?oc=5",
+          "published_at": "Thu, 24 Dec 2026 17:13:00 GMT",
+          "summary": "Conta aí, IA: quais são os números da Mega da Virada 2026? CAIXA Notícias"
+        },
+        {
           "title": "Caixa premia projetos de destaque em Parcerias Público-Privadas e Concessões - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOeGx4VWhsbzZ5bkhpNWFTemlyUG01VzI0RExSSmhjUmN4b0N1Ny14N1U0RUVvTklTN2JPcVVFOEVqaTh1V0RtOVBZaXhnWHB4VjlzSDRSMjdoX1VHY01sZHFPcG9SVUJEVUYtYW5XLVFqeldEdkJhQld4N01HWVkwR3dLWHJTRlI5U2g0Z2h3Yy0xV0FWRDFEdE1tZ0Z5aldUal94dkVJQWd6U2xLeWpzRmF5MWlIcjE4NDg3ekNub0dmc1ZIdk93d0E0cEY3WkZMSnhpY1ZEbkY4YzlCcXVNMXlHVkNWTGtuSlNn?oc=5",
           "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
@@ -384,34 +396,16 @@
           "summary": "Caixa disponibiliza Saque Calamidade para moradores de mais quatro cidades capixabas CAIXA Notícias"
         },
         {
-          "title": "Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOM0tpMW9YZ3ZrS2pOQXRacU9PcHVYbWZsQU5oNnFaTERJN01pU2dWOXVrYWpWaGNUam9UOWxiRHFPY3l1QmtyRmhBOGNmeHpmVjcyeGZJWmZjRmpwMlM0ZldSLVprTzJ4VW5hYVA2WlFsNUN2NG5QQ3FzZTQyX0FsVkJTNDQ2R2lmVk5NbXdiLWctbmotQWJvWnIwLV9jZHNvM0dWZ0E1WGkyX2dTXzFDbG9QbmJiaFl4WmRXR2R0SllJZXdXWlp6RE1udWNxWXlRVkozdGpyVTJpYXlnZmsxRTJoWEZQM2RFdnNCZUJfNlJPMW1VMURuX1BEMnZNX1FJZDNaRHp3VGtyMHBfZzhFa3VLSmlPQms?oc=5",
-          "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Recife oferece programação especial de arte-educação para o mês da Consciência Negra CAIXA Notícias"
-        },
-        {
           "title": "Caixa Cultural Salvador leva o encontro de teatro Lambe-Lambe à Praça da Sé - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWUNiNTl0b3VGdEtPQ1h5eXBPeXVweWYyYlZTTjdBZTEwRFhjc3lRelM1cWpEZ3lIeWMyblNUZHhWT1F1N2NnSzNZMVpXb0F2Z2haQzFoSFdVMjhLa20zbXZyeS1mdmt4cFUxYzZ5OW1xVHNqTFZEQnYwa181V1RUc1ZnVXBkN1NCbWlJV3dmVnBwOEE3UXplSEdKZVZITUNoLURmUjRCd3pRZ19WdHZsUlJfWjBHckEyRzZCcFNPSVl3a1BlUElJNmthbElmbTFoaHBRZ2lMSnNaclYxNlpHa0NjNEkzM1J1NUE?oc=5",
           "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
           "summary": "Caixa Cultural Salvador leva o encontro de teatro Lambe-Lambe à Praça da Sé CAIXA Notícias"
         },
         {
-          "title": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZW1iNUk0MUlmT2QwU1Ewc3Fzc05aaUJUQUQ3eHJocGFLWmwtelBmcnR2YlRPRFpvOEZ2M0JIMjFnb2VLNzYxRkRZTVFFVE9nUWpzOWl0dC0wSmNQYXBYNzc3cUlQRnZVV1JHXzJsUm5PTlZiOGZtNmtjRGlUQ3drVTFCdmI2N1FwTUdfa1JlTFN1WEZHUXlGRTc2dHNxWmRiYlA4RGZrdEdFbHU3QWh5Q1Y2dDIzSTFFdzBMTUZIeGd4VXJBd0hRdGM3ZDc1VWhZb3hZYzJ0UDk1MWl3SVBCVlllYW1oa05KY3ZRMkZn?oc=5",
-          "published_at": "Mon, 14 Dec 2026 08:00:00 GMT",
-          "summary": "Mega da Virada 2026: 17 edições, bilhões em prêmios e nenhum ganhador solitário CAIXA Notícias"
-        },
-        {
           "title": "Caixa Cultural São Paulo destaca últimos dias de “Tom Zé”, “Amostradas” e “Serpente do Mundo” - CAIXA Notícias",
           "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPajNVUEYtVmp4ZTJsV2lvR0wzRHN5RllxSUVHNVlybkYwZDJOMU96NzJhX096Ym9sYnFaZlBBeVphUFNfWkVtdVRWV0VkajQyOFR5dklmYmQ2R2V0SUVfZnh2bUNUY3JDM2RqT0JwblA1RHQ2bXI0RlU0VndJbUZ3SU4tSVAyTGUzTkc2NFZYbVBNR2otRF9haHRtRWc4Z0doNlJNbUpwdU5FM2JnZ0tPbFlfMzk3YnVJTDhTT3BvZEJWdVVPLTh0THljTkVxcUNKdWZJU0ZmdWtlVTU5LUZfSFpTbC1kME5FYmw1dXZSbW04ekFsWDRxSWROYndzakk?oc=5",
           "published_at": "Wed, 02 Dec 2026 08:00:00 GMT",
           "summary": "Caixa Cultural São Paulo destaca últimos dias de “Tom Zé”, “Amostradas” e “Serpente do Mundo” CAIXA Notícias"
-        },
-        {
-          "title": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça - CAIXA Notícias",
-          "url": "https://news.google.com/rss/articles/CBMisgJBVV95cUxQR3hHUUMwN2NVVGJTRXlTc29ReU81QUpsNTNBbFhLbEozWFc2UURqOUJiNTEwTjdzY21NZmZyMFBlZWM3WV9MQUtnVXcxTHJkcHdWei1raGo2SnBKeER5RlZDbS1aakZjY2tkeDN4T3JiYzVlMXZadzVRdk13ODFnNDVBZElmUzhWM0Z6TW1SMW12R1pGcFNqeXZqVnBvSzNUTndjc2tkY0dNOGd3YjdNb1pNUGhfc3VwQ1J6ZGRselA4YUdOUDctcXRDTUE0Rk9ORHFDaDZtYmNJTDZUeDlKYzNIU0FkblE0VHhEQWpyZ09aTzdSMDhobUlsNDVPaE5WaGJ6ZXlLUmlNd0tWLXhCeFRKejNNVldkT2JkS3k1c2l1WWdLVzhfTHZZRFBQc1pNOFE?oc=5",
-          "published_at": "Thu, 12 Nov 2026 08:00:00 GMT",
-          "summary": "Caixa Cultural Belém celebra Novembro Negro com estreia do espetáculo Pequeno Manual Antirracista – A Peça CAIXA Notícias"
         },
         {
           "title": "Caixa Cultural Belém recebe projeto de leitura gratuito para crianças de 4 a 10 anos - CAIXA Notícias",
@@ -454,6 +448,12 @@
           "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNTExIcVFoUEdONVhPSU1lVXR2dDFpQlJuNUNtcHZFYW5Zd3FPLXpRNWRBUGlfRkZSMXdUaEljQ2VYTDhyaEEwbWJ3bTNMWTFXWXJNbWw4UlZ5VTdqc3FWUTd1R25sVTNDbkJKS25fMFV1V1JEWnl0WDZpUGx4d01UNUpMUlBLWTlldWRmLTU0U28zdVFxWDMtZ19SNnFnTHVBSmJ2UTZVdk9GVXQxLUFRNXJNRGRXUU90MDlLLTdERnBKbVNyMEMtTXg0TjlPOWdHbFZCWUVrTDZYX0dj?oc=5",
           "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
           "summary": "Caixa Cultural Rio de Janeiro recebe o Festival Repique do Tambor CAIXA Notícias"
+        },
+        {
+          "title": "Caixa Cultural Brasília apresenta Na Trilha do Mestre, rumo ao centenário de Ariano Suassuna - CAIXA Notícias",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPYi1jcmxsSG5zVGIyeFlFanhack9zOHFteU42dFppN3Z6ajI4eWNxMDVHaWwxOUlkN1kzZVdyNmtLcEJBOTY1dkU5R205ZXlKVzJTa3BvelJwNkg3Z2VCWWNjSVNvbWY0MHZFN19hOUk2OEV3TGw1akhpY0hPd0doV084alFVdmg4SDFFQnFoaWNyUG85YzcyVHN4TlpGZFFhWHdVZzg0N2VZbmU2SFU0eXh0cDJuR3hOVk14UDJUR25uWGRscWpBRUZieFlseXNSM2ZhN1hmUFdfbkRRV2J6Uk9yVmNFNmlPNndnZGZJZFBGWVE4RmdsTUxmbDFwbEZqMFJFblFUYW04eFpCTVE?oc=5",
+          "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
+          "summary": "Caixa Cultural Brasília apresenta Na Trilha do Mestre, rumo ao centenário de Ariano Suassuna CAIXA Notícias"
         }
       ],
       "note": "Coletado via endpoint/feed de fallback (https://news.google.com/rss/search?q=site:caixanoticias.caixa.gov.br&hl=pt-BR&gl=BR&ceid=BR:pt-419)"
